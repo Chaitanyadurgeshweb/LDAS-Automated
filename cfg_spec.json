@@ -1,0 +1,2236 @@
+{
+ "ICFG": {
+  "frame_len": 496,
+  "time_off": 4,
+  "cols": [
+   {
+    "name": "Version",
+    "off": 10,
+    "size": 2,
+    "fmt": "hex"
+   },
+   {
+    "name": "WAR Speed Margin Min",
+    "off": 12,
+    "size": 2,
+    "fmt": "num",
+    "scale": "9/1280",
+    "dec": 2
+   },
+   {
+    "name": "WAR Speed Margin Max",
+    "off": 14,
+    "size": 2,
+    "fmt": "num",
+    "scale": "9/1280",
+    "dec": 2
+   },
+   {
+    "name": "NSB Speed Margin Min",
+    "off": 16,
+    "size": 2,
+    "fmt": "num",
+    "scale": "9/1280",
+    "dec": 2
+   },
+   {
+    "name": "NSB Speed Margin Max",
+    "off": 18,
+    "size": 2,
+    "fmt": "num",
+    "scale": "9/1280",
+    "dec": 2
+   },
+   {
+    "name": "FSB Speed Margin Min",
+    "off": 20,
+    "size": 2,
+    "fmt": "num",
+    "scale": "9/1280",
+    "dec": 2
+   },
+   {
+    "name": "FSB Speed Margin Max",
+    "off": 22,
+    "size": 2,
+    "fmt": "num",
+    "scale": "9/1280",
+    "dec": 2
+   },
+   {
+    "name": "EB Speed Margin Min",
+    "off": 24,
+    "size": 2,
+    "fmt": "num",
+    "scale": "9/1280",
+    "dec": 2
+   },
+   {
+    "name": "EB Speed Margin Max",
+    "off": 26,
+    "size": 2,
+    "fmt": "num",
+    "scale": "9/1280",
+    "dec": 2
+   },
+   {
+    "name": "DV SpdLimit1",
+    "off": 28,
+    "size": 2,
+    "fmt": "num",
+    "scale": "9/1280",
+    "dec": 2
+   },
+   {
+    "name": "DV SpdLimit2",
+    "off": 30,
+    "size": 2,
+    "fmt": "num",
+    "scale": "9/1280",
+    "dec": 2
+   },
+   {
+    "name": "Warning Time Margin",
+    "off": 32,
+    "size": 2,
+    "fmt": "num",
+    "scale": "1/16",
+    "dec": 2
+   },
+   {
+    "name": "Loco Pilot Time Margin",
+    "off": 34,
+    "size": 2,
+    "fmt": "num",
+    "scale": "1/16",
+    "dec": 2
+   },
+   {
+    "name": "SR/LS mode ACK Time(FSB)",
+    "off": 36,
+    "size": 2,
+    "fmt": "num",
+    "scale": "1/20",
+    "dec": 2
+   },
+   {
+    "name": "Shunt Mode speed Limit",
+    "off": 38,
+    "size": 2,
+    "fmt": "num",
+    "scale": "9/1280",
+    "dec": 2
+   },
+   {
+    "name": "REV mode Speed Limit",
+    "off": 40,
+    "size": 2,
+    "fmt": "num",
+    "scale": "9/1280",
+    "dec": 2
+   },
+   {
+    "name": "Sensor Dir Discrimination Speed",
+    "off": 42,
+    "size": 2,
+    "fmt": "num",
+    "scale": "9/1280",
+    "dec": 2
+   },
+   {
+    "name": "Multi DMI message GAP",
+    "off": 44,
+    "size": 2,
+    "fmt": "num",
+    "scale": "1/20",
+    "dec": 2
+   },
+   {
+    "name": "Release Speed Limit (Target)",
+    "off": 46,
+    "size": 2,
+    "fmt": "num",
+    "scale": "9/1280",
+    "dec": 2
+   },
+   {
+    "name": "Release Speed Limit (EOA)",
+    "off": 48,
+    "size": 2,
+    "fmt": "num",
+    "scale": "9/1280",
+    "dec": 2
+   },
+   {
+    "name": "SOS Speed Limit",
+    "off": 50,
+    "size": 2,
+    "fmt": "num",
+    "scale": "9/1280",
+    "dec": 2
+   },
+   {
+    "name": "SOS Time out",
+    "off": 52,
+    "size": 2,
+    "fmt": "num",
+    "scale": "1/20",
+    "dec": 2
+   },
+   {
+    "name": "SOS Trig Dist",
+    "off": 54,
+    "size": 2,
+    "fmt": "num",
+    "scale": "1",
+    "dec": 0
+   },
+   {
+    "name": "SOS Exit Dist",
+    "off": 56,
+    "size": 2,
+    "fmt": "num",
+    "scale": "1",
+    "dec": 0
+   },
+   {
+    "name": "SOS Hold Dist",
+    "off": 58,
+    "size": 2,
+    "fmt": "num",
+    "scale": "1",
+    "dec": 0
+   },
+   {
+    "name": "SOS Stop Speed",
+    "off": 60,
+    "size": 2,
+    "fmt": "num",
+    "scale": "1",
+    "dec": 0
+   },
+   {
+    "name": "Reverse mode Time",
+    "off": 62,
+    "size": 2,
+    "fmt": "num",
+    "scale": "1/20",
+    "dec": 2
+   },
+   {
+    "name": "Reverse mode Distance",
+    "off": 64,
+    "size": 2,
+    "fmt": "num",
+    "scale": "1",
+    "dec": 0
+   },
+   {
+    "name": "Head ON Dist Margin",
+    "off": 66,
+    "size": 2,
+    "fmt": "num",
+    "scale": "1",
+    "dec": 0
+   },
+   {
+    "name": "Rear End Dist Margin",
+    "off": 68,
+    "size": 2,
+    "fmt": "num",
+    "scale": "1",
+    "dec": 0
+   },
+   {
+    "name": "Rollaway Distance",
+    "off": 70,
+    "size": 2,
+    "fmt": "num",
+    "scale": "1",
+    "dec": 0
+   },
+   {
+    "name": "Overlap Distance",
+    "off": 72,
+    "size": 2,
+    "fmt": "num",
+    "scale": "1",
+    "dec": 0
+   },
+   {
+    "name": "Trip Margin Distance",
+    "off": 74,
+    "size": 2,
+    "fmt": "num",
+    "scale": "1",
+    "dec": 0
+   },
+   {
+    "name": "Signal Tag Miss Distance",
+    "off": 76,
+    "size": 2,
+    "fmt": "num",
+    "scale": "1",
+    "dec": 0
+   },
+   {
+    "name": "Other Tag Miss Distance",
+    "off": 78,
+    "size": 2,
+    "fmt": "num",
+    "scale": "1",
+    "dec": 0
+   },
+   {
+    "name": "Block Stop Trig MA",
+    "off": 80,
+    "size": 2,
+    "fmt": "num",
+    "scale": "1",
+    "dec": 0
+   },
+   {
+    "name": "Block Stop Announce Time",
+    "off": 82,
+    "size": 2,
+    "fmt": "num",
+    "scale": "1/20",
+    "dec": 2
+   },
+   {
+    "name": "Signal Linking Dist in OS Mode",
+    "off": 84,
+    "size": 2,
+    "fmt": "num",
+    "scale": "1",
+    "dec": 0
+   },
+   {
+    "name": "Override Entry Distance",
+    "off": 86,
+    "size": 2,
+    "fmt": "num",
+    "scale": "1",
+    "dec": 0
+   },
+   {
+    "name": "Override Timeout",
+    "off": 88,
+    "size": 2,
+    "fmt": "num",
+    "scale": "1/20",
+    "dec": 2
+   },
+   {
+    "name": "LC Horn Enable Dist",
+    "off": 90,
+    "size": 2,
+    "fmt": "num",
+    "scale": "1",
+    "dec": 0
+   },
+   {
+    "name": "LC Horn ON Time",
+    "off": 92,
+    "size": 2,
+    "fmt": "num",
+    "scale": "1/20",
+    "dec": 2
+   },
+   {
+    "name": "LC Horn OFF Time",
+    "off": 94,
+    "size": 2,
+    "fmt": "num",
+    "scale": "1/20",
+    "dec": 2
+   },
+   {
+    "name": "TLM Update Threshold",
+    "off": 96,
+    "size": 2,
+    "fmt": "num",
+    "scale": "1",
+    "dec": 0
+   },
+   {
+    "name": "Min TP Req Dist",
+    "off": 98,
+    "size": 2,
+    "fmt": "num",
+    "scale": "1",
+    "dec": 0
+   },
+   {
+    "name": "Grad Scan Dist",
+    "off": 100,
+    "size": 2,
+    "fmt": "num",
+    "scale": "1",
+    "dec": 0
+   },
+   {
+    "name": "MRSP Scan Dist",
+    "off": 102,
+    "size": 2,
+    "fmt": "num",
+    "scale": "1",
+    "dec": 0
+   },
+   {
+    "name": "MRSP Speed Margin Dist",
+    "off": 104,
+    "size": 2,
+    "fmt": "num",
+    "scale": "1",
+    "dec": 0
+   },
+   {
+    "name": "Consecutive Tag Miss Count",
+    "off": 106,
+    "size": 2,
+    "fmt": "num",
+    "scale": "1",
+    "dec": 0
+   },
+   {
+    "name": "Reverse movement Trig Dist",
+    "off": 108,
+    "size": 2,
+    "fmt": "num",
+    "scale": "1",
+    "dec": 0
+   },
+   {
+    "name": "KMS Request Periodicity",
+    "off": 110,
+    "size": 2,
+    "fmt": "num",
+    "scale": "1",
+    "dec": 0
+   },
+   {
+    "name": "KMS Key Validity Check Time",
+    "off": 112,
+    "size": 2,
+    "fmt": "num",
+    "scale": "1/60",
+    "dec": 2
+   },
+   {
+    "name": "Key Request random mod value",
+    "off": 114,
+    "size": 2,
+    "fmt": "num",
+    "scale": "0",
+    "dec": 0
+   },
+   {
+    "name": "Signal Description Display Dist",
+    "off": 116,
+    "size": 2,
+    "fmt": "num",
+    "scale": "1",
+    "dec": 0
+   },
+   {
+    "name": "Signal Info Display Dist",
+    "off": 118,
+    "size": 2,
+    "fmt": "num",
+    "scale": "1",
+    "dec": 0
+   },
+   {
+    "name": "Signal Display Timeout",
+    "off": 120,
+    "size": 2,
+    "fmt": "num",
+    "scale": "1/20",
+    "dec": 2
+   },
+   {
+    "name": "Slip Limit 1",
+    "off": 122,
+    "size": 2,
+    "fmt": "num",
+    "scale": "3/320",
+    "dec": 2
+   },
+   {
+    "name": "Slip Limit 2",
+    "off": 124,
+    "size": 2,
+    "fmt": "num",
+    "scale": "3/320",
+    "dec": 2
+   },
+   {
+    "name": "Slip Limit 3",
+    "off": 126,
+    "size": 2,
+    "fmt": "num",
+    "scale": "3/320",
+    "dec": 2
+   },
+   {
+    "name": "Skid Limit 1",
+    "off": 128,
+    "size": 2,
+    "fmt": "num",
+    "scale": "3/320",
+    "dec": 2
+   },
+   {
+    "name": "Skid Limit 2",
+    "off": 130,
+    "size": 2,
+    "fmt": "num",
+    "scale": "3/320",
+    "dec": 2
+   },
+   {
+    "name": "Skid Limit 3",
+    "off": 132,
+    "size": 2,
+    "fmt": "num",
+    "scale": "3/320",
+    "dec": 2
+   },
+   {
+    "name": "Slip Skid Timeout",
+    "off": 134,
+    "size": 2,
+    "fmt": "num",
+    "scale": "1/20",
+    "dec": 2
+   },
+   {
+    "name": "StandStill Supervision Dist",
+    "off": 136,
+    "size": 2,
+    "fmt": "num",
+    "scale": "1",
+    "dec": 0
+   },
+   {
+    "name": "KAVACH Exit Distance",
+    "off": 138,
+    "size": 2,
+    "fmt": "num",
+    "scale": "1",
+    "dec": 0
+   },
+   {
+    "name": "Dead Stop Trigger Distance",
+    "off": 140,
+    "size": 2,
+    "fmt": "num",
+    "scale": "1",
+    "dec": 0
+   },
+   {
+    "name": "f0 Freq",
+    "off": 142,
+    "size": 4,
+    "fmt": "num",
+    "scale": "1/1000000",
+    "dec": 6
+   },
+   {
+    "name": "Regular Base Freq",
+    "off": 146,
+    "size": 4,
+    "fmt": "num",
+    "scale": "1/1000000",
+    "dec": 6
+   },
+   {
+    "name": "Tx Power",
+    "off": 150,
+    "size": 2,
+    "fmt": "num",
+    "scale": "1",
+    "dec": 0
+   },
+   {
+    "name": "Transmit Switching Time",
+    "off": 152,
+    "size": 2,
+    "fmt": "num",
+    "scale": "1",
+    "dec": 0
+   },
+   {
+    "name": "Channel Band width",
+    "off": 154,
+    "size": 2,
+    "fmt": "num",
+    "scale": "1/500",
+    "dec": 2
+   },
+   {
+    "name": "Transmit time in Isolation",
+    "off": 156,
+    "size": 2,
+    "fmt": "num",
+    "scale": "1/20",
+    "dec": 2
+   },
+   {
+    "name": "Transmit time in Non-Leading",
+    "off": 158,
+    "size": 2,
+    "fmt": "num",
+    "scale": "1/20",
+    "dec": 2
+   },
+   {
+    "name": "Signal Blank Count",
+    "off": 160,
+    "size": 2,
+    "fmt": "num",
+    "scale": "1",
+    "dec": 0
+   },
+   {
+    "name": "Absolute Block Com Fail Count",
+    "off": 162,
+    "size": 2,
+    "fmt": "num",
+    "scale": "1",
+    "dec": 0
+   },
+   {
+    "name": "Auto Block Com Fail Count",
+    "off": 164,
+    "size": 2,
+    "fmt": "num",
+    "scale": "1",
+    "dec": 0
+   },
+   {
+    "name": "Random Number Timeout",
+    "off": 166,
+    "size": 2,
+    "fmt": "num",
+    "scale": "1",
+    "dec": 0
+   },
+   {
+    "name": "GPS Fail RTC clock",
+    "off": 168,
+    "size": 2,
+    "fmt": "num",
+    "scale": "1",
+    "dec": 0
+   },
+   {
+    "name": "GPS speed band",
+    "off": 170,
+    "size": 2,
+    "fmt": "num",
+    "scale": "1/10",
+    "dec": 2
+   },
+   {
+    "name": "Slip Recover Band",
+    "off": 172,
+    "size": 2,
+    "fmt": "num",
+    "scale": "1/10",
+    "dec": 2
+   },
+   {
+    "name": "Skid Recover Band",
+    "off": 174,
+    "size": 2,
+    "fmt": "num",
+    "scale": "1/10",
+    "dec": 2
+   },
+   {
+    "name": "Loco Trc Cut Time",
+    "off": 176,
+    "size": 2,
+    "fmt": "num",
+    "scale": "1/16",
+    "dec": 2
+   },
+   {
+    "name": "TLM Change Trig For SR Mode",
+    "off": 178,
+    "size": 2,
+    "fmt": "num",
+    "scale": "1",
+    "dec": 0
+   },
+   {
+    "name": "Slip Acceleration Limit",
+    "off": 180,
+    "size": 2,
+    "fmt": "num",
+    "scale": "1/8192",
+    "dec": 2
+   },
+   {
+    "name": "Slip Skid Percentage",
+    "off": 182,
+    "size": 2,
+    "fmt": "num",
+    "scale": "1/100",
+    "dec": 2
+   },
+   {
+    "name": "Loco Max Speed",
+    "off": 184,
+    "size": 2,
+    "fmt": "num",
+    "scale": "9/1280",
+    "dec": 2
+   },
+   {
+    "name": "Loco Max Acc",
+    "off": 186,
+    "size": 2,
+    "fmt": "num",
+    "scale": "1/8192",
+    "dec": 2
+   },
+   {
+    "name": "Loco Max Dec",
+    "off": 188,
+    "size": 2,
+    "fmt": "num",
+    "scale": "1/8192",
+    "dec": 2
+   },
+   {
+    "name": "Doubt Over Perc",
+    "off": 190,
+    "size": 2,
+    "fmt": "num",
+    "scale": "1",
+    "dec": 0
+   },
+   {
+    "name": "Doubt Under Perc",
+    "off": 192,
+    "size": 2,
+    "fmt": "num",
+    "scale": "1",
+    "dec": 0
+   },
+   {
+    "name": "Location Acc",
+    "off": 194,
+    "size": 2,
+    "fmt": "num",
+    "scale": "1",
+    "dec": 0
+   },
+   {
+    "name": "RFID1 Offset Front",
+    "off": 196,
+    "size": 2,
+    "fmt": "num",
+    "scale": "1",
+    "dec": 0
+   },
+   {
+    "name": "RFID2 Offset Rear",
+    "off": 198,
+    "size": 2,
+    "fmt": "num",
+    "scale": "1",
+    "dec": 0
+   },
+   {
+    "name": "Gap B/W RFIDs",
+    "off": 200,
+    "size": 2,
+    "fmt": "num",
+    "scale": "1",
+    "dec": 0
+   },
+   {
+    "name": "Signal Foot Trip Area",
+    "off": 202,
+    "size": 2,
+    "fmt": "num",
+    "scale": "1",
+    "dec": 0
+   },
+   {
+    "name": "Auto Train Cnfg Num",
+    "off": 204,
+    "size": 2,
+    "fmt": "num",
+    "scale": "1",
+    "dec": 0
+   },
+   {
+    "name": "Head On Collision Trigger Dist",
+    "off": 206,
+    "size": 2,
+    "fmt": "num",
+    "scale": "1",
+    "dec": 0
+   },
+   {
+    "name": "Rear End Collision Trigger Dist",
+    "off": 208,
+    "size": 2,
+    "fmt": "num",
+    "scale": "1",
+    "dec": 0
+   },
+   {
+    "name": "Tag Ignore Distance",
+    "off": 210,
+    "size": 2,
+    "fmt": "num",
+    "scale": "1",
+    "dec": 0
+   },
+   {
+    "name": "Absolute Block Packet Miss Count",
+    "off": 212,
+    "size": 2,
+    "fmt": "num",
+    "scale": "1",
+    "dec": 0
+   },
+   {
+    "name": "Auto Block Packet Miss Count",
+    "off": 214,
+    "size": 2,
+    "fmt": "num",
+    "scale": "1",
+    "dec": 0
+   },
+   {
+    "name": "Virtual Block Packet Miss Count",
+    "off": 216,
+    "size": 2,
+    "fmt": "num",
+    "scale": "1",
+    "dec": 0
+   },
+   {
+    "name": "Virtual Block Com Fail Count",
+    "off": 218,
+    "size": 2,
+    "fmt": "num",
+    "scale": "1",
+    "dec": 0
+   },
+   {
+    "name": "Protocol Version",
+    "off": 220,
+    "size": 2,
+    "fmt": "num",
+    "scale": "1",
+    "dec": 0
+   },
+   {
+    "name": "Reader Data Clear Distance",
+    "off": 222,
+    "size": 2,
+    "fmt": "num",
+    "scale": "1",
+    "dec": 0
+   },
+   {
+    "name": "Reader Data Clear timeout",
+    "off": 224,
+    "size": 2,
+    "fmt": "num",
+    "scale": "1/20",
+    "dec": 2
+   },
+   {
+    "name": "Same Sensor Speed Error Count",
+    "off": 226,
+    "size": 2,
+    "fmt": "num",
+    "scale": "1/20",
+    "dec": 2
+   },
+   {
+    "name": "Same Sensor Dir Error Count",
+    "off": 228,
+    "size": 2,
+    "fmt": "num",
+    "scale": "1/20",
+    "dec": 2
+   },
+   {
+    "name": "Same Sensor Speed Fault Count",
+    "off": 230,
+    "size": 2,
+    "fmt": "num",
+    "scale": "1/20",
+    "dec": 2
+   },
+   {
+    "name": "Same Sensor Dir Fault Count",
+    "off": 232,
+    "size": 2,
+    "fmt": "num",
+    "scale": "1/20",
+    "dec": 2
+   },
+   {
+    "name": "Same Sensor Speed IPC Fault Band",
+    "off": 234,
+    "size": 2,
+    "fmt": "num",
+    "scale": "1/10",
+    "dec": 2
+   },
+   {
+    "name": "Both Sensor Speed IPC Fault Band",
+    "off": 236,
+    "size": 2,
+    "fmt": "num",
+    "scale": "1/10",
+    "dec": 2
+   },
+   {
+    "name": "Same Sensor Speed Fault Band",
+    "off": 238,
+    "size": 2,
+    "fmt": "num",
+    "scale": "1/10",
+    "dec": 2
+   },
+   {
+    "name": "Same Sensor Speed Recovery Band",
+    "off": 240,
+    "size": 2,
+    "fmt": "num",
+    "scale": "1/10",
+    "dec": 2
+   },
+   {
+    "name": "Both Sensor Speed IPC Error Count",
+    "off": 242,
+    "size": 2,
+    "fmt": "num",
+    "scale": "1/20",
+    "dec": 2
+   },
+   {
+    "name": "Both Sensor Dir IPC Error Count",
+    "off": 244,
+    "size": 2,
+    "fmt": "num",
+    "scale": "1/20",
+    "dec": 2
+   },
+   {
+    "name": "Both Sensor Speed IPC Fault Count",
+    "off": 246,
+    "size": 2,
+    "fmt": "num",
+    "scale": "1/20",
+    "dec": 2
+   },
+   {
+    "name": "Both Sensor Dir IPC Fault Count",
+    "off": 248,
+    "size": 2,
+    "fmt": "num",
+    "scale": "1/20",
+    "dec": 2
+   },
+   {
+    "name": "GPS Sensor Speed Error Count",
+    "off": 250,
+    "size": 2,
+    "fmt": "num",
+    "scale": "1/20",
+    "dec": 2
+   },
+   {
+    "name": "RFID dir process Queue count",
+    "off": 252,
+    "size": 2,
+    "fmt": "num",
+    "scale": "1",
+    "dec": 0
+   },
+   {
+    "name": "34.Min Train Len Exit Tolerance",
+    "off": 254,
+    "size": 2,
+    "fmt": "num",
+    "scale": "1",
+    "dec": 0
+   },
+   {
+    "name": "35.TC Approach Distance",
+    "off": 256,
+    "size": 2,
+    "fmt": "num",
+    "scale": "1",
+    "dec": 0
+   },
+   {
+    "name": "SR/LS mode Ack Time(EB)",
+    "off": 258,
+    "size": 2,
+    "fmt": "num",
+    "scale": "1",
+    "dec": 0
+   },
+   {
+    "name": "Tacho Faulty",
+    "off": 260,
+    "size": 2,
+    "fmt": "num",
+    "scale": "1",
+    "dec": 0
+   },
+   {
+    "name": "Radio Hole Dist Calc Time",
+    "off": 262,
+    "size": 2,
+    "fmt": "num",
+    "scale": "0",
+    "dec": 0
+   },
+   {
+    "name": "SRM Speed limit in Non Kavach area",
+    "off": 264,
+    "size": 2,
+    "fmt": "num",
+    "scale": "9/1280",
+    "dec": 2
+   },
+   {
+    "name": "Station Section Com Fail Count",
+    "off": 266,
+    "size": 2,
+    "fmt": "num",
+    "scale": "1",
+    "dec": 0
+   },
+   {
+    "name": "Station Section Packet Miss Count",
+    "off": 268,
+    "size": 2,
+    "fmt": "num",
+    "scale": "1",
+    "dec": 0
+   },
+   {
+    "name": "MR Limit",
+    "off": 270,
+    "size": 2,
+    "fmt": "num",
+    "scale": "1/100",
+    "dec": 2
+   },
+   {
+    "name": "Spare 136",
+    "off": 272,
+    "size": 2,
+    "fmt": "num",
+    "scale": "1",
+    "dec": 0
+   },
+   {
+    "name": "BP Limit",
+    "off": 274,
+    "size": 2,
+    "fmt": "num",
+    "scale": "1/100",
+    "dec": 2
+   },
+   {
+    "name": "BC Limit",
+    "off": 276,
+    "size": 2,
+    "fmt": "num",
+    "scale": "1/100",
+    "dec": 2
+   },
+   {
+    "name": "LE Brake Pressure Min",
+    "off": 278,
+    "size": 2,
+    "fmt": "num",
+    "scale": "1/100",
+    "dec": 2
+   },
+   {
+    "name": "LE Brake Pressure Max",
+    "off": 280,
+    "size": 2,
+    "fmt": "num",
+    "scale": "1/100",
+    "dec": 2
+   },
+   {
+    "name": "NSB Pressure Min",
+    "off": 282,
+    "size": 2,
+    "fmt": "num",
+    "scale": "1/100",
+    "dec": 2
+   },
+   {
+    "name": "NSB Pressure Max",
+    "off": 284,
+    "size": 2,
+    "fmt": "num",
+    "scale": "1/100",
+    "dec": 2
+   },
+   {
+    "name": "FSB Pressure Min",
+    "off": 286,
+    "size": 2,
+    "fmt": "num",
+    "scale": "1/100",
+    "dec": 2
+   },
+   {
+    "name": "FSB Pressure Max",
+    "off": 288,
+    "size": 2,
+    "fmt": "num",
+    "scale": "1/100",
+    "dec": 2
+   },
+   {
+    "name": "EB Pressure Min",
+    "off": 290,
+    "size": 2,
+    "fmt": "num",
+    "scale": "1",
+    "dec": 0
+   },
+   {
+    "name": "EB Pressure Max",
+    "off": 292,
+    "size": 2,
+    "fmt": "num",
+    "scale": "1/100",
+    "dec": 2
+   },
+   {
+    "name": "EB Applied",
+    "off": 294,
+    "size": 2,
+    "fmt": "num",
+    "scale": "1/100",
+    "dec": 2
+   },
+   {
+    "name": "FSB Applied",
+    "off": 296,
+    "size": 2,
+    "fmt": "num",
+    "scale": "1/100",
+    "dec": 2
+   },
+   {
+    "name": "Brake Test Min Time",
+    "off": 298,
+    "size": 2,
+    "fmt": "num",
+    "scale": "1/20",
+    "dec": 2
+   },
+   {
+    "name": "MR Wait Timeout",
+    "off": 300,
+    "size": 2,
+    "fmt": "num",
+    "scale": "1/20",
+    "dec": 2
+   },
+   {
+    "name": "BC Wait Timeout",
+    "off": 302,
+    "size": 2,
+    "fmt": "num",
+    "scale": "1/20",
+    "dec": 2
+   },
+   {
+    "name": "LEB Wait Timeout",
+    "off": 304,
+    "size": 2,
+    "fmt": "num",
+    "scale": "1/20",
+    "dec": 2
+   },
+   {
+    "name": "TC Actv Wait Timeout",
+    "off": 306,
+    "size": 2,
+    "fmt": "num",
+    "scale": "1/20",
+    "dec": 2
+   },
+   {
+    "name": "TC Wait Timeout",
+    "off": 308,
+    "size": 2,
+    "fmt": "num",
+    "scale": "1/20",
+    "dec": 2
+   },
+   {
+    "name": "BP Wait Timeout",
+    "off": 310,
+    "size": 2,
+    "fmt": "num",
+    "scale": "1/20",
+    "dec": 2
+   },
+   {
+    "name": "NSB Test Timeout",
+    "off": 312,
+    "size": 2,
+    "fmt": "num",
+    "scale": "1/20",
+    "dec": 2
+   },
+   {
+    "name": "FSB Test Timeout",
+    "off": 314,
+    "size": 2,
+    "fmt": "num",
+    "scale": "1/20",
+    "dec": 2
+   },
+   {
+    "name": "EB Test Timeout",
+    "off": 316,
+    "size": 2,
+    "fmt": "num",
+    "scale": "1/20",
+    "dec": 2
+   },
+   {
+    "name": "MR Fault limit",
+    "off": 318,
+    "size": 2,
+    "fmt": "num",
+    "scale": "1/100",
+    "dec": 2
+   },
+   {
+    "name": "MR Fault RC limit",
+    "off": 320,
+    "size": 2,
+    "fmt": "num",
+    "scale": "1/100",
+    "dec": 2
+   },
+   {
+    "name": "FSB BP Fault Upper limit",
+    "off": 322,
+    "size": 2,
+    "fmt": "num",
+    "scale": "1/100",
+    "dec": 2
+   },
+   {
+    "name": "FSB BP Fault Lower limit",
+    "off": 324,
+    "size": 2,
+    "fmt": "num",
+    "scale": "1/100",
+    "dec": 2
+   },
+   {
+    "name": "FSB BC Fault Upper limit",
+    "off": 326,
+    "size": 2,
+    "fmt": "num",
+    "scale": "1/100",
+    "dec": 2
+   },
+   {
+    "name": "FSB BC Fault Lower limit",
+    "off": 328,
+    "size": 2,
+    "fmt": "num",
+    "scale": "1/100",
+    "dec": 2
+   },
+   {
+    "name": "EB BP Fault Upper limit",
+    "off": 330,
+    "size": 2,
+    "fmt": "num",
+    "scale": "1/100",
+    "dec": 2
+   },
+   {
+    "name": "EB BP Fault Lower limit",
+    "off": 332,
+    "size": 2,
+    "fmt": "num",
+    "scale": "1",
+    "dec": 0
+   },
+   {
+    "name": "EB BC Fault Upper limit",
+    "off": 334,
+    "size": 2,
+    "fmt": "num",
+    "scale": "1/100",
+    "dec": 2
+   },
+   {
+    "name": "EB BC Fault Lower limit",
+    "off": 336,
+    "size": 2,
+    "fmt": "num",
+    "scale": "1/100",
+    "dec": 2
+   },
+   {
+    "name": "MR Check Time",
+    "off": 338,
+    "size": 2,
+    "fmt": "num",
+    "scale": "1/20",
+    "dec": 2
+   },
+   {
+    "name": "BIU NSB BP",
+    "off": 340,
+    "size": 2,
+    "fmt": "num",
+    "scale": "1/100",
+    "dec": 2
+   },
+   {
+    "name": "BIU NSB BC",
+    "off": 342,
+    "size": 2,
+    "fmt": "num",
+    "scale": "1/100",
+    "dec": 2
+   },
+   {
+    "name": "BIU FSB BP",
+    "off": 344,
+    "size": 2,
+    "fmt": "num",
+    "scale": "1/100",
+    "dec": 2
+   },
+   {
+    "name": "BIU FSB BC",
+    "off": 346,
+    "size": 2,
+    "fmt": "num",
+    "scale": "1/100",
+    "dec": 2
+   },
+   {
+    "name": "BIU EB BP",
+    "off": 348,
+    "size": 2,
+    "fmt": "num",
+    "scale": "1/100",
+    "dec": 2
+   },
+   {
+    "name": "BIU EB BC",
+    "off": 350,
+    "size": 2,
+    "fmt": "num",
+    "scale": "1/100",
+    "dec": 2
+   },
+   {
+    "name": "Spare 176",
+    "off": 352,
+    "size": 2,
+    "fmt": "num",
+    "scale": "1",
+    "dec": 0
+   },
+   {
+    "name": "Spare 177",
+    "off": 354,
+    "size": 2,
+    "fmt": "num",
+    "scale": "1",
+    "dec": 0
+   },
+   {
+    "name": "Spare 178",
+    "off": 356,
+    "size": 2,
+    "fmt": "num",
+    "scale": "1",
+    "dec": 0
+   },
+   {
+    "name": "Spare 179",
+    "off": 358,
+    "size": 2,
+    "fmt": "num",
+    "scale": "1",
+    "dec": 0
+   },
+   {
+    "name": "Spare 180",
+    "off": 360,
+    "size": 2,
+    "fmt": "num",
+    "scale": "1",
+    "dec": 0
+   },
+   {
+    "name": "Spare 181",
+    "off": 362,
+    "size": 2,
+    "fmt": "num",
+    "scale": "1",
+    "dec": 0
+   },
+   {
+    "name": "Spare 182",
+    "off": 364,
+    "size": 2,
+    "fmt": "num",
+    "scale": "1",
+    "dec": 0
+   },
+   {
+    "name": "Spare 183",
+    "off": 366,
+    "size": 2,
+    "fmt": "num",
+    "scale": "1",
+    "dec": 0
+   },
+   {
+    "name": "Spare 184",
+    "off": 368,
+    "size": 2,
+    "fmt": "num",
+    "scale": "1",
+    "dec": 0
+   },
+   {
+    "name": "Spare 185",
+    "off": 370,
+    "size": 2,
+    "fmt": "num",
+    "scale": "1",
+    "dec": 0
+   },
+   {
+    "name": "Spare 186",
+    "off": 372,
+    "size": 2,
+    "fmt": "num",
+    "scale": "1",
+    "dec": 0
+   },
+   {
+    "name": "Spare 187",
+    "off": 374,
+    "size": 2,
+    "fmt": "num",
+    "scale": "1",
+    "dec": 0
+   },
+   {
+    "name": "Spare 188",
+    "off": 376,
+    "size": 2,
+    "fmt": "num",
+    "scale": "1",
+    "dec": 0
+   },
+   {
+    "name": "Spare 189",
+    "off": 378,
+    "size": 2,
+    "fmt": "num",
+    "scale": "1",
+    "dec": 0
+   },
+   {
+    "name": "Spare 190",
+    "off": 380,
+    "size": 2,
+    "fmt": "num",
+    "scale": "1",
+    "dec": 0
+   },
+   {
+    "name": "Spare 191",
+    "off": 382,
+    "size": 2,
+    "fmt": "num",
+    "scale": "1",
+    "dec": 0
+   },
+   {
+    "name": "Spare 192",
+    "off": 384,
+    "size": 2,
+    "fmt": "num",
+    "scale": "1",
+    "dec": 0
+   },
+   {
+    "name": "Spare 193",
+    "off": 386,
+    "size": 2,
+    "fmt": "num",
+    "scale": "1",
+    "dec": 0
+   },
+   {
+    "name": "Spare 194",
+    "off": 388,
+    "size": 2,
+    "fmt": "num",
+    "scale": "1",
+    "dec": 0
+   },
+   {
+    "name": "Spare 195",
+    "off": 390,
+    "size": 2,
+    "fmt": "num",
+    "scale": "1",
+    "dec": 0
+   },
+   {
+    "name": "Spare 196",
+    "off": 392,
+    "size": 2,
+    "fmt": "num",
+    "scale": "1",
+    "dec": 0
+   },
+   {
+    "name": "Spare 197",
+    "off": 394,
+    "size": 2,
+    "fmt": "num",
+    "scale": "1",
+    "dec": 0
+   },
+   {
+    "name": "Spare 198",
+    "off": 396,
+    "size": 2,
+    "fmt": "num",
+    "scale": "1",
+    "dec": 0
+   },
+   {
+    "name": "Spare 199",
+    "off": 398,
+    "size": 2,
+    "fmt": "num",
+    "scale": "1",
+    "dec": 0
+   },
+   {
+    "name": "Spare 200",
+    "off": 400,
+    "size": 2,
+    "fmt": "num",
+    "scale": "1",
+    "dec": 0
+   },
+   {
+    "name": "Spare 201",
+    "off": 402,
+    "size": 2,
+    "fmt": "num",
+    "scale": "1",
+    "dec": 0
+   },
+   {
+    "name": "Spare 202",
+    "off": 404,
+    "size": 2,
+    "fmt": "num",
+    "scale": "1",
+    "dec": 0
+   },
+   {
+    "name": "Spare 203",
+    "off": 406,
+    "size": 2,
+    "fmt": "num",
+    "scale": "1",
+    "dec": 0
+   },
+   {
+    "name": "Spare 204",
+    "off": 408,
+    "size": 2,
+    "fmt": "num",
+    "scale": "1",
+    "dec": 0
+   },
+   {
+    "name": "Spare 205",
+    "off": 410,
+    "size": 2,
+    "fmt": "num",
+    "scale": "1",
+    "dec": 0
+   },
+   {
+    "name": "Spare 206",
+    "off": 412,
+    "size": 2,
+    "fmt": "num",
+    "scale": "1",
+    "dec": 0
+   },
+   {
+    "name": "Spare 207",
+    "off": 414,
+    "size": 2,
+    "fmt": "num",
+    "scale": "1",
+    "dec": 0
+   },
+   {
+    "name": "Spare 208",
+    "off": 416,
+    "size": 2,
+    "fmt": "num",
+    "scale": "1",
+    "dec": 0
+   },
+   {
+    "name": "Spare 209",
+    "off": 418,
+    "size": 2,
+    "fmt": "num",
+    "scale": "1",
+    "dec": 0
+   },
+   {
+    "name": "Spare 210",
+    "off": 420,
+    "size": 2,
+    "fmt": "num",
+    "scale": "1",
+    "dec": 0
+   },
+   {
+    "name": "Spare 211",
+    "off": 422,
+    "size": 2,
+    "fmt": "num",
+    "scale": "1",
+    "dec": 0
+   },
+   {
+    "name": "Spare 212",
+    "off": 424,
+    "size": 2,
+    "fmt": "num",
+    "scale": "1",
+    "dec": 0
+   },
+   {
+    "name": "Spare 213",
+    "off": 426,
+    "size": 2,
+    "fmt": "num",
+    "scale": "1",
+    "dec": 0
+   },
+   {
+    "name": "Spare 214",
+    "off": 428,
+    "size": 2,
+    "fmt": "num",
+    "scale": "1",
+    "dec": 0
+   },
+   {
+    "name": "Spare 215",
+    "off": 430,
+    "size": 2,
+    "fmt": "num",
+    "scale": "1",
+    "dec": 0
+   },
+   {
+    "name": "Spare 216",
+    "off": 432,
+    "size": 2,
+    "fmt": "num",
+    "scale": "1",
+    "dec": 0
+   },
+   {
+    "name": "Spare 217",
+    "off": 434,
+    "size": 2,
+    "fmt": "num",
+    "scale": "1",
+    "dec": 0
+   },
+   {
+    "name": "Spare 218",
+    "off": 436,
+    "size": 2,
+    "fmt": "num",
+    "scale": "1",
+    "dec": 0
+   },
+   {
+    "name": "Spare 219",
+    "off": 438,
+    "size": 2,
+    "fmt": "num",
+    "scale": "1",
+    "dec": 0
+   },
+   {
+    "name": "Spare 220",
+    "off": 440,
+    "size": 2,
+    "fmt": "num",
+    "scale": "1",
+    "dec": 0
+   },
+   {
+    "name": "Spare 221",
+    "off": 442,
+    "size": 2,
+    "fmt": "num",
+    "scale": "1",
+    "dec": 0
+   },
+   {
+    "name": "Spare 222",
+    "off": 444,
+    "size": 2,
+    "fmt": "num",
+    "scale": "1",
+    "dec": 0
+   },
+   {
+    "name": "Spare 223",
+    "off": 446,
+    "size": 2,
+    "fmt": "num",
+    "scale": "1",
+    "dec": 0
+   },
+   {
+    "name": "Spare 224",
+    "off": 448,
+    "size": 2,
+    "fmt": "num",
+    "scale": "1",
+    "dec": 0
+   },
+   {
+    "name": "Spare 225",
+    "off": 450,
+    "size": 2,
+    "fmt": "num",
+    "scale": "1",
+    "dec": 0
+   },
+   {
+    "name": "Spare 226",
+    "off": 452,
+    "size": 2,
+    "fmt": "num",
+    "scale": "1",
+    "dec": 0
+   },
+   {
+    "name": "Spare 227",
+    "off": 454,
+    "size": 2,
+    "fmt": "num",
+    "scale": "1",
+    "dec": 0
+   },
+   {
+    "name": "Spare 228",
+    "off": 456,
+    "size": 2,
+    "fmt": "num",
+    "scale": "1",
+    "dec": 0
+   },
+   {
+    "name": "Spare 229",
+    "off": 458,
+    "size": 2,
+    "fmt": "num",
+    "scale": "1",
+    "dec": 0
+   },
+   {
+    "name": "Spare 230",
+    "off": 460,
+    "size": 2,
+    "fmt": "num",
+    "scale": "1",
+    "dec": 0
+   },
+   {
+    "name": "Spare 231",
+    "off": 462,
+    "size": 2,
+    "fmt": "num",
+    "scale": "1",
+    "dec": 0
+   },
+   {
+    "name": "Spare 232",
+    "off": 464,
+    "size": 2,
+    "fmt": "num",
+    "scale": "1",
+    "dec": 0
+   },
+   {
+    "name": "Spare 233",
+    "off": 466,
+    "size": 2,
+    "fmt": "num",
+    "scale": "1",
+    "dec": 0
+   },
+   {
+    "name": "Spare 234",
+    "off": 468,
+    "size": 2,
+    "fmt": "num",
+    "scale": "1",
+    "dec": 0
+   },
+   {
+    "name": "Spare 235",
+    "off": 470,
+    "size": 2,
+    "fmt": "num",
+    "scale": "1",
+    "dec": 0
+   },
+   {
+    "name": "Spare 236",
+    "off": 472,
+    "size": 2,
+    "fmt": "num",
+    "scale": "1",
+    "dec": 0
+   },
+   {
+    "name": "Min Rear Dist Over TL for FS Mode",
+    "off": 474,
+    "size": 2,
+    "fmt": "num",
+    "scale": "1",
+    "dec": 0
+   },
+   {
+    "name": "RFID Tag Distance Band Margin",
+    "off": 476,
+    "size": 2,
+    "fmt": "num",
+    "scale": "1",
+    "dec": 0
+   },
+   {
+    "name": "DMI Buzzer for TC appr Dist",
+    "off": 478,
+    "size": 2,
+    "fmt": "num",
+    "scale": "1",
+    "dec": 0
+   },
+   {
+    "name": "Stop and Go TSR delete margin",
+    "off": 480,
+    "size": 2,
+    "fmt": "num",
+    "scale": "1",
+    "dec": 0
+   }
+  ],
+  "flags": [
+   {
+    "name": "Flag1",
+    "off": 482,
+    "size": 2,
+    "fmt": "hex",
+    "bits": [
+     {
+      "name": "Disable GPS Speed",
+      "bit": 0
+     },
+     {
+      "name": "Disable Formation Slip Skid",
+      "bit": 1
+     },
+     {
+      "name": "Enable pressure sensor check",
+      "bit": 2
+     },
+     {
+      "name": "Enable Brake Fbk Check",
+      "bit": 3
+     },
+     {
+      "name": "Disable Min Tag Link Tol Dist",
+      "bit": 4
+     },
+     {
+      "name": "Enable Dir Validation At 3rd Tag",
+      "bit": 5
+     },
+     {
+      "name": "Enable Non Sig Fun EB",
+      "bit": 6
+     },
+     {
+      "name": "Disable KAVACH Isolation At 0 Speed",
+      "bit": 7
+     },
+     {
+      "name": "En Radio Alternate Cyc Switch",
+      "bit": 8
+     }
+    ]
+   },
+   {
+    "name": "Flag2",
+    "off": 484,
+    "size": 2,
+    "fmt": "hex",
+    "bits": [
+     {
+      "name": "SW_NSB_EN",
+      "bit": 0
+     },
+     {
+      "name": "SW_FSB_EN",
+      "bit": 1
+     },
+     {
+      "name": "LEB Prs_SW FBK Inv",
+      "bit": 2
+     },
+     {
+      "name": "NSB Prs_SW FBK Inv",
+      "bit": 3
+     },
+     {
+      "name": "FSB Prs_SW FBK Inv",
+      "bit": 4
+     },
+     {
+      "name": "EB Prs_SW FBK Inv",
+      "bit": 5
+     },
+     {
+      "name": "Traction Cut Fbk Active Low",
+      "bit": 6
+     },
+     {
+      "name": "Traction Cut Drive Active Low",
+      "bit": 7
+     },
+     {
+      "name": "Auto Train Config Enable",
+      "bit": 8
+     },
+     {
+      "name": "Enable ETCS messages",
+      "bit": 9
+     },
+     {
+      "name": "Disable MR Wait",
+      "bit": 10
+     },
+     {
+      "name": "Disable LEB Application",
+      "bit": 11
+     },
+     {
+      "name": "Disable Trac Cut Test",
+      "bit": 12
+     }
+    ]
+   },
+   {
+    "name": "Flag3",
+    "off": 486,
+    "size": 2,
+    "fmt": "hex",
+    "bits": [
+     {
+      "name": "FSB Drive FBK Inv",
+      "bit": 0
+     },
+     {
+      "name": "EB Drive FBK Inv",
+      "bit": 1
+     },
+     {
+      "name": "Trac Cut Drive FBK Inv",
+      "bit": 2
+     },
+     {
+      "name": "Enable Section Type from Radio",
+      "bit": 3
+     }
+    ]
+   },
+   {
+    "name": "Flag4",
+    "off": 488,
+    "size": 2,
+    "fmt": "hex",
+    "bits": [
+     {
+      "name": "RSM Enable",
+      "bit": 1
+     },
+     {
+      "name": "GPS Slip Skid Disable",
+      "bit": 2
+     },
+     {
+      "name": "SW_LEB_EN",
+      "bit": 3
+     },
+     {
+      "name": "Disable Normal Brake",
+      "bit": 4
+     },
+     {
+      "name": "Disable Service Brake",
+      "bit": 5
+     },
+     {
+      "name": "Disable FSB BP check",
+      "bit": 6
+     },
+     {
+      "name": "Disable BP Sensor",
+      "bit": 7
+     },
+     {
+      "name": "Disable Normal Brake Test",
+      "bit": 8
+     },
+     {
+      "name": "Disable Service Brake Test",
+      "bit": 9
+     },
+     {
+      "name": "Active High NSB",
+      "bit": 10
+     },
+     {
+      "name": "Active High FSB",
+      "bit": 11
+     },
+     {
+      "name": "Disable TLM Ref Len Chk",
+      "bit": 12
+     },
+     {
+      "name": "Disable Brake Sys Hlth Check",
+      "bit": 13
+     },
+     {
+      "name": "LEB Drive FBK Inv",
+      "bit": 14
+     },
+     {
+      "name": "NSB Drive FBK Inv",
+      "bit": 15
+     }
+    ]
+   }
+  ],
+  "header_raw": "Sl No,Date,Time,Version,WAR Speed Margin Min,WAR Speed Margin Max,NSB Speed Margin Min,NSB Speed Margin Max,FSB Speed Margin Min,FSB Speed Margin Max,EB Speed Margin Min,EB Speed Margin Max,DV SpdLimit1,DV SpdLimit2,Warning Time Margin,Loco Pilot Time Margin,SR/LS mode ACK Time(FSB),Shunt Mode speed Limit,REV mode Speed Limit,Sensor Dir Discrimination Speed,Multi DMI message GAP,Release Speed Limit (Target),Release Speed Limit (EOA),SOS Speed Limit,SOS Time out,SOS Trig Dist,SOS Exit Dist,SOS Hold Dist,SOS Stop Speed,Reverse mode Time,Reverse mode Distance,Head ON Dist Margin,Rear End Dist Margin,Rollaway Distance,Overlap Distance,Trip Margin Distance,Signal Tag Miss Distance,Other Tag Miss Distance,Block Stop Trig MA,Block Stop Announce Time,Signal Linking Dist in OS Mode,Override Entry Distance,Override Timeout,LC Horn Enable Dist,LC Horn ON Time,LC Horn OFF Time,TLM Update Threshold,Min TP Req Dist,Grad Scan Dist,MRSP Scan Dist,MRSP Speed Margin Dist,Consecutive Tag Miss Count,Reverse movement Trig Dist,KMS Request Periodicity,KMS Key Validity Check Time,Key Request random mod value,Signal Description Display Dist,Signal Info Display Dist,Signal Display Timeout,Slip Limit 1,Slip Limit 2,Slip Limit 3,Skid Limit 1,Skid Limit 2,Skid Limit 3,Slip Skid Timeout,StandStill Supervision Dist,KAVACH Exit Distance,Dead Stop Trigger Distance,f0 Freq,Regular Base Freq,Tx Power,Transmit Switching Time,Channel Band width,Transmit time in Isolation,Transmit time in Non-Leading,Signal Blank Count,Absolute Block Com Fail Count,Auto Block Com Fail Count,Random Number Timeout,GPS Fail RTC clock,GPS speed band,Slip Recover Band,Skid Recover Band,Loco Trc Cut Time,TLM Change Trig For SR Mode,Slip Acceleration Limit,Slip Skid Percentage,Loco Max Speed,Loco Max Acc,Loco Max Dec,Doubt Over Perc,Doubt Under Perc,Location Acc,RFID1 Offset Front,RFID2 Offset Rear,Gap B/W RFIDs,Signal Foot Trip Area,Auto Train Cnfg Num,Head On Collision Trigger Dist,Rear End Collision Trigger Dist,Tag Ignore Distance,Absolute Block Packet Miss Count,Auto Block Packet Miss Count,Virtual Block Packet Miss Count,Virtual Block Com Fail Count,Protocol Version,Reader Data Clear Distance,Reader Data Clear timeout,Same Sensor Speed Error Count,Same Sensor Dir Error Count,Same Sensor Speed Fault Count,Same Sensor Dir Fault Count,Same Sensor Speed IPC Fault Band,Both Sensor Speed IPC Fault Band,Same Sensor Speed Fault Band,Same Sensor Speed Recovery Band,Both Sensor Speed IPC Error Count,Both Sensor Dir IPC Error Count,Both Sensor Speed IPC Fault Count,Both Sensor Dir IPC Fault Count,GPS Sensor Speed Error Count,RFID dir process Queue count,34.Min Train Len Exit Tolerance,35.TC Approach Distance,SR/LS mode Ack Time(EB),Tacho Faulty,Radio Hole Dist Calc Time,SRM Speed limit in Non Kavach area,Station Section Com Fail Count,Station Section Packet Miss Count,MR Limit,Spare 136,BP Limit,BC Limit,LE Brake Pressure Min,LE Brake Pressure Max,NSB Pressure Min,NSB Pressure Max,FSB Pressure Min,FSB Pressure Max,EB Pressure Min,EB Pressure Max,EB Applied,FSB Applied,Brake Test Min Time,MR Wait Timeout,BC Wait Timeout,LEB Wait Timeout,TC Actv Wait Timeout,TC Wait Timeout,BP Wait Timeout,NSB Test Timeout,FSB Test Timeout,EB Test Timeout,MR Fault limit,MR Fault RC limit,FSB BP Fault Upper limit,FSB BP Fault Lower limit,FSB BC Fault Upper limit,FSB BC Fault Lower limit,EB BP Fault Upper limit,EB BP Fault Lower limit,EB BC Fault Upper limit,EB BC Fault Lower limit,MR Check Time,BIU NSB BP,BIU NSB BC,BIU FSB BP,BIU FSB BC,BIU EB BP,BIU EB BC,Spare 176,Spare 177,Spare 178,Spare 179,Spare 180,Spare 181,Spare 182,Spare 183,Spare 184,Spare 185,Spare 186,Spare 187,Spare 188,Spare 189,Spare 190,Spare 191,Spare 192,Spare 193,Spare 194,Spare 195,Spare 196,Spare 197,Spare 198,Spare 199,Spare 200,Spare 201,Spare 202,Spare 203,Spare 204,Spare 205,Spare 206,Spare 207,Spare 208,Spare 209,Spare 210,Spare 211,Spare 212,Spare 213,Spare 214,Spare 215,Spare 216,Spare 217,Spare 218,Spare 219,Spare 220,Spare 221,Spare 222,Spare 223,Spare 224,Spare 225,Spare 226,Spare 227,Spare 228,Spare 229,Spare 230,Spare 231,Spare 232,Spare 233,Spare 234,Spare 235,Spare 236,Min Rear Dist Over TL for FS Mode,RFID Tag Distance Band Margin,DMI Buzzer for TC appr Dist,Stop and Go TSR delete margin,Flag1,Disable GPS Speed,Disable Formation Slip Skid,Enable pressure sensor check,Enable Brake Fbk Check,Disable Min Tag Link Tol Dist,Enable Dir Validation At 3rd Tag,Enable Non Sig Fun EB,Disable KAVACH Isolation At 0 Speed,En Radio Alternate Cyc Switch,Flag2,SW_NSB_EN,SW_FSB_EN,LEB Prs_SW FBK Inv,NSB Prs_SW FBK Inv,FSB Prs_SW FBK Inv,EB Prs_SW FBK Inv,Traction Cut Fbk Active Low,Traction Cut Drive Active Low,Auto Train Config Enable,Enable ETCS messages,Disable MR Wait,Disable LEB Application,Disable Trac Cut Test,Flag3,FSB Drive FBK Inv,EB Drive FBK Inv,Trac Cut Drive FBK Inv,Enable Section Type from Radio,Flag4,RSM Enable,GPS Slip Skid Disable,SW_LEB_EN,Disable Normal Brake,Disable Service Brake,Disable FSB BP check,Disable BP Sensor,Disable Normal Brake Test,Disable Service Brake Test,Active High NSB,Active High FSB,Disable TLM Ref Len Chk,Disable Brake Sys Hlth Check,LEB Drive FBK Inv,NSB Drive FBK Inv,",
+  "unverified": {
+   "zero_forced": [
+    "Key Request random mod value",
+    "Radio Hole Dist Calc Time"
+   ],
+   "flag_bit_order_assumed": [
+    "Flag2",
+    "Flag3 (bits 1-3)"
+   ]
+  }
+ },
+ "MCFG": {
+  "frame_len": 248,
+  "time_off": 4,
+  "cols": [
+   {
+    "name": "Version",
+    "off": 10,
+    "size": 2,
+    "fmt": "num",
+    "scale": "1",
+    "dec": 0
+   },
+   {
+    "name": "Loco ID",
+    "off": 12,
+    "size": 4,
+    "fmt": "num",
+    "scale": "1",
+    "dec": 0
+   },
+   {
+    "name": "Loco Wheel-1 Dia",
+    "off": 16,
+    "size": 2,
+    "fmt": "num",
+    "scale": "1",
+    "dec": 0
+   },
+   {
+    "name": "Tacho-1 Pulse/rev",
+    "off": 18,
+    "size": 2,
+    "fmt": "num",
+    "scale": "1",
+    "dec": 0
+   },
+   {
+    "name": "Loco Wheel-2 Dia",
+    "off": 20,
+    "size": 2,
+    "fmt": "num",
+    "scale": "1",
+    "dec": 0
+   },
+   {
+    "name": "Tacho-2 Pulse/rev",
+    "off": 22,
+    "size": 2,
+    "fmt": "num",
+    "scale": "1",
+    "dec": 0
+   },
+   {
+    "name": "Radio RSSI Capture Delay",
+    "off": 236,
+    "size": 2,
+    "fmt": "num",
+    "scale": "1",
+    "dec": 0
+   }
+  ],
+  "flags": [
+   {
+    "name": "Flag 1",
+    "off": 238,
+    "size": 2,
+    "fmt": "hex",
+    "bits": [
+     {
+      "name": "Wheel Dia Calib En",
+      "bit": 0
+     },
+     {
+      "name": "Disable Tacho Odo Flt",
+      "bit": 1
+     },
+     {
+      "name": "RFID Dir Sim Enable",
+      "bit": 2
+     },
+     {
+      "name": "Disable Brk Alert msg",
+      "bit": 3
+     },
+     {
+      "name": "DMI Audio Disable",
+      "bit": 4
+     },
+     {
+      "name": "BIU Com Disable",
+      "bit": 5
+     },
+     {
+      "name": "EB Fbk from BIU",
+      "bit": 6
+     },
+     {
+      "name": "Enable CPU-B Radio Log",
+      "bit": 7
+     },
+     {
+      "name": "Enable CPU-B LGM, SHM Log",
+      "bit": 8
+     },
+     {
+      "name": "SPL Log Enable",
+      "bit": 9
+     },
+     {
+      "name": "SHM Enable AT Standstill",
+      "bit": 10
+     },
+     {
+      "name": "Enable Test Brakes",
+      "bit": 11
+     },
+     {
+      "name": "Enable Brake Bypass",
+      "bit": 12
+     },
+     {
+      "name": "Enable All DMI Buttons",
+      "bit": 13
+     },
+     {
+      "name": "Enable Default Keys",
+      "bit": 14
+     },
+     {
+      "name": "Enable min Coll Dist",
+      "bit": 15
+     }
+    ]
+   },
+   {
+    "name": "Flag 2",
+    "off": 240,
+    "size": 2,
+    "fmt": "hex",
+    "bits": [
+     {
+      "name": "Enable ALR DBACK Discard",
+      "bit": 0
+     }
+    ]
+   }
+  ],
+  "header_raw": "Sl No,Date,Time,Version,Loco ID,Loco Wheel-1 Dia,Tacho-1 Pulse/rev,Loco Wheel-2 Dia,Tacho-2 Pulse/rev,Radio RSSI Capture Delay,Flag 1,Wheel Dia Calib En,Disable Tacho Odo Flt,RFID Dir Sim Enable,Disable Brk Alert msg,DMI Audio Disable,BIU Com Disable,EB Fbk from BIU,Enable CPU-B Radio Log,Enable CPU-B LGM, SHM Log,SPL Log Enable,SHM Enable AT Standstill,Enable Test Brakes,Enable Brake Bypass,Enable All DMI Buttons,Enable Default Keys,Enable min Coll Dist,Flag 2,Enable ALR DBACK Discard,"
+ }
+}

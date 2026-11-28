@@ -1,0 +1,6362 @@
+{
+ "log_fields": [
+  {
+   "name": "Flt Code",
+   "size": 2
+  },
+  {
+   "name": "CPU-A Cyc",
+   "size": 2
+  },
+  {
+   "name": "CPU-B Cyc",
+   "size": 2
+  },
+  {
+   "name": "FltData",
+   "size": 4
+  }
+ ],
+ "codes": {
+  "1": {
+   "msg": "CPU-A : Reserved fault Code_1",
+   "rec_code": 16385,
+   "rec_msg": "CPU-A : Reserved fault Code_1 Recovered"
+  },
+  "2": {
+   "msg": "CPU-A : Reserved fault Code_2",
+   "rec_code": 16386,
+   "rec_msg": "CPU-A : Reserved fault Code_2 Recovered"
+  },
+  "3": {
+   "msg": "CPU-A : Reserved fault Code_3",
+   "rec_code": 16387,
+   "rec_msg": "CPU-A : Reserved fault Code_3 Recovered"
+  },
+  "4": {
+   "msg": "CPU-A : Reserved fault Code_4",
+   "rec_code": 16388,
+   "rec_msg": "CPU-A : Reserved fault Code_4 Recovered"
+  },
+  "5": {
+   "msg": "CPU-A : Reserved fault Code_5",
+   "rec_code": 16389,
+   "rec_msg": "CPU-A : Reserved fault Code_5 Recovered"
+  },
+  "6": {
+   "msg": "CPU-A : Reserved fault Code_6",
+   "rec_code": 16390,
+   "rec_msg": "CPU-A : Reserved fault Code_6 Recovered"
+  },
+  "7": {
+   "msg": "CPU-A : Reserved fault Code_7",
+   "rec_code": 16391,
+   "rec_msg": "CPU-A : Reserved fault Code_7 Recovered"
+  },
+  "8": {
+   "msg": "CPU-A : Reserved fault Code_8",
+   "rec_code": 16392,
+   "rec_msg": "CPU-A : Reserved fault Code_8 Recovered"
+  },
+  "9": {
+   "msg": "CPU-A : Reserved fault Code_9",
+   "rec_code": 16393,
+   "rec_msg": "CPU-A : Reserved fault Code_9 Recovered"
+  },
+  "10": {
+   "msg": "CPU-A : Reserved fault Code_10",
+   "rec_code": 16394,
+   "rec_msg": "CPU-A : Reserved fault Code_10 Recovered"
+  },
+  "11": {
+   "msg": "CPU-A : Reserved fault Code_11",
+   "rec_code": 16395,
+   "rec_msg": "CPU-A : Reserved fault Code_11 Recovered"
+  },
+  "12": {
+   "msg": "CPU-A : Reserved fault Code_12",
+   "rec_code": 16396,
+   "rec_msg": "CPU-A : Reserved fault Code_12 Recovered"
+  },
+  "13": {
+   "msg": "CPU-A : Reserved fault Code_13",
+   "rec_code": 16397,
+   "rec_msg": "CPU-A : Reserved fault Code_13 Recovered"
+  },
+  "14": {
+   "msg": "CPU-A : Reserved fault Code_14",
+   "rec_code": 16398,
+   "rec_msg": "CPU-A : Reserved fault Code_14 Recovered"
+  },
+  "15": {
+   "msg": "CPU-A : Reserved fault Code_15",
+   "rec_code": 16399,
+   "rec_msg": "CPU-A : Reserved fault Code_15 Recovered"
+  },
+  "16": {
+   "msg": "CPU-A : Reserved fault Code_16",
+   "rec_code": 16400,
+   "rec_msg": "CPU-A : Reserved fault Code_16 Recovered"
+  },
+  "17": {
+   "msg": "CPU-A : Reserved fault Code_17",
+   "rec_code": 16401,
+   "rec_msg": "CPU-A : Reserved fault Code_17 Recovered"
+  },
+  "18": {
+   "msg": "CPU-A : Reserved fault Code_18",
+   "rec_code": 16402,
+   "rec_msg": "CPU-A : Reserved fault Code_18 Recovered"
+  },
+  "19": {
+   "msg": "CPU-A : Reserved fault Code_19",
+   "rec_code": 16403,
+   "rec_msg": "CPU-A : Reserved fault Code_19 Recovered"
+  },
+  "20": {
+   "msg": "CPU-A : Program Flow Fail",
+   "rec_code": 16404,
+   "rec_msg": "CPU-A : Program Flow Fail Recovered"
+  },
+  "21": {
+   "msg": "CPU-A: Watch Dog Not Working",
+   "rec_code": 16405,
+   "rec_msg": "CPU-A: Watch Dog Not Working Recovered"
+  },
+  "22": {
+   "msg": "CPU-A: Watch Dog Trigger Time Error",
+   "rec_code": 16406,
+   "rec_msg": "CPU-A: Watch Dog Trigger Time Error Recovered"
+  },
+  "23": {
+   "msg": "CPU-A: RAM Test Fail ( Data = 0x00 )",
+   "rec_code": 16407,
+   "rec_msg": "CPU-A: RAM Test Fail ( Data = 0x00 ) Recovered"
+  },
+  "24": {
+   "msg": "CPU-A: RAM Test Fail ( Data = 0x55 )",
+   "rec_code": 16408,
+   "rec_msg": "CPU-A: RAM Test Fail ( Data = 0x55 ) Recovered"
+  },
+  "25": {
+   "msg": "CPU-A: RAM Test Fail ( Data = 0xAA )",
+   "rec_code": 16409,
+   "rec_msg": "CPU-A: RAM Test Fail ( Data = 0xAA ) Recovered"
+  },
+  "26": {
+   "msg": "CPU-A: RAM Test Fail ( Data = 0xFF )",
+   "rec_code": 16410,
+   "rec_msg": "CPU-A: RAM Test Fail ( Data = 0xFF ) Recovered"
+  },
+  "27": {
+   "msg": "CPU-A: RAM Test Fail ( Data = Address )",
+   "rec_code": 16411,
+   "rec_msg": "CPU-A: RAM Test Fail ( Data = Address ) Recovered"
+  },
+  "28": {
+   "msg": "CPU-A: RAM Data Corrupted",
+   "rec_code": 16412,
+   "rec_msg": "CPU-A: RAM Data Corrupted Recovered"
+  },
+  "29": {
+   "msg": "CPU-A: Flash Test Fail (Block 1)",
+   "rec_code": 16413,
+   "rec_msg": "CPU-A: Flash Test Fail (Block 1) Recovered"
+  },
+  "30": {
+   "msg": "CPU-A: Flash Test Fail (Block 2)",
+   "rec_code": 16414,
+   "rec_msg": "CPU-A: Flash Test Fail (Block 2) Recovered"
+  },
+  "31": {
+   "msg": "CPU-A: Flash Test Fail (Block 3)",
+   "rec_code": 16415,
+   "rec_msg": "CPU-A: Flash Test Fail (Block 3) Recovered"
+  },
+  "32": {
+   "msg": "CPU-A: Flash Test Fail (Block 4)",
+   "rec_code": 16416,
+   "rec_msg": "CPU-A: Flash Test Fail (Block 4) Recovered"
+  },
+  "33": {
+   "msg": "CPU-A : Reserved fault Code_33",
+   "rec_code": 16417,
+   "rec_msg": "CPU-A : Reserved fault Code_33 Recovered"
+  },
+  "34": {
+   "msg": "CPU-A : Reserved fault Code_34",
+   "rec_code": 16418,
+   "rec_msg": "CPU-A : Reserved fault Code_34 Recovered"
+  },
+  "35": {
+   "msg": "CPU-A : Reserved fault Code_35",
+   "rec_code": 16419,
+   "rec_msg": "CPU-A : Reserved fault Code_35 Recovered"
+  },
+  "36": {
+   "msg": "CPU-A : Reserved fault Code_36",
+   "rec_code": 16420,
+   "rec_msg": "CPU-A : Reserved fault Code_36 Recovered"
+  },
+  "37": {
+   "msg": "CPU-A: Invalid CPU ID",
+   "rec_code": 16421,
+   "rec_msg": "CPU-A: Invalid CPU ID Recovered"
+  },
+  "38": {
+   "msg": "CPU-A: CPU ALU Faulty",
+   "rec_code": 16422,
+   "rec_msg": "CPU-A: CPU ALU Faulty Recovered"
+  },
+  "39": {
+   "msg": "CPU-A: Clock Source Error",
+   "rec_code": 16423,
+   "rec_msg": "CPU-A: Clock Source Error Recovered"
+  },
+  "40": {
+   "msg": "CPU-A: IPC CAN Loop back Error",
+   "rec_code": 16424,
+   "rec_msg": "CPU-A: IPC CAN Loop back Error Recovered"
+  },
+  "41": {
+   "msg": "CPU-A: EVL CAN Loop back Error",
+   "rec_code": 16425,
+   "rec_msg": "CPU-A: EVL CAN Loop back Error Recovered"
+  },
+  "42": {
+   "msg": "CPU-A: CAN 3 Loop back Error",
+   "rec_code": 16426,
+   "rec_msg": "CPU-A: CAN 3 Loop back Error Recovered"
+  },
+  "43": {
+   "msg": "CPU-A: External Data bus Problem",
+   "rec_code": 16427,
+   "rec_msg": "CPU-A: External Data bus Problem Recovered"
+  },
+  "44": {
+   "msg": "CPU-A: FPGA version Incompatible",
+   "rec_code": 16428,
+   "rec_msg": "CPU-A: FPGA version Incompatible Recovered"
+  },
+  "45": {
+   "msg": "CPU-A: UART1 Loop back error",
+   "rec_code": 16429,
+   "rec_msg": "CPU-A: UART1 Loop back error Recovered"
+  },
+  "46": {
+   "msg": "CPU-A: UART2 Loop back error",
+   "rec_code": 16430,
+   "rec_msg": "CPU-A: UART2 Loop back error Recovered"
+  },
+  "47": {
+   "msg": "CPU-A: UART3 Loop back error",
+   "rec_code": 16431,
+   "rec_msg": "CPU-A: UART3 Loop back error Recovered"
+  },
+  "48": {
+   "msg": "CPU-A: UART4 Loop back error",
+   "rec_code": 16432,
+   "rec_msg": "CPU-A: UART4 Loop back error Recovered"
+  },
+  "49": {
+   "msg": "CPU-A: UART5 Loop back error",
+   "rec_code": 16433,
+   "rec_msg": "CPU-A: UART5 Loop back error Recovered"
+  },
+  "50": {
+   "msg": "CPU-A: UART6 Loop back error",
+   "rec_code": 16434,
+   "rec_msg": "CPU-A: UART6 Loop back error Recovered"
+  },
+  "51": {
+   "msg": "CPU-A: UART7 Loop back error",
+   "rec_code": 16435,
+   "rec_msg": "CPU-A: UART7 Loop back error Recovered"
+  },
+  "52": {
+   "msg": "CPU-A: UART8 Loop back error",
+   "rec_code": 16436,
+   "rec_msg": "CPU-A: UART8 Loop back error Recovered"
+  },
+  "53": {
+   "msg": "CPU-A: UART9 Loop back error",
+   "rec_code": 16437,
+   "rec_msg": "CPU-A: UART9 Loop back error Recovered"
+  },
+  "54": {
+   "msg": "CPU-A: UART10 Loop back error",
+   "rec_code": 16438,
+   "rec_msg": "CPU-A: UART10 Loop back error Recovered"
+  },
+  "55": {
+   "msg": "CPU-A: UART11 Loop back error",
+   "rec_code": 16439,
+   "rec_msg": "CPU-A: UART11 Loop back error Recovered"
+  },
+  "56": {
+   "msg": "CPU-A: UART12 Loop back error",
+   "rec_code": 16440,
+   "rec_msg": "CPU-A: UART12 Loop back error Recovered"
+  },
+  "57": {
+   "msg": "CPU-A: UART13 Loop back error",
+   "rec_code": 16441,
+   "rec_msg": "CPU-A: UART13 Loop back error Recovered"
+  },
+  "58": {
+   "msg": "CPU-A: UART14 Loop back error",
+   "rec_code": 16442,
+   "rec_msg": "CPU-A: UART14 Loop back error Recovered"
+  },
+  "59": {
+   "msg": "CPU-A: UART15 Loop back error",
+   "rec_code": 16443,
+   "rec_msg": "CPU-A: UART15 Loop back error Recovered"
+  },
+  "60": {
+   "msg": "CPU-A: UART16 Loop back error",
+   "rec_code": 16444,
+   "rec_msg": "CPU-A: UART16 Loop back error Recovered"
+  },
+  "61": {
+   "msg": "CPU-A: DIP1 Missing",
+   "rec_code": 16445,
+   "rec_msg": "CPU-A: DIP1 Missing Recovered"
+  },
+  "62": {
+   "msg": "CPU-A: DIP2 Missing",
+   "rec_code": 16446,
+   "rec_msg": "CPU-A: DIP2 Missing Recovered"
+  },
+  "63": {
+   "msg": "CPU-A: DOP Missing",
+   "rec_code": 16447,
+   "rec_msg": "CPU-A: DOP Missing Recovered"
+  },
+  "64": {
+   "msg": "CPU-A: EVL Missing",
+   "rec_code": 16448,
+   "rec_msg": "CPU-A: EVL Missing Recovered"
+  },
+  "65": {
+   "msg": "CPU-A: CARD5 Missing",
+   "rec_code": 16449,
+   "rec_msg": "CPU-A: CARD5 Missing Recovered"
+  },
+  "66": {
+   "msg": "CPU-A: CRD Missing",
+   "rec_code": 16450,
+   "rec_msg": "CPU-A: CRD Missing Recovered"
+  },
+  "67": {
+   "msg": "CPU-A: TACHO Disconnected",
+   "rec_code": 16451,
+   "rec_msg": "CPU-A: TACHO Disconnected Recovered"
+  },
+  "68": {
+   "msg": "CPU-A: CARD8 Missing",
+   "rec_code": 16452,
+   "rec_msg": "CPU-A: CARD8 Missing Recovered"
+  },
+  "69": {
+   "msg": "CPU-A : Reserved fault Code_69",
+   "rec_code": 16453,
+   "rec_msg": "CPU-A : Reserved fault Code_69 Recovered"
+  },
+  "70": {
+   "msg": "CPU-A : Reserved fault Code_70",
+   "rec_code": 16454,
+   "rec_msg": "CPU-A : Reserved fault Code_70 Recovered"
+  },
+  "71": {
+   "msg": "CPU-A: External Config Bad Record",
+   "rec_code": 16455,
+   "rec_msg": "CPU-A: External Config Bad Record Recovered"
+  },
+  "72": {
+   "msg": "CPU-A: External Configuration Data Corrupted",
+   "rec_code": 16456,
+   "rec_msg": "CPU-A: External Configuration Data Corrupted Recovered"
+  },
+  "73": {
+   "msg": "CPU-A: Extenal Configuration Data Limits Error",
+   "rec_code": 16457,
+   "rec_msg": "CPU-A: Extenal Configuration Data Limits Error Recovered"
+  },
+  "74": {
+   "msg": "CPU-A: Internal Configuration Bad Record",
+   "rec_code": 16458,
+   "rec_msg": "CPU-A: Internal Configuration Bad Record Recovered"
+  },
+  "75": {
+   "msg": "CPU-A: Internal Configuration Data Corrupted",
+   "rec_code": 16459,
+   "rec_msg": "CPU-A: Internal Configuration Data Corrupted Recovered"
+  },
+  "76": {
+   "msg": "CPU-A: Intenal Configuration Data Limits Error",
+   "rec_code": 16460,
+   "rec_msg": "CPU-A: Intenal Configuration Data Limits Error Recovered"
+  },
+  "77": {
+   "msg": "CPU-A: Train Configuration Bad Record",
+   "rec_code": 16461,
+   "rec_msg": "CPU-A: Train Configuration Bad Record Recovered"
+  },
+  "78": {
+   "msg": "CPU-A: Train Configuration Data Corrupted",
+   "rec_code": 16462,
+   "rec_msg": "CPU-A: Train Configuration Data Corrupted Recovered"
+  },
+  "79": {
+   "msg": "CPU-A: Train Configuration Data Limits Error",
+   "rec_code": 16463,
+   "rec_msg": "CPU-A: Train Configuration Data Limits Error Recovered"
+  },
+  "80": {
+   "msg": "CPU-A:  Authentation Key Configuration Bad Record",
+   "rec_code": 16464,
+   "rec_msg": "CPU-A:  Authentation Key Configuration Bad Record Recovered"
+  },
+  "81": {
+   "msg": "CPU-A: Authentation Key Configuration Data Corrupted",
+   "rec_code": 16465,
+   "rec_msg": "CPU-A: Authentation Key Configuration Data Corrupted Recovered"
+  },
+  "82": {
+   "msg": "CPU-A:  Authentation Key Configuration Limits Error",
+   "rec_code": 16466,
+   "rec_msg": "CPU-A:  Authentation Key Configuration Limits Error Recovered"
+  },
+  "83": {
+   "msg": "CPU-A: Software Version Mismatch",
+   "rec_code": 16467,
+   "rec_msg": "CPU-A: Software Version Mismatch Recovered"
+  },
+  "84": {
+   "msg": "CPU-A: Software Checksum  Mismatch",
+   "rec_code": 16468,
+   "rec_msg": "CPU-A: Software Checksum  Mismatch Recovered"
+  },
+  "85": {
+   "msg": "CPU-A: External Configuration CRC Mismatch",
+   "rec_code": 16469,
+   "rec_msg": "CPU-A: External Configuration CRC Mismatch Recovered"
+  },
+  "86": {
+   "msg": "CPU-A: Internal Configuration CRC Mismatch",
+   "rec_code": 16470,
+   "rec_msg": "CPU-A: Internal Configuration CRC Mismatch Recovered"
+  },
+  "87": {
+   "msg": "CPU-A: Train Configuration CRC Mismatch",
+   "rec_code": 16471,
+   "rec_msg": "CPU-A: Train Configuration CRC Mismatch Recovered"
+  },
+  "88": {
+   "msg": "CPU-A: Authentication Key CRC Mismatch",
+   "rec_code": 16472,
+   "rec_msg": "CPU-A: Authentication Key CRC Mismatch Recovered"
+  },
+  "89": {
+   "msg": "CPU-A : Train Entry Menu Configuration CRC Mismatch",
+   "rec_code": 16473,
+   "rec_msg": "CPU-A : Train Entry Menu Configuration CRC Mismatch Recovered"
+  },
+  "90": {
+   "msg": "CPU-A : Train Entry Menu Configuration Bad Record",
+   "rec_code": 16474,
+   "rec_msg": "CPU-A : Train Entry Menu Configuration Bad Record Recovered"
+  },
+  "91": {
+   "msg": "CPU-A : Train Entry Menu Configuration Corrupted",
+   "rec_code": 16475,
+   "rec_msg": "CPU-A : Train Entry Menu Configuration Corrupted Recovered"
+  },
+  "92": {
+   "msg": "CPU-A : Train Entry Menu Configuration Limit Error",
+   "rec_code": 16476,
+   "rec_msg": "CPU-A : Train Entry Menu Configuration Limit Error Recovered"
+  },
+  "93": {
+   "msg": "CPU-A : Reserved fault Code_93",
+   "rec_code": 16477,
+   "rec_msg": "CPU-A : Reserved fault Code_93 Recovered"
+  },
+  "94": {
+   "msg": "CPU-A : Reserved fault Code_94",
+   "rec_code": 16478,
+   "rec_msg": "CPU-A : Reserved fault Code_94 Recovered"
+  },
+  "95": {
+   "msg": "CPU-A : Reserved fault Code_95",
+   "rec_code": 16479,
+   "rec_msg": "CPU-A : Reserved fault Code_95 Recovered"
+  },
+  "96": {
+   "msg": "CPU-A : Reserved fault Code_96",
+   "rec_code": 16480,
+   "rec_msg": "CPU-A : Reserved fault Code_96 Recovered"
+  },
+  "97": {
+   "msg": "CPU-A : Reserved fault Code_97",
+   "rec_code": 16481,
+   "rec_msg": "CPU-A : Reserved fault Code_97 Recovered"
+  },
+  "98": {
+   "msg": "CPU-A : Reserved fault Code_98",
+   "rec_code": 16482,
+   "rec_msg": "CPU-A : Reserved fault Code_98 Recovered"
+  },
+  "99": {
+   "msg": "CPU-A: Vital EB Drive 1 Fault",
+   "rec_code": 16483,
+   "rec_msg": "CPU-A: Vital EB Drive 1 Fault Recovered"
+  },
+  "100": {
+   "msg": "CPU-A: Vital EB Drive 2 Fault",
+   "rec_code": 16484,
+   "rec_msg": "CPU-A: Vital EB Drive 2 Fault Recovered"
+  },
+  "101": {
+   "msg": "CPU-A: Service Brake Faulty",
+   "rec_code": 16485,
+   "rec_msg": "CPU-A: Service Brake Faulty Recovered"
+  },
+  "102": {
+   "msg": "CPU-A: Vital EB Brake Fault",
+   "rec_code": 16486,
+   "rec_msg": "CPU-A: Vital EB Brake Fault Recovered"
+  },
+  "103": {
+   "msg": "CPU-A: Vital EB Relay Stuck ON",
+   "rec_code": 16487,
+   "rec_msg": "CPU-A: Vital EB Relay Stuck ON Recovered"
+  },
+  "104": {
+   "msg": "CPU-A: Vital EB Relay Stuck OFF",
+   "rec_code": 16488,
+   "rec_msg": "CPU-A: Vital EB Relay Stuck OFF Recovered"
+  },
+  "105": {
+   "msg": "CPU-A: IPC Link Fail",
+   "rec_code": 16489,
+   "rec_msg": "CPU-A: IPC Link Fail Recovered"
+  },
+  "106": {
+   "msg": "CPU-A: IPC Cycle Start DHS Error",
+   "rec_code": 16490,
+   "rec_msg": "CPU-A: IPC Cycle Start DHS Error Recovered"
+  },
+  "107": {
+   "msg": "CPU-A: IPC Inputs DHS Error",
+   "rec_code": 16491,
+   "rec_msg": "CPU-A: IPC Inputs DHS Error Recovered"
+  },
+  "108": {
+   "msg": "CPU-A: IPC Outputs DHS Error",
+   "rec_code": 16492,
+   "rec_msg": "CPU-A: IPC Outputs DHS Error Recovered"
+  },
+  "109": {
+   "msg": "CPU-A: IPC Cycle End DHS Error",
+   "rec_code": 16493,
+   "rec_msg": "CPU-A: IPC Cycle End DHS Error Recovered"
+  },
+  "110": {
+   "msg": "CPU-A: IPC DIP Mismatch",
+   "rec_code": 16494,
+   "rec_msg": "CPU-A: IPC DIP Mismatch Recovered"
+  },
+  "111": {
+   "msg": "CPU-A: IPC Sensor-1 Speed Mismatch",
+   "rec_code": 16495,
+   "rec_msg": "CPU-A: IPC Sensor-1 Speed Mismatch Recovered"
+  },
+  "112": {
+   "msg": "CPU-A: IPC Sensor-1 Direction Mismatch",
+   "rec_code": 16496,
+   "rec_msg": "CPU-A: IPC Sensor-1 Direction Mismatch Recovered"
+  },
+  "113": {
+   "msg": "CPU-A: IPC DOP Mismatch",
+   "rec_code": 16497,
+   "rec_msg": "CPU-A: IPC DOP Mismatch Recovered"
+  },
+  "114": {
+   "msg": "CPU-A: IPC Cycle Data Mismatch",
+   "rec_code": 16498,
+   "rec_msg": "CPU-A: IPC Cycle Data Mismatch Recovered"
+  },
+  "115": {
+   "msg": "CPU-A: IPC RFID Packet miss",
+   "rec_code": 16499,
+   "rec_msg": "CPU-A: IPC RFID Packet miss Recovered"
+  },
+  "116": {
+   "msg": "CPU-A: IPC STN MA Packet miss",
+   "rec_code": 16500,
+   "rec_msg": "CPU-A: IPC STN MA Packet miss Recovered"
+  },
+  "117": {
+   "msg": "CPU-A: IPC STN EMR Packet miss",
+   "rec_code": 16501,
+   "rec_msg": "CPU-A: IPC STN EMR Packet miss Recovered"
+  },
+  "118": {
+   "msg": "CPU-A: IPC STN ACC Packet miss",
+   "rec_code": 16502,
+   "rec_msg": "CPU-A: IPC STN ACC Packet miss Recovered"
+  },
+  "119": {
+   "msg": "CPU-A: IPC STN TP Packet miss",
+   "rec_code": 16503,
+   "rec_msg": "CPU-A: IPC STN TP Packet miss Recovered"
+  },
+  "120": {
+   "msg": "CPU-A: IPC Loco Packet miss",
+   "rec_code": 16504,
+   "rec_msg": "CPU-A: IPC Loco Packet miss Recovered"
+  },
+  "121": {
+   "msg": "CPU-A: IPC DMI Packet miss",
+   "rec_code": 16505,
+   "rec_msg": "CPU-A: IPC DMI Packet miss Recovered"
+  },
+  "122": {
+   "msg": "CPU-A: IPC BIU Packet miss",
+   "rec_code": 16506,
+   "rec_msg": "CPU-A: IPC BIU Packet miss Recovered"
+  },
+  "123": {
+   "msg": "CPU-A: IPC Config Packet miss",
+   "rec_code": 16507,
+   "rec_msg": "CPU-A: IPC Config Packet miss Recovered"
+  },
+  "124": {
+   "msg": "CPU-A: IPC GPS 1 Packet miss",
+   "rec_code": 16508,
+   "rec_msg": "CPU-A: IPC GPS 1 Packet miss Recovered"
+  },
+  "125": {
+   "msg": "CPU-A: IPC GPS 2 Packet miss",
+   "rec_code": 16509,
+   "rec_msg": "CPU-A: IPC GPS 2 Packet miss Recovered"
+  },
+  "126": {
+   "msg": "CPU-A : Reserved fault Code_126",
+   "rec_code": 16510,
+   "rec_msg": "CPU-A : Reserved fault Code_126 Recovered"
+  },
+  "127": {
+   "msg": "CPU-A : Reserved fault Code_127",
+   "rec_code": 16511,
+   "rec_msg": "CPU-A : Reserved fault Code_127 Recovered"
+  },
+  "128": {
+   "msg": "CPU-A : Reserved fault Code_128",
+   "rec_code": 16512,
+   "rec_msg": "CPU-A : Reserved fault Code_128 Recovered"
+  },
+  "129": {
+   "msg": "CPU-A : Reserved fault Code_129",
+   "rec_code": 16513,
+   "rec_msg": "CPU-A : Reserved fault Code_129 Recovered"
+  },
+  "130": {
+   "msg": "CPU-A : Reserved fault Code_130",
+   "rec_code": 16514,
+   "rec_msg": "CPU-A : Reserved fault Code_130 Recovered"
+  },
+  "131": {
+   "msg": "CPU-A: IPC RFID Packet Mismatch",
+   "rec_code": 16515,
+   "rec_msg": "CPU-A: IPC RFID Packet Mismatch Recovered"
+  },
+  "132": {
+   "msg": "CPU-A: IPC STN MA Packet Mismatch",
+   "rec_code": 16516,
+   "rec_msg": "CPU-A: IPC STN MA Packet Mismatch Recovered"
+  },
+  "133": {
+   "msg": "CPU-A: IPC STN EMR Packet Mismatch",
+   "rec_code": 16517,
+   "rec_msg": "CPU-A: IPC STN EMR Packet Mismatch Recovered"
+  },
+  "134": {
+   "msg": "CPU-A: IPC STN ACC Packet Mismatch",
+   "rec_code": 16518,
+   "rec_msg": "CPU-A: IPC STN ACC Packet Mismatch Recovered"
+  },
+  "135": {
+   "msg": "CPU-A: IPC STN TP Packet Mismatch",
+   "rec_code": 16519,
+   "rec_msg": "CPU-A: IPC STN TP Packet Mismatch Recovered"
+  },
+  "136": {
+   "msg": "CPU-A: IPC Loco Packet Mismatch",
+   "rec_code": 16520,
+   "rec_msg": "CPU-A: IPC Loco Packet Mismatch Recovered"
+  },
+  "137": {
+   "msg": "CPU-A: IPC DMI Packet Mismatch",
+   "rec_code": 16521,
+   "rec_msg": "CPU-A: IPC DMI Packet Mismatch Recovered"
+  },
+  "138": {
+   "msg": "CPU-A: IPC BIU Packet Mismatch",
+   "rec_code": 16522,
+   "rec_msg": "CPU-A: IPC BIU Packet Mismatch Recovered"
+  },
+  "139": {
+   "msg": "CPU-A: IPC Config Packet Mismatch",
+   "rec_code": 16523,
+   "rec_msg": "CPU-A: IPC Config Packet Mismatch Recovered"
+  },
+  "140": {
+   "msg": "CPU-A: IPC GPS 1 Packet Mismatch",
+   "rec_code": 16524,
+   "rec_msg": "CPU-A: IPC GPS 1 Packet Mismatch Recovered"
+  },
+  "141": {
+   "msg": "CPU-A: IPC GPS 2 Packet Mismatch",
+   "rec_code": 16525,
+   "rec_msg": "CPU-A: IPC GPS 2 Packet Mismatch Recovered"
+  },
+  "142": {
+   "msg": "CPU-A : Reserved fault Code_142",
+   "rec_code": 16526,
+   "rec_msg": "CPU-A : Reserved fault Code_142 Recovered"
+  },
+  "143": {
+   "msg": "CPU-A : Reserved fault Code_143",
+   "rec_code": 16527,
+   "rec_msg": "CPU-A : Reserved fault Code_143 Recovered"
+  },
+  "144": {
+   "msg": "CPU-A : Reserved fault Code_144",
+   "rec_code": 16528,
+   "rec_msg": "CPU-A : Reserved fault Code_144 Recovered"
+  },
+  "145": {
+   "msg": "CPU-A : Reserved fault Code_145",
+   "rec_code": 16529,
+   "rec_msg": "CPU-A : Reserved fault Code_145 Recovered"
+  },
+  "146": {
+   "msg": "CPU-A : Reserved fault Code_146",
+   "rec_code": 16530,
+   "rec_msg": "CPU-A : Reserved fault Code_146 Recovered"
+  },
+  "147": {
+   "msg": "CPU-A: IPC TDMA Event Miss",
+   "rec_code": 16531,
+   "rec_msg": "CPU-A: IPC TDMA Event Miss Recovered"
+  },
+  "148": {
+   "msg": "CPU-A: IPC Radio Tx Event Miss",
+   "rec_code": 16532,
+   "rec_msg": "CPU-A: IPC Radio Tx Event Miss Recovered"
+  },
+  "149": {
+   "msg": "CPU-A : Reserved fault Code_149",
+   "rec_code": 16533,
+   "rec_msg": "CPU-A : Reserved fault Code_149 Recovered"
+  },
+  "150": {
+   "msg": "CPU-A : Reserved fault Code_150",
+   "rec_code": 16534,
+   "rec_msg": "CPU-A : Reserved fault Code_150 Recovered"
+  },
+  "151": {
+   "msg": "CPU-A : Reserved fault Code_151",
+   "rec_code": 16535,
+   "rec_msg": "CPU-A : Reserved fault Code_151 Recovered"
+  },
+  "152": {
+   "msg": "CPU-A : Reserved fault Code_152",
+   "rec_code": 16536,
+   "rec_msg": "CPU-A : Reserved fault Code_152 Recovered"
+  },
+  "153": {
+   "msg": "CPU-A : Reserved fault Code_153",
+   "rec_code": 16537,
+   "rec_msg": "CPU-A : Reserved fault Code_153 Recovered"
+  },
+  "154": {
+   "msg": "CPU-A : Reserved fault Code_154",
+   "rec_code": 16538,
+   "rec_msg": "CPU-A : Reserved fault Code_154 Recovered"
+  },
+  "155": {
+   "msg": "CPU-A: SS1 sensor signal 1 Dead",
+   "rec_code": 16539,
+   "rec_msg": "CPU-A: SS1 sensor signal 1 Dead Recovered"
+  },
+  "156": {
+   "msg": "CPU-A: SS1 sensor signal 2 Dead",
+   "rec_code": 16540,
+   "rec_msg": "CPU-A: SS1 sensor signal 2 Dead Recovered"
+  },
+  "157": {
+   "msg": "CPU-A: SS1 sensor signal Mismatch",
+   "rec_code": 16541,
+   "rec_msg": "CPU-A: SS1 sensor signal Mismatch Recovered"
+  },
+  "158": {
+   "msg": "CPU-A: SS2 sensor signal 1 Dead",
+   "rec_code": 16542,
+   "rec_msg": "CPU-A: SS2 sensor signal 1 Dead Recovered"
+  },
+  "159": {
+   "msg": "CPU-A: SS2 sensor signal 2 Dead",
+   "rec_code": 16543,
+   "rec_msg": "CPU-A: SS2 sensor signal 2 Dead Recovered"
+  },
+  "160": {
+   "msg": "CPU-A: SS2 sensor signal Mismatch",
+   "rec_code": 16544,
+   "rec_msg": "CPU-A: SS2 sensor signal Mismatch Recovered"
+  },
+  "161": {
+   "msg": "CPU-A: Tacho Dead By Tag Distance",
+   "rec_code": 16545,
+   "rec_msg": "CPU-A: Tacho Dead By Tag Distance Recovered"
+  },
+  "162": {
+   "msg": "CPU-A: Tacho Dead By GPS Speed",
+   "rec_code": 16546,
+   "rec_msg": "CPU-A: Tacho Dead By GPS Speed Recovered"
+  },
+  "163": {
+   "msg": "CPU-A: Excess Odo error -  warning",
+   "rec_code": 16547,
+   "rec_msg": "CPU-A: Excess Odo error -  warning Recovered"
+  },
+  "164": {
+   "msg": "CPU-A: RFID Normal Tag Missed",
+   "rec_code": 16548,
+   "rec_msg": "CPU-A: RFID Normal Tag Missed Recovered"
+  },
+  "165": {
+   "msg": "CPU-A: Consequent Normal Tag Missed",
+   "rec_code": 16549,
+   "rec_msg": "CPU-A: Consequent Normal Tag Missed Recovered"
+  },
+  "166": {
+   "msg": "CPU-A: Wrong Wheel Dia Odo Fault",
+   "rec_code": 16550,
+   "rec_msg": "CPU-A: Wrong Wheel Dia Odo Fault - Fault Recovered"
+  },
+  "167": {
+   "msg": "CPU-A : 3+ tags missing",
+   "rec_code": 16551,
+   "rec_msg": "CPU-A : 3+ tags missing Recovered"
+  },
+  "168": {
+   "msg": "CPU-A : Reserved fault Code_168",
+   "rec_code": 16552,
+   "rec_msg": "CPU-A : Reserved fault Code_168 Recovered"
+  },
+  "169": {
+   "msg": "CPU-A : Reserved fault Code_169",
+   "rec_code": 16553,
+   "rec_msg": "CPU-A : Reserved fault Code_169 Recovered"
+  },
+  "170": {
+   "msg": "CPU-A: EVL Link fail",
+   "rec_code": 16554,
+   "rec_msg": "CPU-A: EVL Link fail Recovered"
+  },
+  "171": {
+   "msg": "CPU-A : Reserved fault Code_171",
+   "rec_code": 16555,
+   "rec_msg": "CPU-A : Reserved fault Code_171 Recovered"
+  },
+  "172": {
+   "msg": "CPU-A : Reserved fault Code_172",
+   "rec_code": 16556,
+   "rec_msg": "CPU-A : Reserved fault Code_172 Recovered"
+  },
+  "173": {
+   "msg": "CPU-A : Reserved fault Code_173",
+   "rec_code": 16557,
+   "rec_msg": "CPU-A : Reserved fault Code_173 Recovered"
+  },
+  "174": {
+   "msg": "CPU-A : Reserved fault Code_174",
+   "rec_code": 16558,
+   "rec_msg": "CPU-A : Reserved fault Code_174 Recovered"
+  },
+  "175": {
+   "msg": "CPU-A : Reserved fault Code_175",
+   "rec_code": 16559,
+   "rec_msg": "CPU-A : Reserved fault Code_175 Recovered"
+  },
+  "176": {
+   "msg": "CPU-A : Reserved fault Code_176",
+   "rec_code": 16560,
+   "rec_msg": "CPU-A : Reserved fault Code_176 Recovered"
+  },
+  "177": {
+   "msg": "CPU-A : Reserved fault Code_177",
+   "rec_code": 16561,
+   "rec_msg": "CPU-A : Reserved fault Code_177 Recovered"
+  },
+  "178": {
+   "msg": "CPU-A : Reserved fault Code_178",
+   "rec_code": 16562,
+   "rec_msg": "CPU-A : Reserved fault Code_178 Recovered"
+  },
+  "179": {
+   "msg": "CPU-A : Reserved fault Code_179",
+   "rec_code": 16563,
+   "rec_msg": "CPU-A : Reserved fault Code_179 Recovered"
+  },
+  "180": {
+   "msg": "CPU-A: GPS 1 Configuration Error",
+   "rec_code": 16564,
+   "rec_msg": "CPU-A: GPS 1 Configuration Error Recovered"
+  },
+  "181": {
+   "msg": "CPU-A: GPS 2 Configuration Error",
+   "rec_code": 16565,
+   "rec_msg": "CPU-A: GPS 2 Configuration Error Recovered"
+  },
+  "182": {
+   "msg": "CPU-A: GPS 1 Communication Link Fail",
+   "rec_code": 16566,
+   "rec_msg": "CPU-A: GPS 1 Communication Link Fail Recovered"
+  },
+  "183": {
+   "msg": "CPU-A: GPS 2 Communication Link Fail",
+   "rec_code": 16567,
+   "rec_msg": "CPU-A: GPS 2 Communication Link Fail Recovered"
+  },
+  "184": {
+   "msg": "CPU-A: GPS 1 Data Integrity Fail",
+   "rec_code": 16568,
+   "rec_msg": "CPU-A: GPS 1 Data Integrity Fail Recovered"
+  },
+  "185": {
+   "msg": "CPU-A: GPS 2 Data Integrity Fail",
+   "rec_code": 16569,
+   "rec_msg": "CPU-A: GPS 2 Data Integrity Fail Recovered"
+  },
+  "186": {
+   "msg": "CPU-A: GPS 1 PPS Missed",
+   "rec_code": 16570,
+   "rec_msg": "CPU-A: GPS 1 PPS Missed Recovered"
+  },
+  "187": {
+   "msg": "CPU-A: GPS 2 PPS Missed",
+   "rec_code": 16571,
+   "rec_msg": "CPU-A: GPS 2 PPS Missed Recovered"
+  },
+  "188": {
+   "msg": "CPU-A: GPS Frame Mismatch",
+   "rec_code": 16572,
+   "rec_msg": "CPU-A: GPS Frame Mismatch Recovered"
+  },
+  "189": {
+   "msg": "CPU-A : Reserved fault Code_189",
+   "rec_code": 16573,
+   "rec_msg": "CPU-A : Reserved fault Code_189 Recovered"
+  },
+  "190": {
+   "msg": "CPU-A: RFID 1 Configuration Error",
+   "rec_code": 16574,
+   "rec_msg": "CPU-A: RFID 1 Configuration Error Recovered"
+  },
+  "191": {
+   "msg": "CPU-A: RFID 2 Configuration Error",
+   "rec_code": 16575,
+   "rec_msg": "CPU-A: RFID 2 Configuration Error Recovered"
+  },
+  "192": {
+   "msg": "CPU-A: RFID 1 Link Fail",
+   "rec_code": 16576,
+   "rec_msg": "CPU-A: RFID 1 Link Fail Recovered"
+  },
+  "193": {
+   "msg": "CPU-A: RFID 2 Link Fail",
+   "rec_code": 16577,
+   "rec_msg": "CPU-A: RFID 2 Link Fail Recovered"
+  },
+  "194": {
+   "msg": "CPU-A: Tag Missed By Reader 1",
+   "rec_code": 16578,
+   "rec_msg": "CPU-A: Tag Missed By Reader 1 Recovered"
+  },
+  "195": {
+   "msg": "CPU-A: Tag Missed By Reader 2",
+   "rec_code": 16579,
+   "rec_msg": "CPU-A: Tag Missed By Reader 2 Recovered"
+  },
+  "196": {
+   "msg": "CPU-A: Duplicate Tag Missed",
+   "rec_code": 16580,
+   "rec_msg": "CPU-A: Duplicate Tag Missed Recovered"
+  },
+  "197": {
+   "msg": "CPU-A: Duplicate Tag Data Error",
+   "rec_code": 16581,
+   "rec_msg": "CPU-A: Duplicate Tag Data Error Recovered"
+  },
+  "198": {
+   "msg": "CPU-A: RFID 1 Link Warning",
+   "rec_code": 16582,
+   "rec_msg": "CPU-A: RFID 1 Link Warning Recovered"
+  },
+  "199": {
+   "msg": "CPU-A: RFID 2 Link Warning",
+   "rec_code": 16583,
+   "rec_msg": "CPU-A: RFID 2 Link Warning Recovered"
+  },
+  "200": {
+   "msg": "CPU-A: Radio 2 Diag Link Fail",
+   "rec_code": 16584,
+   "rec_msg": "CPU-A: Radio 2 Diag Link Fail Recovered"
+  },
+  "201": {
+   "msg": "CPU-A: Radio 1 Diag Link Fail",
+   "rec_code": 16585,
+   "rec_msg": "CPU-A: Radio 1 Diag Link Fail Recovered"
+  },
+  "202": {
+   "msg": "CPU-A: Radio 2 Error State",
+   "rec_code": 16586,
+   "rec_msg": "CPU-A: Radio 2 Error State Recovered"
+  },
+  "203": {
+   "msg": "CPU-A: Radio 1 Error State",
+   "rec_code": 16587,
+   "rec_msg": "CPU-A: Radio 1 Error State Recovered"
+  },
+  "204": {
+   "msg": "CPU-A : Reserved fault Code_204",
+   "rec_code": 16588,
+   "rec_msg": "CPU-A : Reserved fault Code_204 Recovered"
+  },
+  "205": {
+   "msg": "CPU-A : Reserved fault Code_205",
+   "rec_code": 16589,
+   "rec_msg": "CPU-A : Reserved fault Code_205 Recovered"
+  },
+  "206": {
+   "msg": "CPU-A : Reserved fault Code_206",
+   "rec_code": 16590,
+   "rec_msg": "CPU-A : Reserved fault Code_206 Recovered"
+  },
+  "207": {
+   "msg": "CPU-A : Reserved fault Code_207",
+   "rec_code": 16591,
+   "rec_msg": "CPU-A : Reserved fault Code_207 Recovered"
+  },
+  "208": {
+   "msg": "CPU-A : Reserved fault Code_208",
+   "rec_code": 16592,
+   "rec_msg": "CPU-A : Reserved fault Code_208 Recovered"
+  },
+  "209": {
+   "msg": "CPU-A : Reserved fault Code_209",
+   "rec_code": 16593,
+   "rec_msg": "CPU-A : Reserved fault Code_209 Recovered"
+  },
+  "210": {
+   "msg": "CPU-A: CAB 1 Display Main Channel link Fail",
+   "rec_code": 16594,
+   "rec_msg": "CPU-A: CAB 1 Display Main Channel link Fail Recovered"
+  },
+  "211": {
+   "msg": "CPU-A: CAB 2 Display Main Channel link Fail",
+   "rec_code": 16595,
+   "rec_msg": "CPU-A: CAB 2 Display Main Channel link Fail Recovered"
+  },
+  "212": {
+   "msg": "CPU-A: CAB 1 Display Redundant  Channel link Fail",
+   "rec_code": 16596,
+   "rec_msg": "CPU-A: CAB 1 Display Redundant  Channel link Fail Recovered"
+  },
+  "213": {
+   "msg": "CPU-A: CAB 2 Display Redundant  Channel link Fail",
+   "rec_code": 16597,
+   "rec_msg": "CPU-A: CAB 2 Display Redundant  Channel link Fail Recovered"
+  },
+  "214": {
+   "msg": "CPU-A : Reserved fault Code_214",
+   "rec_code": 16598,
+   "rec_msg": "CPU-A : Reserved fault Code_214 Recovered"
+  },
+  "215": {
+   "msg": "CPU-A : Reserved fault Code_215",
+   "rec_code": 16599,
+   "rec_msg": "CPU-A : Reserved fault Code_215 Recovered"
+  },
+  "216": {
+   "msg": "CPU-A : Reserved fault Code_216",
+   "rec_code": 16600,
+   "rec_msg": "CPU-A : Reserved fault Code_216 Recovered"
+  },
+  "217": {
+   "msg": "CPU-A : Reserved fault Code_217",
+   "rec_code": 16601,
+   "rec_msg": "CPU-A : Reserved fault Code_217 Recovered"
+  },
+  "218": {
+   "msg": "CPU-A : Reserved fault Code_218",
+   "rec_code": 16602,
+   "rec_msg": "CPU-A : Reserved fault Code_218 Recovered"
+  },
+  "219": {
+   "msg": "CPU-A : Reserved fault Code_219",
+   "rec_code": 16603,
+   "rec_msg": "CPU-A : Reserved fault Code_219 Recovered"
+  },
+  "220": {
+   "msg": "CPU-A: BIU Link Fail",
+   "rec_code": 16604,
+   "rec_msg": "CPU-A: BIU Link Fail Recovered"
+  },
+  "221": {
+   "msg": "CPU-A: Brake System Health Fail",
+   "rec_code": 16605,
+   "rec_msg": "CPU-A: Brake System Health Fail Recovered"
+  },
+  "222": {
+   "msg": "CPU-A : Reserved fault Code_222",
+   "rec_code": 16606,
+   "rec_msg": "CPU-A : Reserved fault Code_222 Recovered"
+  },
+  "223": {
+   "msg": "CPU-A: IPC Loco Regular transmit Packet miss",
+   "rec_code": 16607,
+   "rec_msg": "CPU-A: IPC Loco Regular transmit Packet miss Recovered"
+  },
+  "224": {
+   "msg": "CPU-A: IPC Loco Access Request transmit Packet miss",
+   "rec_code": 16608,
+   "rec_msg": "CPU-A: IPC Loco Access Request transmit Packet miss Recovered"
+  },
+  "225": {
+   "msg": "CPU-A: IPC DMI transmit Packet miss",
+   "rec_code": 16609,
+   "rec_msg": "CPU-A: IPC DMI transmit Packet miss Recovered"
+  },
+  "226": {
+   "msg": "CPU-A: IPC BIU transmit Packet miss",
+   "rec_code": 16610,
+   "rec_msg": "CPU-A: IPC BIU transmit Packet miss Recovered"
+  },
+  "227": {
+   "msg": "CPU-A : Reserved fault Code_227",
+   "rec_code": 16611,
+   "rec_msg": "CPU-A : Reserved fault Code_227 Recovered"
+  },
+  "228": {
+   "msg": "CPU-A : Reserved fault Code_228",
+   "rec_code": 16612,
+   "rec_msg": "CPU-A : Reserved fault Code_228 Recovered"
+  },
+  "229": {
+   "msg": "CPU-A : Reserved fault Code_229",
+   "rec_code": 16613,
+   "rec_msg": "CPU-A : Reserved fault Code_229 Recovered"
+  },
+  "230": {
+   "msg": "CPU-A : Reserved fault Code_230",
+   "rec_code": 16614,
+   "rec_msg": "CPU-A : Reserved fault Code_230 Recovered"
+  },
+  "231": {
+   "msg": "CPU-A : Reserved fault Code_231",
+   "rec_code": 16615,
+   "rec_msg": "CPU-A : Reserved fault Code_231 Recovered"
+  },
+  "232": {
+   "msg": "CPU-A : Reserved fault Code_232",
+   "rec_code": 16616,
+   "rec_msg": "CPU-A : Reserved fault Code_232 Recovered"
+  },
+  "233": {
+   "msg": "CPU-A: IPC Loco Regular transmit Packet mismatch",
+   "rec_code": 16617,
+   "rec_msg": "CPU-A: IPC Loco Regular transmit Packet mismatch Recovered"
+  },
+  "234": {
+   "msg": "CPU-A: IPC Loco Access Request transmit Packet mismatch",
+   "rec_code": 16618,
+   "rec_msg": "CPU-A: IPC Loco Access Request transmit Packet mismatch Recovered"
+  },
+  "235": {
+   "msg": "CPU-A: IPC DMI transmit Packet mismatch",
+   "rec_code": 16619,
+   "rec_msg": "CPU-A: IPC DMI transmit Packet mismatch Recovered"
+  },
+  "236": {
+   "msg": "CPU-A: IPC BIU transmit Packet mismatch",
+   "rec_code": 16620,
+   "rec_msg": "CPU-A: IPC BIU transmit Packet mismatch Recovered"
+  },
+  "237": {
+   "msg": "CPU-A : Reserved fault Code_237",
+   "rec_code": 16621,
+   "rec_msg": "CPU-A : Reserved fault Code_237 Recovered"
+  },
+  "238": {
+   "msg": "CPU-A : Reserved fault Code_238",
+   "rec_code": 16622,
+   "rec_msg": "CPU-A : Reserved fault Code_238 Recovered"
+  },
+  "239": {
+   "msg": "CPU-A : Reserved fault Code_239",
+   "rec_code": 16623,
+   "rec_msg": "CPU-A : Reserved fault Code_239 Recovered"
+  },
+  "240": {
+   "msg": "CPU-A : Reserved fault Code_240",
+   "rec_code": 16624,
+   "rec_msg": "CPU-A : Reserved fault Code_240 Recovered"
+  },
+  "241": {
+   "msg": "CPU-A : Reserved fault Code_241",
+   "rec_code": 16625,
+   "rec_msg": "CPU-A : Reserved fault Code_241 Recovered"
+  },
+  "242": {
+   "msg": "CPU-A : Reserved fault Code_242",
+   "rec_code": 16626,
+   "rec_msg": "CPU-A : Reserved fault Code_242 Recovered"
+  },
+  "243": {
+   "msg": "CPU-A: IPC Sensor-2 Speed Mismatch",
+   "rec_code": 16627,
+   "rec_msg": "CPU-A: IPC Sensor-2 Speed Mismatch Recovered"
+  },
+  "244": {
+   "msg": "CPU-A: IPC Sensor-2 Direction Mismatch",
+   "rec_code": 16628,
+   "rec_msg": "CPU-A: IPC Sensor-2 Direction Mismatch Recovered"
+  },
+  "245": {
+   "msg": "CPU-A: Both Sensors Speed Mismatch",
+   "rec_code": 16629,
+   "rec_msg": "CPU-A: Both Sensors Speed Mismatch Recovered"
+  },
+  "246": {
+   "msg": "CPU-A: Both Sensors Direction Mismatch",
+   "rec_code": 16630,
+   "rec_msg": "CPU-A: Both Sensors Direction Mismatch Recovered"
+  },
+  "247": {
+   "msg": "CPU-A : Reserved fault Code_247",
+   "rec_code": 16631,
+   "rec_msg": "CPU-A : Reserved fault Code_247 Recovered"
+  },
+  "248": {
+   "msg": "CPU-A : Reserved fault Code_248",
+   "rec_code": 16632,
+   "rec_msg": "CPU-A : Reserved fault Code_248 Recovered"
+  },
+  "249": {
+   "msg": "CPU-A : Reserved fault Code_249",
+   "rec_code": 16633,
+   "rec_msg": "CPU-A : Reserved fault Code_249 Recovered"
+  },
+  "250": {
+   "msg": "CPU-A : Reserved fault Code_250",
+   "rec_code": 16634,
+   "rec_msg": "CPU-A : Reserved fault Code_250 Recovered"
+  },
+  "251": {
+   "msg": "CPU-A : Reserved fault Code_251",
+   "rec_code": 16635,
+   "rec_msg": "CPU-A : Reserved fault Code_251 Recovered"
+  },
+  "252": {
+   "msg": "CPU-A : Reserved fault Code_252",
+   "rec_code": 16636,
+   "rec_msg": "CPU-A : Reserved fault Code_252 Recovered"
+  },
+  "253": {
+   "msg": "CPU-A : Reserved fault Code_253",
+   "rec_code": 16637,
+   "rec_msg": "CPU-A : Reserved fault Code_253 Recovered"
+  },
+  "254": {
+   "msg": "CPU-A : Reserved fault Code_254",
+   "rec_code": 16638,
+   "rec_msg": "CPU-A : Reserved fault Code_254 Recovered"
+  },
+  "255": {
+   "msg": "CPU-A : Reserved fault Code_255",
+   "rec_code": 16639,
+   "rec_msg": "CPU-A : Reserved fault Code_255 Recovered"
+  },
+  "256": {
+   "msg": "CPU-A: Brake Bypassed",
+   "rec_code": 16640,
+   "rec_msg": "CPU-A: Brake Bypassed Recovered"
+  },
+  "257": {
+   "msg": "CPU-A: AIP Link Fail",
+   "rec_code": 16641,
+   "rec_msg": "CPU-A: AIP Link Fail Recovered"
+  },
+  "258": {
+   "msg": "CPU-A: AIP Health Fail",
+   "rec_code": 16642,
+   "rec_msg": "CPU-A: AIP Health Fail Recovered"
+  },
+  "259": {
+   "msg": "CPU-A : Error Code Log",
+   "rec_code": 16643,
+   "rec_msg": "CPU-A : Error Code Log Recovered"
+  },
+  "260": {
+   "msg": "CPU-A : Fault Code Log",
+   "rec_code": 16644,
+   "rec_msg": "CPU-A : Fault Code Log Recovered"
+  },
+  "261": {
+   "msg": "CPU-A : Sensor 1 Speed Switch",
+   "rec_code": 16645,
+   "rec_msg": "CPU-A :Sensor 1 Speed Switch Recovered"
+  },
+  "262": {
+   "msg": "CPU-A : Sensor 2 Speed Switch",
+   "rec_code": 16646,
+   "rec_msg": "CPU-A : Sensor 2 Speed Switch Recovered"
+  },
+  "263": {
+   "msg": "CPU-A : Reserved fault Code_263",
+   "rec_code": 16647,
+   "rec_msg": "CPU-A : Reserved fault Code_263 Recovered"
+  },
+  "264": {
+   "msg": "CPU-A : Reserved fault Code_264",
+   "rec_code": 16648,
+   "rec_msg": "CPU-A : Reserved fault Code_264 Recovered"
+  },
+  "265": {
+   "msg": "CPU-A : Reserved fault Code_265",
+   "rec_code": 16649,
+   "rec_msg": "CPU-A : Reserved fault Code_265 Recovered"
+  },
+  "266": {
+   "msg": "CPU-A : Reserved fault Code_266",
+   "rec_code": 16650,
+   "rec_msg": "CPU-A : Reserved fault Code_266 Recovered"
+  },
+  "267": {
+   "msg": "CPU-A : Reserved fault Code_267",
+   "rec_code": 16651,
+   "rec_msg": "CPU-A : Reserved fault Code_267 Recovered"
+  },
+  "268": {
+   "msg": "CPU-A : Reserved fault Code_268",
+   "rec_code": 16652,
+   "rec_msg": "CPU-A : Reserved fault Code_268 Recovered"
+  },
+  "269": {
+   "msg": "CPU-A : Reserved fault Code_269",
+   "rec_code": 16653,
+   "rec_msg": "CPU-A : Reserved fault Code_269 Recovered"
+  },
+  "270": {
+   "msg": "CPU-A : Reserved fault Code_270",
+   "rec_code": 16654,
+   "rec_msg": "CPU-A : Reserved fault Code_270 Recovered"
+  },
+  "271": {
+   "msg": "CPU-A : Reserved fault Code_271",
+   "rec_code": 16655,
+   "rec_msg": "CPU-A : Reserved fault Code_271 Recovered"
+  },
+  "272": {
+   "msg": "CPU-A : Reserved fault Code_272",
+   "rec_code": 16656,
+   "rec_msg": "CPU-A : Reserved fault Code_272 Recovered"
+  },
+  "273": {
+   "msg": "CPU-A : Reserved fault Code_273",
+   "rec_code": 16657,
+   "rec_msg": "CPU-A : Reserved fault Code_273 Recovered"
+  },
+  "274": {
+   "msg": "CPU-A : Reserved fault Code_274",
+   "rec_code": 16658,
+   "rec_msg": "CPU-A : Reserved fault Code_274 Recovered"
+  },
+  "275": {
+   "msg": "CPU-A : Reserved fault Code_275",
+   "rec_code": 16659,
+   "rec_msg": "CPU-A : Reserved fault Code_275 Recovered"
+  },
+  "276": {
+   "msg": "CPU-A : Reserved fault Code_276",
+   "rec_code": 16660,
+   "rec_msg": "CPU-A : Reserved fault Code_276 Recovered"
+  },
+  "277": {
+   "msg": "CPU-A : Reserved fault Code_277",
+   "rec_code": 16661,
+   "rec_msg": "CPU-A : Reserved fault Code_277 Recovered"
+  },
+  "278": {
+   "msg": "CPU-A : Reserved fault Code_278",
+   "rec_code": 16662,
+   "rec_msg": "CPU-A : Reserved fault Code_278 Recovered"
+  },
+  "279": {
+   "msg": "CPU-A : Reserved fault Code_279",
+   "rec_code": 16663,
+   "rec_msg": "CPU-A : Reserved fault Code_279 Recovered"
+  },
+  "280": {
+   "msg": "CPU-A : Reserved fault Code_280",
+   "rec_code": 16664,
+   "rec_msg": "CPU-A : Reserved fault Code_280 Recovered"
+  },
+  "281": {
+   "msg": "CPU-A : Reserved fault Code_281",
+   "rec_code": 16665,
+   "rec_msg": "CPU-A : Reserved fault Code_281 Recovered"
+  },
+  "282": {
+   "msg": "CPU-A : Reserved fault Code_282",
+   "rec_code": 16666,
+   "rec_msg": "CPU-A : Reserved fault Code_282 Recovered"
+  },
+  "283": {
+   "msg": "CPU-A : Reserved fault Code_283",
+   "rec_code": 16667,
+   "rec_msg": "CPU-A : Reserved fault Code_283 Recovered"
+  },
+  "284": {
+   "msg": "CPU-A : Reserved fault Code_284",
+   "rec_code": 16668,
+   "rec_msg": "CPU-A : Reserved fault Code_284 Recovered"
+  },
+  "285": {
+   "msg": "CPU-A : Reserved fault Code_285",
+   "rec_code": 16669,
+   "rec_msg": "CPU-A : Reserved fault Code_285 Recovered"
+  },
+  "286": {
+   "msg": "CPU-A : Reserved fault Code_286",
+   "rec_code": 16670,
+   "rec_msg": "CPU-A : Reserved fault Code_286 Recovered"
+  },
+  "287": {
+   "msg": "CPU-A : Reserved fault Code_287",
+   "rec_code": 16671,
+   "rec_msg": "CPU-A : Reserved fault Code_287 Recovered"
+  },
+  "288": {
+   "msg": "CPU-A : Reserved fault Code_288",
+   "rec_code": 16672,
+   "rec_msg": "CPU-A : Reserved fault Code_288 Recovered"
+  },
+  "289": {
+   "msg": "CPU-A : Reserved fault Code_289",
+   "rec_code": 16673,
+   "rec_msg": "CPU-A : Reserved fault Code_289 Recovered"
+  },
+  "290": {
+   "msg": "CPU-A : Reserved fault Code_290",
+   "rec_code": 16674,
+   "rec_msg": "CPU-A : Reserved fault Code_290 Recovered"
+  },
+  "291": {
+   "msg": "CPU-A : Reserved fault Code_291",
+   "rec_code": 16675,
+   "rec_msg": "CPU-A : Reserved fault Code_291 Recovered"
+  },
+  "292": {
+   "msg": "CPU-A : Reserved fault Code_292",
+   "rec_code": 16676,
+   "rec_msg": "CPU-A : Reserved fault Code_292 Recovered"
+  },
+  "293": {
+   "msg": "CPU-A : Reserved fault Code_293",
+   "rec_code": 16677,
+   "rec_msg": "CPU-A : Reserved fault Code_293 Recovered"
+  },
+  "294": {
+   "msg": "CPU-A : Reserved fault Code_294",
+   "rec_code": 16678,
+   "rec_msg": "CPU-A : Reserved fault Code_294 Recovered"
+  },
+  "295": {
+   "msg": "CPU-A : Reserved fault Code_295",
+   "rec_code": 16679,
+   "rec_msg": "CPU-A : Reserved fault Code_295 Recovered"
+  },
+  "296": {
+   "msg": "CPU-A : Reserved fault Code_296",
+   "rec_code": 16680,
+   "rec_msg": "CPU-A : Reserved fault Code_296 Recovered"
+  },
+  "297": {
+   "msg": "CPU-A : Reserved fault Code_297",
+   "rec_code": 16681,
+   "rec_msg": "CPU-A : Reserved fault Code_297 Recovered"
+  },
+  "298": {
+   "msg": "CPU-A : Reserved fault Code_298",
+   "rec_code": 16682,
+   "rec_msg": "CPU-A : Reserved fault Code_298 Recovered"
+  },
+  "299": {
+   "msg": "CPU-A : Reserved fault Code_299",
+   "rec_code": 16683,
+   "rec_msg": "CPU-A : Reserved fault Code_299 Recovered"
+  },
+  "300": {
+   "msg": "CPU-A : Reserved fault Code_300",
+   "rec_code": 16684,
+   "rec_msg": "CPU-A : Reserved fault Code_300 Recovered"
+  },
+  "301": {
+   "msg": "CPU-A : Reserved fault Code_301",
+   "rec_code": 16685,
+   "rec_msg": "CPU-A : Reserved fault Code_301 Recovered"
+  },
+  "302": {
+   "msg": "CPU-A : Reserved fault Code_302",
+   "rec_code": 16686,
+   "rec_msg": "CPU-A : Reserved fault Code_302 Recovered"
+  },
+  "303": {
+   "msg": "CPU-A : Reserved fault Code_303",
+   "rec_code": 16687,
+   "rec_msg": "CPU-A : Reserved fault Code_303 Recovered"
+  },
+  "304": {
+   "msg": "CPU-A : Reserved fault Code_304",
+   "rec_code": 16688,
+   "rec_msg": "CPU-A : Reserved fault Code_304 Recovered"
+  },
+  "305": {
+   "msg": "CPU-A : Reserved fault Code_305",
+   "rec_code": 16689,
+   "rec_msg": "CPU-A : Reserved fault Code_305 Recovered"
+  },
+  "306": {
+   "msg": "CPU-A : Reserved fault Code_306",
+   "rec_code": 16690,
+   "rec_msg": "CPU-A : Reserved fault Code_306 Recovered"
+  },
+  "307": {
+   "msg": "CPU-A : Reserved fault Code_307",
+   "rec_code": 16691,
+   "rec_msg": "CPU-A : Reserved fault Code_307 Recovered"
+  },
+  "308": {
+   "msg": "CPU-A : Reserved fault Code_308",
+   "rec_code": 16692,
+   "rec_msg": "CPU-A : Reserved fault Code_308 Recovered"
+  },
+  "309": {
+   "msg": "CPU-A : Reserved fault Code_309",
+   "rec_code": 16693,
+   "rec_msg": "CPU-A : Reserved fault Code_309 Recovered"
+  },
+  "310": {
+   "msg": "CPU-A : Reserved fault Code_310",
+   "rec_code": 16694,
+   "rec_msg": "CPU-A : Reserved fault Code_310 Recovered"
+  },
+  "311": {
+   "msg": "CPU-A : Reserved fault Code_311",
+   "rec_code": 16695,
+   "rec_msg": "CPU-A : Reserved fault Code_311 Recovered"
+  },
+  "312": {
+   "msg": "CPU-A : Reserved fault Code_312",
+   "rec_code": 16696,
+   "rec_msg": "CPU-A : Reserved fault Code_312 Recovered"
+  },
+  "313": {
+   "msg": "CPU-A : Reserved fault Code_313",
+   "rec_code": 16697,
+   "rec_msg": "CPU-A : Reserved fault Code_313 Recovered"
+  },
+  "314": {
+   "msg": "CPU-A : Reserved fault Code_314",
+   "rec_code": 16698,
+   "rec_msg": "CPU-A : Reserved fault Code_314 Recovered"
+  },
+  "315": {
+   "msg": "CPU-A : Reserved fault Code_315",
+   "rec_code": 16699,
+   "rec_msg": "CPU-A : Reserved fault Code_315 Recovered"
+  },
+  "316": {
+   "msg": "CPU-A : Reserved fault Code_316",
+   "rec_code": 16700,
+   "rec_msg": "CPU-A : Reserved fault Code_316 Recovered"
+  },
+  "317": {
+   "msg": "CPU-A : Reserved fault Code_317",
+   "rec_code": 16701,
+   "rec_msg": "CPU-A : Reserved fault Code_317 Recovered"
+  },
+  "318": {
+   "msg": "CPU-A : Reserved fault Code_318",
+   "rec_code": 16702,
+   "rec_msg": "CPU-A : Reserved fault Code_318 Recovered"
+  },
+  "319": {
+   "msg": "CPU-A : Reserved fault Code_319",
+   "rec_code": 16703,
+   "rec_msg": "CPU-A : Reserved fault Code_319 Recovered"
+  },
+  "320": {
+   "msg": "CPU-A : Reserved fault Code_320",
+   "rec_code": 16704,
+   "rec_msg": "CPU-A : Reserved fault Code_320 Recovered"
+  },
+  "321": {
+   "msg": "CPU-A : Reserved fault Code_321",
+   "rec_code": 16705,
+   "rec_msg": "CPU-A : Reserved fault Code_321 Recovered"
+  },
+  "322": {
+   "msg": "CPU-A : Reserved fault Code_322",
+   "rec_code": 16706,
+   "rec_msg": "CPU-A : Reserved fault Code_322 Recovered"
+  },
+  "323": {
+   "msg": "CPU-A : Reserved fault Code_323",
+   "rec_code": 16707,
+   "rec_msg": "CPU-A : Reserved fault Code_323 Recovered"
+  },
+  "324": {
+   "msg": "CPU-A : Reserved fault Code_324",
+   "rec_code": 16708,
+   "rec_msg": "CPU-A : Reserved fault Code_324 Recovered"
+  },
+  "325": {
+   "msg": "CPU-A : Reserved fault Code_325",
+   "rec_code": 16709,
+   "rec_msg": "CPU-A : Reserved fault Code_325 Recovered"
+  },
+  "326": {
+   "msg": "CPU-A : Reserved fault Code_326",
+   "rec_code": 16710,
+   "rec_msg": "CPU-A : Reserved fault Code_326 Recovered"
+  },
+  "327": {
+   "msg": "CPU-A : Reserved fault Code_327",
+   "rec_code": 16711,
+   "rec_msg": "CPU-A : Reserved fault Code_327 Recovered"
+  },
+  "328": {
+   "msg": "CPU-A : Reserved fault Code_328",
+   "rec_code": 16712,
+   "rec_msg": "CPU-A : Reserved fault Code_328 Recovered"
+  },
+  "329": {
+   "msg": "CPU-A : Reserved fault Code_329",
+   "rec_code": 16713,
+   "rec_msg": "CPU-A : Reserved fault Code_329 Recovered"
+  },
+  "330": {
+   "msg": "CPU-A : Reserved fault Code_330",
+   "rec_code": 16714,
+   "rec_msg": "CPU-A : Reserved fault Code_330 Recovered"
+  },
+  "331": {
+   "msg": "CPU-A : Reserved fault Code_331",
+   "rec_code": 16715,
+   "rec_msg": "CPU-A : Reserved fault Code_331 Recovered"
+  },
+  "332": {
+   "msg": "CPU-A : Reserved fault Code_332",
+   "rec_code": 16716,
+   "rec_msg": "CPU-A : Reserved fault Code_332 Recovered"
+  },
+  "333": {
+   "msg": "CPU-A : Reserved fault Code_333",
+   "rec_code": 16717,
+   "rec_msg": "CPU-A : Reserved fault Code_333 Recovered"
+  },
+  "334": {
+   "msg": "CPU-A : Reserved fault Code_334",
+   "rec_code": 16718,
+   "rec_msg": "CPU-A : Reserved fault Code_334 Recovered"
+  },
+  "335": {
+   "msg": "CPU-A : Reserved fault Code_335",
+   "rec_code": 16719,
+   "rec_msg": "CPU-A : Reserved fault Code_335 Recovered"
+  },
+  "336": {
+   "msg": "CPU-A : Reserved fault Code_336",
+   "rec_code": 16720,
+   "rec_msg": "CPU-A : Reserved fault Code_336 Recovered"
+  },
+  "337": {
+   "msg": "CPU-A : Reserved fault Code_337",
+   "rec_code": 16721,
+   "rec_msg": "CPU-A : Reserved fault Code_337 Recovered"
+  },
+  "338": {
+   "msg": "CPU-A : Reserved fault Code_338",
+   "rec_code": 16722,
+   "rec_msg": "CPU-A : Reserved fault Code_338 Recovered"
+  },
+  "339": {
+   "msg": "CPU-A : Reserved fault Code_339",
+   "rec_code": 16723,
+   "rec_msg": "CPU-A : Reserved fault Code_339 Recovered"
+  },
+  "340": {
+   "msg": "CPU-A : Reserved fault Code_340",
+   "rec_code": 16724,
+   "rec_msg": "CPU-A : Reserved fault Code_340 Recovered"
+  },
+  "341": {
+   "msg": "CPU-A : Reserved fault Code_341",
+   "rec_code": 16725,
+   "rec_msg": "CPU-A : Reserved fault Code_341 Recovered"
+  },
+  "342": {
+   "msg": "CPU-A : Reserved fault Code_342",
+   "rec_code": 16726,
+   "rec_msg": "CPU-A : Reserved fault Code_342 Recovered"
+  },
+  "343": {
+   "msg": "CPU-A : Reserved fault Code_343",
+   "rec_code": 16727,
+   "rec_msg": "CPU-A : Reserved fault Code_343 Recovered"
+  },
+  "344": {
+   "msg": "CPU-A : Reserved fault Code_344",
+   "rec_code": 16728,
+   "rec_msg": "CPU-A : Reserved fault Code_344 Recovered"
+  },
+  "345": {
+   "msg": "CPU-A : Reserved fault Code_345",
+   "rec_code": 16729,
+   "rec_msg": "CPU-A : Reserved fault Code_345 Recovered"
+  },
+  "346": {
+   "msg": "CPU-A : Reserved fault Code_346",
+   "rec_code": 16730,
+   "rec_msg": "CPU-A : Reserved fault Code_346 Recovered"
+  },
+  "347": {
+   "msg": "CPU-A : Reserved fault Code_347",
+   "rec_code": 16731,
+   "rec_msg": "CPU-A : Reserved fault Code_347 Recovered"
+  },
+  "348": {
+   "msg": "CPU-A : Reserved fault Code_348",
+   "rec_code": 16732,
+   "rec_msg": "CPU-A : Reserved fault Code_348 Recovered"
+  },
+  "349": {
+   "msg": "CPU-A : Reserved fault Code_349",
+   "rec_code": 16733,
+   "rec_msg": "CPU-A : Reserved fault Code_349 Recovered"
+  },
+  "350": {
+   "msg": "CPU-A : Reserved fault Code_350",
+   "rec_code": 16734,
+   "rec_msg": "CPU-A : Reserved fault Code_350 Recovered"
+  },
+  "351": {
+   "msg": "CPU-A : Reserved fault Code_351",
+   "rec_code": 16735,
+   "rec_msg": "CPU-A : Reserved fault Code_351 Recovered"
+  },
+  "352": {
+   "msg": "CPU-A : Reserved fault Code_352",
+   "rec_code": 16736,
+   "rec_msg": "CPU-A : Reserved fault Code_352 Recovered"
+  },
+  "353": {
+   "msg": "CPU-A : Reserved fault Code_353",
+   "rec_code": 16737,
+   "rec_msg": "CPU-A : Reserved fault Code_353 Recovered"
+  },
+  "354": {
+   "msg": "CPU-A : Reserved fault Code_354",
+   "rec_code": 16738,
+   "rec_msg": "CPU-A : Reserved fault Code_354 Recovered"
+  },
+  "355": {
+   "msg": "CPU-A : Reserved fault Code_355",
+   "rec_code": 16739,
+   "rec_msg": "CPU-A : Reserved fault Code_355 Recovered"
+  },
+  "356": {
+   "msg": "CPU-A : Reserved fault Code_356",
+   "rec_code": 16740,
+   "rec_msg": "CPU-A : Reserved fault Code_356 Recovered"
+  },
+  "357": {
+   "msg": "CPU-A : Reserved fault Code_357",
+   "rec_code": 16741,
+   "rec_msg": "CPU-A : Reserved fault Code_357 Recovered"
+  },
+  "358": {
+   "msg": "CPU-A : Reserved fault Code_358",
+   "rec_code": 16742,
+   "rec_msg": "CPU-A : Reserved fault Code_358 Recovered"
+  },
+  "359": {
+   "msg": "CPU-A : Reserved fault Code_359",
+   "rec_code": 16743,
+   "rec_msg": "CPU-A : Reserved fault Code_359 Recovered"
+  },
+  "360": {
+   "msg": "CPU-A : Reserved fault Code_360",
+   "rec_code": 16744,
+   "rec_msg": "CPU-A : Reserved fault Code_360 Recovered"
+  },
+  "361": {
+   "msg": "CPU-A : Reserved fault Code_361",
+   "rec_code": 16745,
+   "rec_msg": "CPU-A : Reserved fault Code_361 Recovered"
+  },
+  "362": {
+   "msg": "CPU-A : Reserved fault Code_362",
+   "rec_code": 16746,
+   "rec_msg": "CPU-A : Reserved fault Code_362 Recovered"
+  },
+  "363": {
+   "msg": "CPU-A : Reserved fault Code_363",
+   "rec_code": 16747,
+   "rec_msg": "CPU-A : Reserved fault Code_363 Recovered"
+  },
+  "364": {
+   "msg": "CPU-A : Reserved fault Code_364",
+   "rec_code": 16748,
+   "rec_msg": "CPU-A : Reserved fault Code_364 Recovered"
+  },
+  "365": {
+   "msg": "CPU-A : Reserved fault Code_365",
+   "rec_code": 16749,
+   "rec_msg": "CPU-A : Reserved fault Code_365 Recovered"
+  },
+  "366": {
+   "msg": "CPU-A : Reserved fault Code_366",
+   "rec_code": 16750,
+   "rec_msg": "CPU-A : Reserved fault Code_366 Recovered"
+  },
+  "367": {
+   "msg": "CPU-A : Reserved fault Code_367",
+   "rec_code": 16751,
+   "rec_msg": "CPU-A : Reserved fault Code_367 Recovered"
+  },
+  "368": {
+   "msg": "CPU-A : Reserved fault Code_368",
+   "rec_code": 16752,
+   "rec_msg": "CPU-A : Reserved fault Code_368 Recovered"
+  },
+  "369": {
+   "msg": "CPU-A : Reserved fault Code_369",
+   "rec_code": 16753,
+   "rec_msg": "CPU-A : Reserved fault Code_369 Recovered"
+  },
+  "370": {
+   "msg": "CPU-A : Reserved fault Code_370",
+   "rec_code": 16754,
+   "rec_msg": "CPU-A : Reserved fault Code_370 Recovered"
+  },
+  "371": {
+   "msg": "CPU-A : Reserved fault Code_371",
+   "rec_code": 16755,
+   "rec_msg": "CPU-A : Reserved fault Code_371 Recovered"
+  },
+  "372": {
+   "msg": "CPU-A : Reserved fault Code_372",
+   "rec_code": 16756,
+   "rec_msg": "CPU-A : Reserved fault Code_372 Recovered"
+  },
+  "373": {
+   "msg": "CPU-A : Reserved fault Code_373",
+   "rec_code": 16757,
+   "rec_msg": "CPU-A : Reserved fault Code_373 Recovered"
+  },
+  "374": {
+   "msg": "CPU-A : Reserved fault Code_374",
+   "rec_code": 16758,
+   "rec_msg": "CPU-A : Reserved fault Code_374 Recovered"
+  },
+  "375": {
+   "msg": "CPU-A : Reserved fault Code_375",
+   "rec_code": 16759,
+   "rec_msg": "CPU-A : Reserved fault Code_375 Recovered"
+  },
+  "376": {
+   "msg": "CPU-A : Reserved fault Code_376",
+   "rec_code": 16760,
+   "rec_msg": "CPU-A : Reserved fault Code_376 Recovered"
+  },
+  "377": {
+   "msg": "CPU-A : Reserved fault Code_377",
+   "rec_code": 16761,
+   "rec_msg": "CPU-A : Reserved fault Code_377 Recovered"
+  },
+  "378": {
+   "msg": "CPU-A : Reserved fault Code_378",
+   "rec_code": 16762,
+   "rec_msg": "CPU-A : Reserved fault Code_378 Recovered"
+  },
+  "379": {
+   "msg": "CPU-A : Reserved fault Code_379",
+   "rec_code": 16763,
+   "rec_msg": "CPU-A : Reserved fault Code_379 Recovered"
+  },
+  "380": {
+   "msg": "CPU-A : Reserved fault Code_380",
+   "rec_code": 16764,
+   "rec_msg": "CPU-A : Reserved fault Code_380 Recovered"
+  },
+  "381": {
+   "msg": "CPU-A : Reserved fault Code_381",
+   "rec_code": 16765,
+   "rec_msg": "CPU-A : Reserved fault Code_381 Recovered"
+  },
+  "382": {
+   "msg": "CPU-A : Reserved fault Code_382",
+   "rec_code": 16766,
+   "rec_msg": "CPU-A : Reserved fault Code_382 Recovered"
+  },
+  "383": {
+   "msg": "CPU-A : Reserved fault Code_383",
+   "rec_code": 16767,
+   "rec_msg": "CPU-A : Reserved fault Code_383 Recovered"
+  },
+  "384": {
+   "msg": "CPU-A : Cmn Ack Button stuck",
+   "rec_code": 16768,
+   "rec_msg": "CPU-A : Cmn Ack Button stuck Restored"
+  },
+  "385": {
+   "msg": "CPU-A : SOS Cancel Button stuck",
+   "rec_code": 16769,
+   "rec_msg": "CPU-A : SOS Cancel Button stuck Restored"
+  },
+  "386": {
+   "msg": "CPU-A : SOS Gen Button stuck",
+   "rec_code": 16770,
+   "rec_msg": "CPU-A : SOS Gen Button stuck Restored"
+  },
+  "387": {
+   "msg": "CPU-A: MR Pressure Low Flt",
+   "rec_code": 16771,
+   "rec_msg": "CPU-A: MR Pressure Low Flt Recovered"
+  },
+  "388": {
+   "msg": "CPU-A: FSB BP Flt",
+   "rec_code": 16772,
+   "rec_msg": "CPU-A: FSB BP Flt Recovered"
+  },
+  "389": {
+   "msg": "CPU-A: FSB BC Low Flt",
+   "rec_code": 16773,
+   "rec_msg": "CPU-A: FSB BC Low Flt Recovered"
+  },
+  "390": {
+   "msg": "CPU-A: EB BP Flt",
+   "rec_code": 16774,
+   "rec_msg": "CPU-A: EB BP Flt Recovered"
+  },
+  "391": {
+   "msg": "CPU-A: EB BC Low Flt",
+   "rec_code": 16775,
+   "rec_msg": "CPU-A: EB BC Low Flt Recovered"
+  },
+  "392": {
+   "msg": "CPU-A : Reserved fault Code_392",
+   "rec_code": 16776,
+   "rec_msg": "CPU-A : Reserved fault Code_392 Recovered"
+  },
+  "393": {
+   "msg": "CPU-A : Reserved fault Code_393",
+   "rec_code": 16777,
+   "rec_msg": "CPU-A : Reserved fault Code_393 Recovered"
+  },
+  "394": {
+   "msg": "CPU-A : Reserved fault Code_394",
+   "rec_code": 16778,
+   "rec_msg": "CPU-A : Reserved fault Code_394 Recovered"
+  },
+  "395": {
+   "msg": "CPU-A : Reserved fault Code_395",
+   "rec_code": 16779,
+   "rec_msg": "CPU-A : Reserved fault Code_395 Recovered"
+  },
+  "396": {
+   "msg": "CPU-A : Reserved fault Code_396",
+   "rec_code": 16780,
+   "rec_msg": "CPU-A : Reserved fault Code_396 Recovered"
+  },
+  "397": {
+   "msg": "CPU-A : Reserved fault Code_397",
+   "rec_code": 16781,
+   "rec_msg": "CPU-A : Reserved fault Code_397 Recovered"
+  },
+  "398": {
+   "msg": "CPU-A : Reserved fault Code_398",
+   "rec_code": 16782,
+   "rec_msg": "CPU-A : Reserved fault Code_398 Recovered"
+  },
+  "399": {
+   "msg": "CPU-A : Reserved fault Code_399",
+   "rec_code": 16783,
+   "rec_msg": "CPU-A : Reserved fault Code_399 Recovered"
+  },
+  "400": {
+   "msg": "CPU-A: LEB Drv Fbk Flt",
+   "rec_code": 16784,
+   "rec_msg": "CPU-A: LEB Drv Fbk Flt Recovered"
+  },
+  "401": {
+   "msg": "CPU-A: NSB Drv Fbk Flt",
+   "rec_code": 16785,
+   "rec_msg": "CPU-A: NSB Drv Fbk Flt Recovered"
+  },
+  "402": {
+   "msg": "CPU-A: FSB Drv Fbk Flt",
+   "rec_code": 16786,
+   "rec_msg": "CPU-A: FSB Drv Fbk Flt Recovered"
+  },
+  "403": {
+   "msg": "CPU-A: EB Drv Fbk Flt",
+   "rec_code": 16787,
+   "rec_msg": "CPU-A: EB Drv Fbk Flt Recovered"
+  },
+  "404": {
+   "msg": "CPU-A: TCUT Drv Fbk Flt",
+   "rec_code": 16788,
+   "rec_msg": "CPU-A: TCUT Drv Fbk Flt Recovered"
+  },
+  "405": {
+   "msg": "CPU-A : Reserved fault Code_405",
+   "rec_code": 16789,
+   "rec_msg": "CPU-A : Reserved fault Code_405 Recovered"
+  },
+  "406": {
+   "msg": "CPU-A : Reserved fault Code_406",
+   "rec_code": 16790,
+   "rec_msg": "CPU-A : Reserved fault Code_406 Recovered"
+  },
+  "407": {
+   "msg": "CPU-A : Reserved fault Code_407",
+   "rec_code": 16791,
+   "rec_msg": "CPU-A : Reserved fault Code_407 Recovered"
+  },
+  "408": {
+   "msg": "CPU-A : Reserved fault Code_408",
+   "rec_code": 16792,
+   "rec_msg": "CPU-A : Reserved fault Code_408 Recovered"
+  },
+  "409": {
+   "msg": "CPU-A : Reserved fault Code_409",
+   "rec_code": 16793,
+   "rec_msg": "CPU-A : Reserved fault Code_409 Recovered"
+  },
+  "410": {
+   "msg": "CPU-A : Reserved fault Code_410",
+   "rec_code": 16794,
+   "rec_msg": "CPU-A : Reserved fault Code_410 Recovered"
+  },
+  "411": {
+   "msg": "CPU-A : Reserved fault Code_411",
+   "rec_code": 16795,
+   "rec_msg": "CPU-A : Reserved fault Code_411 Recovered"
+  },
+  "412": {
+   "msg": "CPU-A : Reserved fault Code_412",
+   "rec_code": 16796,
+   "rec_msg": "CPU-A : Reserved fault Code_412 Recovered"
+  },
+  "413": {
+   "msg": "CPU-A : Reserved fault Code_413",
+   "rec_code": 16797,
+   "rec_msg": "CPU-A : Reserved fault Code_413 Recovered"
+  },
+  "414": {
+   "msg": "CPU-A : Reserved fault Code_414",
+   "rec_code": 16798,
+   "rec_msg": "CPU-A : Reserved fault Code_414 Recovered"
+  },
+  "415": {
+   "msg": "CPU-A : Reserved fault Code_415",
+   "rec_code": 16799,
+   "rec_msg": "CPU-A : Reserved fault Code_415 Recovered"
+  },
+  "416": {
+   "msg": "CPU-A : Reserved fault Code_416",
+   "rec_code": 16800,
+   "rec_msg": "CPU-A : Reserved fault Code_416 Recovered"
+  },
+  "417": {
+   "msg": "CPU-A : Reserved fault Code_417",
+   "rec_code": 16801,
+   "rec_msg": "CPU-A : Reserved fault Code_417 Recovered"
+  },
+  "418": {
+   "msg": "CPU-A : Reserved fault Code_418",
+   "rec_code": 16802,
+   "rec_msg": "CPU-A : Reserved fault Code_418 Recovered"
+  },
+  "419": {
+   "msg": "CPU-A : Reserved fault Code_419",
+   "rec_code": 16803,
+   "rec_msg": "CPU-A : Reserved fault Code_419 Recovered"
+  },
+  "420": {
+   "msg": "CPU-A : Reserved fault Code_420",
+   "rec_code": 16804,
+   "rec_msg": "CPU-A : Reserved fault Code_420 Recovered"
+  },
+  "421": {
+   "msg": "CPU-A : Reserved fault Code_421",
+   "rec_code": 16805,
+   "rec_msg": "CPU-A : Reserved fault Code_421 Recovered"
+  },
+  "422": {
+   "msg": "CPU-A : Reserved fault Code_422",
+   "rec_code": 16806,
+   "rec_msg": "CPU-A : Reserved fault Code_422 Recovered"
+  },
+  "423": {
+   "msg": "CPU-A : Reserved fault Code_423",
+   "rec_code": 16807,
+   "rec_msg": "CPU-A : Reserved fault Code_423 Recovered"
+  },
+  "424": {
+   "msg": "CPU-A : Reserved fault Code_424",
+   "rec_code": 16808,
+   "rec_msg": "CPU-A : Reserved fault Code_424 Recovered"
+  },
+  "425": {
+   "msg": "CPU-A : Reserved fault Code_425",
+   "rec_code": 16809,
+   "rec_msg": "CPU-A : Reserved fault Code_425 Recovered"
+  },
+  "426": {
+   "msg": "CPU-A : Reserved fault Code_426",
+   "rec_code": 16810,
+   "rec_msg": "CPU-A : Reserved fault Code_426 Recovered"
+  },
+  "427": {
+   "msg": "CPU-A : Reserved fault Code_427",
+   "rec_code": 16811,
+   "rec_msg": "CPU-A : Reserved fault Code_427 Recovered"
+  },
+  "428": {
+   "msg": "CPU-A : Reserved fault Code_428",
+   "rec_code": 16812,
+   "rec_msg": "CPU-A : Reserved fault Code_428 Recovered"
+  },
+  "429": {
+   "msg": "CPU-A : Reserved fault Code_429",
+   "rec_code": 16813,
+   "rec_msg": "CPU-A : Reserved fault Code_429 Recovered"
+  },
+  "430": {
+   "msg": "CPU-A : Reserved fault Code_430",
+   "rec_code": 16814,
+   "rec_msg": "CPU-A : Reserved fault Code_430 Recovered"
+  },
+  "431": {
+   "msg": "CPU-A : Reserved fault Code_431",
+   "rec_code": 16815,
+   "rec_msg": "CPU-A : Reserved fault Code_431 Recovered"
+  },
+  "432": {
+   "msg": "CPU-A : Reserved fault Code_432",
+   "rec_code": 16816,
+   "rec_msg": "CPU-A : Reserved fault Code_432 Recovered"
+  },
+  "433": {
+   "msg": "CPU-A : Reserved fault Code_433",
+   "rec_code": 16817,
+   "rec_msg": "CPU-A : Reserved fault Code_433 Recovered"
+  },
+  "434": {
+   "msg": "CPU-A : Reserved fault Code_434",
+   "rec_code": 16818,
+   "rec_msg": "CPU-A : Reserved fault Code_434 Recovered"
+  },
+  "435": {
+   "msg": "CPU-A : Reserved fault Code_435",
+   "rec_code": 16819,
+   "rec_msg": "CPU-A : Reserved fault Code_435 Recovered"
+  },
+  "436": {
+   "msg": "CPU-A : Reserved fault Code_436",
+   "rec_code": 16820,
+   "rec_msg": "CPU-A : Reserved fault Code_436 Recovered"
+  },
+  "437": {
+   "msg": "CPU-A : Reserved fault Code_437",
+   "rec_code": 16821,
+   "rec_msg": "CPU-A : Reserved fault Code_437 Recovered"
+  },
+  "438": {
+   "msg": "CPU-A : Reserved fault Code_438",
+   "rec_code": 16822,
+   "rec_msg": "CPU-A : Reserved fault Code_438 Recovered"
+  },
+  "439": {
+   "msg": "CPU-A : Reserved fault Code_439",
+   "rec_code": 16823,
+   "rec_msg": "CPU-A : Reserved fault Code_439 Recovered"
+  },
+  "440": {
+   "msg": "CPU-A : Reserved fault Code_440",
+   "rec_code": 16824,
+   "rec_msg": "CPU-A : Reserved fault Code_440 Recovered"
+  },
+  "441": {
+   "msg": "CPU-A : Reserved fault Code_441",
+   "rec_code": 16825,
+   "rec_msg": "CPU-A : Reserved fault Code_441 Recovered"
+  },
+  "442": {
+   "msg": "CPU-A : Reserved fault Code_442",
+   "rec_code": 16826,
+   "rec_msg": "CPU-A : Reserved fault Code_442 Recovered"
+  },
+  "443": {
+   "msg": "CPU-A : Reserved fault Code_443",
+   "rec_code": 16827,
+   "rec_msg": "CPU-A : Reserved fault Code_443 Recovered"
+  },
+  "444": {
+   "msg": "CPU-A : Reserved fault Code_444",
+   "rec_code": 16828,
+   "rec_msg": "CPU-A : Reserved fault Code_444 Recovered"
+  },
+  "445": {
+   "msg": "CPU-A : Reserved fault Code_445",
+   "rec_code": 16829,
+   "rec_msg": "CPU-A : Reserved fault Code_445 Recovered"
+  },
+  "446": {
+   "msg": "CPU-A : Reserved fault Code_446",
+   "rec_code": 16830,
+   "rec_msg": "CPU-A : Reserved fault Code_446 Recovered"
+  },
+  "447": {
+   "msg": "CPU-A : Reserved fault Code_447",
+   "rec_code": 16831,
+   "rec_msg": "CPU-A : Reserved fault Code_447 Recovered"
+  },
+  "448": {
+   "msg": "CPU-A : Reserved fault Code_448",
+   "rec_code": 16832,
+   "rec_msg": "CPU-A : Reserved fault Code_448 Recovered"
+  },
+  "449": {
+   "msg": "CPU-A : Reserved fault Code_449",
+   "rec_code": 16833,
+   "rec_msg": "CPU-A : Reserved fault Code_449 Recovered"
+  },
+  "450": {
+   "msg": "CPU-A : Reserved fault Code_450",
+   "rec_code": 16834,
+   "rec_msg": "CPU-A : Reserved fault Code_450 Recovered"
+  },
+  "451": {
+   "msg": "CPU-A : Reserved fault Code_451",
+   "rec_code": 16835,
+   "rec_msg": "CPU-A : Reserved fault Code_451 Recovered"
+  },
+  "452": {
+   "msg": "CPU-A : Reserved fault Code_452",
+   "rec_code": 16836,
+   "rec_msg": "CPU-A : Reserved fault Code_452 Recovered"
+  },
+  "453": {
+   "msg": "CPU-A : Reserved fault Code_453",
+   "rec_code": 16837,
+   "rec_msg": "CPU-A : Reserved fault Code_453 Recovered"
+  },
+  "454": {
+   "msg": "CPU-A : Reserved fault Code_454",
+   "rec_code": 16838,
+   "rec_msg": "CPU-A : Reserved fault Code_454 Recovered"
+  },
+  "455": {
+   "msg": "CPU-A : Reserved fault Code_455",
+   "rec_code": 16839,
+   "rec_msg": "CPU-A : Reserved fault Code_455 Recovered"
+  },
+  "456": {
+   "msg": "CPU-A : Reserved fault Code_456",
+   "rec_code": 16840,
+   "rec_msg": "CPU-A : Reserved fault Code_456 Recovered"
+  },
+  "457": {
+   "msg": "CPU-A : Reserved fault Code_457",
+   "rec_code": 16841,
+   "rec_msg": "CPU-A : Reserved fault Code_457 Recovered"
+  },
+  "458": {
+   "msg": "CPU-A : Reserved fault Code_458",
+   "rec_code": 16842,
+   "rec_msg": "CPU-A : Reserved fault Code_458 Recovered"
+  },
+  "459": {
+   "msg": "CPU-A : Reserved fault Code_459",
+   "rec_code": 16843,
+   "rec_msg": "CPU-A : Reserved fault Code_459 Recovered"
+  },
+  "460": {
+   "msg": "CPU-A : Reserved fault Code_460",
+   "rec_code": 16844,
+   "rec_msg": "CPU-A : Reserved fault Code_460 Recovered"
+  },
+  "461": {
+   "msg": "CPU-A : Reserved fault Code_461",
+   "rec_code": 16845,
+   "rec_msg": "CPU-A : Reserved fault Code_461 Recovered"
+  },
+  "462": {
+   "msg": "CPU-A : Reserved fault Code_462",
+   "rec_code": 16846,
+   "rec_msg": "CPU-A : Reserved fault Code_462 Recovered"
+  },
+  "463": {
+   "msg": "CPU-A : Reserved fault Code_463",
+   "rec_code": 16847,
+   "rec_msg": "CPU-A : Reserved fault Code_463 Recovered"
+  },
+  "464": {
+   "msg": "CPU-A : Reserved fault Code_464",
+   "rec_code": 16848,
+   "rec_msg": "CPU-A : Reserved fault Code_464 Recovered"
+  },
+  "465": {
+   "msg": "CPU-A : Reserved fault Code_465",
+   "rec_code": 16849,
+   "rec_msg": "CPU-A : Reserved fault Code_465 Recovered"
+  },
+  "466": {
+   "msg": "CPU-A : Reserved fault Code_466",
+   "rec_code": 16850,
+   "rec_msg": "CPU-A : Reserved fault Code_466 Recovered"
+  },
+  "467": {
+   "msg": "CPU-A : Reserved fault Code_467",
+   "rec_code": 16851,
+   "rec_msg": "CPU-A : Reserved fault Code_467 Recovered"
+  },
+  "468": {
+   "msg": "CPU-A : Reserved fault Code_468",
+   "rec_code": 16852,
+   "rec_msg": "CPU-A : Reserved fault Code_468 Recovered"
+  },
+  "469": {
+   "msg": "CPU-A : Reserved fault Code_469",
+   "rec_code": 16853,
+   "rec_msg": "CPU-A : Reserved fault Code_469 Recovered"
+  },
+  "470": {
+   "msg": "CPU-A : Reserved fault Code_470",
+   "rec_code": 16854,
+   "rec_msg": "CPU-A : Reserved fault Code_470 Recovered"
+  },
+  "471": {
+   "msg": "CPU-A : Reserved fault Code_471",
+   "rec_code": 16855,
+   "rec_msg": "CPU-A : Reserved fault Code_471 Recovered"
+  },
+  "472": {
+   "msg": "CPU-A : Reserved fault Code_472",
+   "rec_code": 16856,
+   "rec_msg": "CPU-A : Reserved fault Code_472 Recovered"
+  },
+  "473": {
+   "msg": "CPU-A : Reserved fault Code_473",
+   "rec_code": 16857,
+   "rec_msg": "CPU-A : Reserved fault Code_473 Recovered"
+  },
+  "474": {
+   "msg": "CPU-A : Reserved fault Code_474",
+   "rec_code": 16858,
+   "rec_msg": "CPU-A : Reserved fault Code_474 Recovered"
+  },
+  "475": {
+   "msg": "CPU-A : Reserved fault Code_475",
+   "rec_code": 16859,
+   "rec_msg": "CPU-A : Reserved fault Code_475 Recovered"
+  },
+  "476": {
+   "msg": "CPU-A : Reserved fault Code_476",
+   "rec_code": 16860,
+   "rec_msg": "CPU-A : Reserved fault Code_476 Recovered"
+  },
+  "477": {
+   "msg": "CPU-A : Reserved fault Code_477",
+   "rec_code": 16861,
+   "rec_msg": "CPU-A : Reserved fault Code_477 Recovered"
+  },
+  "478": {
+   "msg": "CPU-A : Reserved fault Code_478",
+   "rec_code": 16862,
+   "rec_msg": "CPU-A : Reserved fault Code_478 Recovered"
+  },
+  "479": {
+   "msg": "CPU-A : Reserved fault Code_479",
+   "rec_code": 16863,
+   "rec_msg": "CPU-A : Reserved fault Code_479 Recovered"
+  },
+  "480": {
+   "msg": "CPU-A : Reserved fault Code_480",
+   "rec_code": 16864,
+   "rec_msg": "CPU-A : Reserved fault Code_480 Recovered"
+  },
+  "481": {
+   "msg": "CPU-A : Reserved fault Code_481",
+   "rec_code": 16865,
+   "rec_msg": "CPU-A : Reserved fault Code_481 Recovered"
+  },
+  "482": {
+   "msg": "CPU-A : Reserved fault Code_482",
+   "rec_code": 16866,
+   "rec_msg": "CPU-A : Reserved fault Code_482 Recovered"
+  },
+  "483": {
+   "msg": "CPU-A : Reserved fault Code_483",
+   "rec_code": 16867,
+   "rec_msg": "CPU-A : Reserved fault Code_483 Recovered"
+  },
+  "484": {
+   "msg": "CPU-A : Reserved fault Code_484",
+   "rec_code": 16868,
+   "rec_msg": "CPU-A : Reserved fault Code_484 Recovered"
+  },
+  "485": {
+   "msg": "CPU-A : Reserved fault Code_485",
+   "rec_code": 16869,
+   "rec_msg": "CPU-A : Reserved fault Code_485 Recovered"
+  },
+  "486": {
+   "msg": "CPU-A : Reserved fault Code_486",
+   "rec_code": 16870,
+   "rec_msg": "CPU-A : Reserved fault Code_486 Recovered"
+  },
+  "487": {
+   "msg": "CPU-A : Reserved fault Code_487",
+   "rec_code": 16871,
+   "rec_msg": "CPU-A : Reserved fault Code_487 Recovered"
+  },
+  "488": {
+   "msg": "CPU-A : Reserved fault Code_488",
+   "rec_code": 16872,
+   "rec_msg": "CPU-A : Reserved fault Code_488 Recovered"
+  },
+  "489": {
+   "msg": "CPU-A : Reserved fault Code_489",
+   "rec_code": 16873,
+   "rec_msg": "CPU-A : Reserved fault Code_489 Recovered"
+  },
+  "490": {
+   "msg": "CPU-A : Reserved fault Code_490",
+   "rec_code": 16874,
+   "rec_msg": "CPU-A : Reserved fault Code_490 Recovered"
+  },
+  "491": {
+   "msg": "CPU-A : Reserved fault Code_491",
+   "rec_code": 16875,
+   "rec_msg": "CPU-A : Reserved fault Code_491 Recovered"
+  },
+  "492": {
+   "msg": "CPU-A : Reserved fault Code_492",
+   "rec_code": 16876,
+   "rec_msg": "CPU-A : Reserved fault Code_492 Recovered"
+  },
+  "493": {
+   "msg": "CPU-A : Reserved fault Code_493",
+   "rec_code": 16877,
+   "rec_msg": "CPU-A : Reserved fault Code_493 Recovered"
+  },
+  "494": {
+   "msg": "CPU-A : Reserved fault Code_494",
+   "rec_code": 16878,
+   "rec_msg": "CPU-A : Reserved fault Code_494 Recovered"
+  },
+  "495": {
+   "msg": "CPU-A : Reserved fault Code_495",
+   "rec_code": 16879,
+   "rec_msg": "CPU-A : Reserved fault Code_495 Recovered"
+  },
+  "496": {
+   "msg": "CPU-A : Reserved fault Code_496",
+   "rec_code": 16880,
+   "rec_msg": "CPU-A : Reserved fault Code_496 Recovered"
+  },
+  "497": {
+   "msg": "CPU-A : Reserved fault Code_497",
+   "rec_code": 16881,
+   "rec_msg": "CPU-A : Reserved fault Code_497 Recovered"
+  },
+  "498": {
+   "msg": "CPU-A : Reserved fault Code_498",
+   "rec_code": 16882,
+   "rec_msg": "CPU-A : Reserved fault Code_498 Recovered"
+  },
+  "499": {
+   "msg": "CPU-A : Reserved fault Code_499",
+   "rec_code": 16883,
+   "rec_msg": "CPU-A : Reserved fault Code_499 Recovered"
+  },
+  "500": {
+   "msg": "CPU-A : Reserved fault Code_500",
+   "rec_code": 16884,
+   "rec_msg": "CPU-A : Reserved fault Code_500 Recovered"
+  },
+  "501": {
+   "msg": "CPU-A : Reserved fault Code_501",
+   "rec_code": 16885,
+   "rec_msg": "CPU-A : Reserved fault Code_501 Recovered"
+  },
+  "502": {
+   "msg": "CPU-A : Reserved fault Code_502",
+   "rec_code": 16886,
+   "rec_msg": "CPU-A : Reserved fault Code_502 Recovered"
+  },
+  "503": {
+   "msg": "CPU-A : Reserved fault Code_503",
+   "rec_code": 16887,
+   "rec_msg": "CPU-A : Reserved fault Code_503 Recovered"
+  },
+  "504": {
+   "msg": "CPU-A : Reserved fault Code_504",
+   "rec_code": 16888,
+   "rec_msg": "CPU-A : Reserved fault Code_504 Recovered"
+  },
+  "505": {
+   "msg": "CPU-A : Reserved fault Code_505",
+   "rec_code": 16889,
+   "rec_msg": "CPU-A : Reserved fault Code_505 Recovered"
+  },
+  "506": {
+   "msg": "CPU-A : Reserved fault Code_506",
+   "rec_code": 16890,
+   "rec_msg": "CPU-A : Reserved fault Code_506 Recovered"
+  },
+  "507": {
+   "msg": "CPU-A : Reserved fault Code_507",
+   "rec_code": 16891,
+   "rec_msg": "CPU-A : Reserved fault Code_507 Recovered"
+  },
+  "508": {
+   "msg": "CPU-A : Reserved fault Code_508",
+   "rec_code": 16892,
+   "rec_msg": "CPU-A : Reserved fault Code_508 Recovered"
+  },
+  "509": {
+   "msg": "CPU-A : Reserved fault Code_509",
+   "rec_code": 16893,
+   "rec_msg": "CPU-A : Reserved fault Code_509 Recovered"
+  },
+  "510": {
+   "msg": "CPU-A : Reserved fault Code_510",
+   "rec_code": 16894,
+   "rec_msg": "CPU-A : Reserved fault Code_510 Recovered"
+  },
+  "511": {
+   "msg": "CPU-A : Reserved fault Code_511",
+   "rec_code": 16895,
+   "rec_msg": "CPU-A : Reserved fault Code_511 Recovered"
+  },
+  "512": {
+   "msg": "CPU-A: DIP1 Stuck at Low",
+   "rec_code": 16896,
+   "rec_msg": "CPU-A: DIP1 Stuck at Low Recovered"
+  },
+  "513": {
+   "msg": "CPU-A: DIP2 Stuck at Low",
+   "rec_code": 16897,
+   "rec_msg": "CPU-A: DIP2 Stuck at Low Recovered"
+  },
+  "514": {
+   "msg": "CPU-A: DIP3 Stuck at Low",
+   "rec_code": 16898,
+   "rec_msg": "CPU-A: DIP3 Stuck at Low Recovered"
+  },
+  "515": {
+   "msg": "CPU-A: DIP4 Stuck at Low",
+   "rec_code": 16899,
+   "rec_msg": "CPU-A: DIP4 Stuck at Low Recovered"
+  },
+  "516": {
+   "msg": "CPU-A: DIP5 Stuck at Low",
+   "rec_code": 16900,
+   "rec_msg": "CPU-A: DIP5 Stuck at Low Recovered"
+  },
+  "517": {
+   "msg": "CPU-A: DIP6 Stuck at Low",
+   "rec_code": 16901,
+   "rec_msg": "CPU-A: DIP6 Stuck at Low Recovered"
+  },
+  "518": {
+   "msg": "CPU-A: DIP7 Stuck at Low",
+   "rec_code": 16902,
+   "rec_msg": "CPU-A: DIP7 Stuck at Low Recovered"
+  },
+  "519": {
+   "msg": "CPU-A: DIP8 Stuck at Low",
+   "rec_code": 16903,
+   "rec_msg": "CPU-A: DIP8 Stuck at Low Recovered"
+  },
+  "520": {
+   "msg": "CPU-A: DIP9 Stuck at Low",
+   "rec_code": 16904,
+   "rec_msg": "CPU-A: DIP9 Stuck at Low Recovered"
+  },
+  "521": {
+   "msg": "CPU-A: DIP10 Stuck at Low",
+   "rec_code": 16905,
+   "rec_msg": "CPU-A: DIP10 Stuck at Low Recovered"
+  },
+  "522": {
+   "msg": "CPU-A: DIP11 Stuck at Low",
+   "rec_code": 16906,
+   "rec_msg": "CPU-A: DIP11 Stuck at Low Recovered"
+  },
+  "523": {
+   "msg": "CPU-A: DIP12 Stuck at Low",
+   "rec_code": 16907,
+   "rec_msg": "CPU-A: DIP12 Stuck at Low Recovered"
+  },
+  "524": {
+   "msg": "CPU-A: DIP13 Stuck at Low",
+   "rec_code": 16908,
+   "rec_msg": "CPU-A: DIP13 Stuck at Low Recovered"
+  },
+  "525": {
+   "msg": "CPU-A: DIP14 Stuck at Low",
+   "rec_code": 16909,
+   "rec_msg": "CPU-A: DIP14 Stuck at Low Recovered"
+  },
+  "526": {
+   "msg": "CPU-A: DIP15 Stuck at Low",
+   "rec_code": 16910,
+   "rec_msg": "CPU-A: DIP15 Stuck at Low Recovered"
+  },
+  "527": {
+   "msg": "CPU-A: DIP16 Stuck at Low",
+   "rec_code": 16911,
+   "rec_msg": "CPU-A: DIP16 Stuck at Low Recovered"
+  },
+  "528": {
+   "msg": "CPU-A: DIP17 Stuck at Low",
+   "rec_code": 16912,
+   "rec_msg": "CPU-A: DIP17 Stuck at Low Recovered"
+  },
+  "529": {
+   "msg": "CPU-A: DIP18 Stuck at Low",
+   "rec_code": 16913,
+   "rec_msg": "CPU-A: DIP18 Stuck at Low Recovered"
+  },
+  "530": {
+   "msg": "CPU-A: DIP19 Stuck at Low",
+   "rec_code": 16914,
+   "rec_msg": "CPU-A: DIP19 Stuck at Low Recovered"
+  },
+  "531": {
+   "msg": "CPU-A: DIP20 Stuck at Low",
+   "rec_code": 16915,
+   "rec_msg": "CPU-A: DIP20 Stuck at Low Recovered"
+  },
+  "532": {
+   "msg": "CPU-A: DIP21 Stuck at Low",
+   "rec_code": 16916,
+   "rec_msg": "CPU-A: DIP21 Stuck at Low Recovered"
+  },
+  "533": {
+   "msg": "CPU-A: DIP22 Stuck at Low",
+   "rec_code": 16917,
+   "rec_msg": "CPU-A: DIP22 Stuck at Low Recovered"
+  },
+  "534": {
+   "msg": "CPU-A: DIP23 Stuck at Low",
+   "rec_code": 16918,
+   "rec_msg": "CPU-A: DIP23 Stuck at Low Recovered"
+  },
+  "535": {
+   "msg": "CPU-A: DIP24 Stuck at Low",
+   "rec_code": 16919,
+   "rec_msg": "CPU-A: DIP24 Stuck at Low Recovered"
+  },
+  "536": {
+   "msg": "CPU-A: DIP25 Stuck at Low",
+   "rec_code": 16920,
+   "rec_msg": "CPU-A: DIP25 Stuck at Low Recovered"
+  },
+  "537": {
+   "msg": "CPU-A: DIP26 Stuck at Low",
+   "rec_code": 16921,
+   "rec_msg": "CPU-A: DIP26 Stuck at Low Recovered"
+  },
+  "538": {
+   "msg": "CPU-A: DIP27 Stuck at Low",
+   "rec_code": 16922,
+   "rec_msg": "CPU-A: DIP27 Stuck at Low Recovered"
+  },
+  "539": {
+   "msg": "CPU-A: DIP28 Stuck at Low",
+   "rec_code": 16923,
+   "rec_msg": "CPU-A: DIP28 Stuck at Low Recovered"
+  },
+  "540": {
+   "msg": "CPU-A: DIP1 Stuck at High",
+   "rec_code": 16924,
+   "rec_msg": "CPU-A: DIP1 Stuck at High Recovered"
+  },
+  "541": {
+   "msg": "CPU-A: DIP2 Stuck at High",
+   "rec_code": 16925,
+   "rec_msg": "CPU-A: DIP2 Stuck at High Recovered"
+  },
+  "542": {
+   "msg": "CPU-A: DIP3 Stuck at High",
+   "rec_code": 16926,
+   "rec_msg": "CPU-A: DIP3 Stuck at High Recovered"
+  },
+  "543": {
+   "msg": "CPU-A: DIP4 Stuck at High",
+   "rec_code": 16927,
+   "rec_msg": "CPU-A: DIP4 Stuck at High Recovered"
+  },
+  "544": {
+   "msg": "CPU-A: DIP5 Stuck at High",
+   "rec_code": 16928,
+   "rec_msg": "CPU-A: DIP5 Stuck at High Recovered"
+  },
+  "545": {
+   "msg": "CPU-A: DIP6 Stuck at High",
+   "rec_code": 16929,
+   "rec_msg": "CPU-A: DIP6 Stuck at High Recovered"
+  },
+  "546": {
+   "msg": "CPU-A: DIP7 Stuck at High",
+   "rec_code": 16930,
+   "rec_msg": "CPU-A: DIP7 Stuck at High Recovered"
+  },
+  "547": {
+   "msg": "CPU-A: DIP8 Stuck at High",
+   "rec_code": 16931,
+   "rec_msg": "CPU-A: DIP8 Stuck at High Recovered"
+  },
+  "548": {
+   "msg": "CPU-A: DIP9 Stuck at High",
+   "rec_code": 16932,
+   "rec_msg": "CPU-A: DIP9 Stuck at High Recovered"
+  },
+  "549": {
+   "msg": "CPU-A: DIP10 Stuck at High",
+   "rec_code": 16933,
+   "rec_msg": "CPU-A: DIP10 Stuck at High Recovered"
+  },
+  "550": {
+   "msg": "CPU-A: DIP11 Stuck at High",
+   "rec_code": 16934,
+   "rec_msg": "CPU-A: DIP11 Stuck at High Recovered"
+  },
+  "551": {
+   "msg": "CPU-A: DIP12 Stuck at High",
+   "rec_code": 16935,
+   "rec_msg": "CPU-A: DIP12 Stuck at High Recovered"
+  },
+  "552": {
+   "msg": "CPU-A: DIP13 Stuck at High",
+   "rec_code": 16936,
+   "rec_msg": "CPU-A: DIP13 Stuck at High Recovered"
+  },
+  "553": {
+   "msg": "CPU-A: DIP14 Stuck at High",
+   "rec_code": 16937,
+   "rec_msg": "CPU-A: DIP14 Stuck at High Recovered"
+  },
+  "554": {
+   "msg": "CPU-A: DIP15 Stuck at High",
+   "rec_code": 16938,
+   "rec_msg": "CPU-A: DIP15 Stuck at High Recovered"
+  },
+  "555": {
+   "msg": "CPU-A: DIP16 Stuck at High",
+   "rec_code": 16939,
+   "rec_msg": "CPU-A: DIP16 Stuck at High Recovered"
+  },
+  "556": {
+   "msg": "CPU-A: DIP17 Stuck at High",
+   "rec_code": 16940,
+   "rec_msg": "CPU-A: DIP17 Stuck at High Recovered"
+  },
+  "557": {
+   "msg": "CPU-A: DIP18 Stuck at High",
+   "rec_code": 16941,
+   "rec_msg": "CPU-A: DIP18 Stuck at High Recovered"
+  },
+  "558": {
+   "msg": "CPU-A: DIP19 Stuck at High",
+   "rec_code": 16942,
+   "rec_msg": "CPU-A: DIP19 Stuck at High Recovered"
+  },
+  "559": {
+   "msg": "CPU-A: DIP20 Stuck at High",
+   "rec_code": 16943,
+   "rec_msg": "CPU-A: DIP20 Stuck at High Recovered"
+  },
+  "560": {
+   "msg": "CPU-A: DIP21 Stuck at High",
+   "rec_code": 16944,
+   "rec_msg": "CPU-A: DIP21 Stuck at High Recovered"
+  },
+  "561": {
+   "msg": "CPU-A: DIP22 Stuck at High",
+   "rec_code": 16945,
+   "rec_msg": "CPU-A: DIP22 Stuck at High Recovered"
+  },
+  "562": {
+   "msg": "CPU-A: DIP23 Stuck at High",
+   "rec_code": 16946,
+   "rec_msg": "CPU-A: DIP23 Stuck at High Recovered"
+  },
+  "563": {
+   "msg": "CPU-A: DIP24 Stuck at High",
+   "rec_code": 16947,
+   "rec_msg": "CPU-A: DIP24 Stuck at High Recovered"
+  },
+  "564": {
+   "msg": "CPU-A: DIP25 Stuck at High",
+   "rec_code": 16948,
+   "rec_msg": "CPU-A: DIP25 Stuck at High Recovered"
+  },
+  "565": {
+   "msg": "CPU-A: DIP26 Stuck at High",
+   "rec_code": 16949,
+   "rec_msg": "CPU-A: DIP26 Stuck at High Recovered"
+  },
+  "566": {
+   "msg": "CPU-A: DIP27 Stuck at High",
+   "rec_code": 16950,
+   "rec_msg": "CPU-A: DIP27 Stuck at High Recovered"
+  },
+  "567": {
+   "msg": "CPU-A: DIP28 Stuck at High",
+   "rec_code": 16951,
+   "rec_msg": "CPU-A: DIP28 Stuck at High Recovered"
+  },
+  "568": {
+   "msg": "CPU-A: DOP1 Stuck at Low",
+   "rec_code": 16952,
+   "rec_msg": "CPU-A: DOP1 Stuck at Low Recovered"
+  },
+  "569": {
+   "msg": "CPU-A: DOP2 Stuck at Low",
+   "rec_code": 16953,
+   "rec_msg": "CPU-A: DOP2 Stuck at Low Recovered"
+  },
+  "570": {
+   "msg": "CPU-A: DOP3 Stuck at Low",
+   "rec_code": 16954,
+   "rec_msg": "CPU-A: DOP3 Stuck at Low Recovered"
+  },
+  "571": {
+   "msg": "CPU-A: DOP4 Stuck at Low",
+   "rec_code": 16955,
+   "rec_msg": "CPU-A: DOP4 Stuck at Low Recovered"
+  },
+  "572": {
+   "msg": "CPU-A: DOP5 Stuck at Low",
+   "rec_code": 16956,
+   "rec_msg": "CPU-A: DOP5 Stuck at Low Recovered"
+  },
+  "573": {
+   "msg": "CPU-A: DOP6 Stuck at Low",
+   "rec_code": 16957,
+   "rec_msg": "CPU-A: DOP6 Stuck at Low Recovered"
+  },
+  "574": {
+   "msg": "CPU-A: DOP7 Stuck at Low",
+   "rec_code": 16958,
+   "rec_msg": "CPU-A: DOP7 Stuck at Low Recovered"
+  },
+  "575": {
+   "msg": "CPU-A: DOP8 Stuck at Low",
+   "rec_code": 16959,
+   "rec_msg": "CPU-A: DOP8 Stuck at Low Recovered"
+  },
+  "576": {
+   "msg": "CPU-A: DOP9 Stuck at Low",
+   "rec_code": 16960,
+   "rec_msg": "CPU-A: DOP9 Stuck at Low Recovered"
+  },
+  "577": {
+   "msg": "CPU-A: DOP10 Stuck at Low",
+   "rec_code": 16961,
+   "rec_msg": "CPU-A: DOP10 Stuck at Low Recovered"
+  },
+  "578": {
+   "msg": "CPU-A: DOP11 Stuck at Low",
+   "rec_code": 16962,
+   "rec_msg": "CPU-A: DOP11 Stuck at Low Recovered"
+  },
+  "579": {
+   "msg": "CPU-A: DOP12 Stuck at Low",
+   "rec_code": 16963,
+   "rec_msg": "CPU-A: DOP12 Stuck at Low Recovered"
+  },
+  "580": {
+   "msg": "CPU-A: DOP13 Stuck at Low",
+   "rec_code": 16964,
+   "rec_msg": "CPU-A: DOP13 Stuck at Low Recovered"
+  },
+  "581": {
+   "msg": "CPU-A: DOP14 Stuck at Low",
+   "rec_code": 16965,
+   "rec_msg": "CPU-A: DOP14 Stuck at Low Recovered"
+  },
+  "582": {
+   "msg": "CPU-A: DOP15 Stuck at Low",
+   "rec_code": 16966,
+   "rec_msg": "CPU-A: DOP15 Stuck at Low Recovered"
+  },
+  "583": {
+   "msg": "CPU-A: DOP16 Stuck at Low",
+   "rec_code": 16967,
+   "rec_msg": "CPU-A: DOP16 Stuck at Low Recovered"
+  },
+  "584": {
+   "msg": "CPU-A: DOP1 Stuck at High",
+   "rec_code": 16968,
+   "rec_msg": "CPU-A: DOP1 Stuck at High Recovered"
+  },
+  "585": {
+   "msg": "CPU-A: DOP2 Stuck at High",
+   "rec_code": 16969,
+   "rec_msg": "CPU-A: DOP2 Stuck at High Recovered"
+  },
+  "586": {
+   "msg": "CPU-A: DOP3 Stuck at High",
+   "rec_code": 16970,
+   "rec_msg": "CPU-A: DOP3 Stuck at High Recovered"
+  },
+  "587": {
+   "msg": "CPU-A: DOP4 Stuck at High",
+   "rec_code": 16971,
+   "rec_msg": "CPU-A: DOP4 Stuck at High Recovered"
+  },
+  "588": {
+   "msg": "CPU-A: DOP5 Stuck at High",
+   "rec_code": 16972,
+   "rec_msg": "CPU-A: DOP5 Stuck at High Recovered"
+  },
+  "589": {
+   "msg": "CPU-A: DOP6 Stuck at High",
+   "rec_code": 16973,
+   "rec_msg": "CPU-A: DOP6 Stuck at High Recovered"
+  },
+  "590": {
+   "msg": "CPU-A: DOP7 Stuck at High",
+   "rec_code": 16974,
+   "rec_msg": "CPU-A: DOP7 Stuck at High Recovered"
+  },
+  "591": {
+   "msg": "CPU-A: DOP8 Stuck at High",
+   "rec_code": 16975,
+   "rec_msg": "CPU-A: DOP8 Stuck at High Recovered"
+  },
+  "592": {
+   "msg": "CPU-A: DOP9 Stuck at High",
+   "rec_code": 16976,
+   "rec_msg": "CPU-A: DOP9 Stuck at High Recovered"
+  },
+  "593": {
+   "msg": "CPU-A: DOP10 Stuck at High",
+   "rec_code": 16977,
+   "rec_msg": "CPU-A: DOP10 Stuck at High Recovered"
+  },
+  "594": {
+   "msg": "CPU-A: DOP11 Stuck at High",
+   "rec_code": 16978,
+   "rec_msg": "CPU-A: DOP11 Stuck at High Recovered"
+  },
+  "595": {
+   "msg": "CPU-A: DOP12 Stuck at High",
+   "rec_code": 16979,
+   "rec_msg": "CPU-A: DOP12 Stuck at High Recovered"
+  },
+  "596": {
+   "msg": "CPU-A: DOP13 Stuck at High",
+   "rec_code": 16980,
+   "rec_msg": "CPU-A: DOP13 Stuck at High Recovered"
+  },
+  "597": {
+   "msg": "CPU-A: DOP14 Stuck at High",
+   "rec_code": 16981,
+   "rec_msg": "CPU-A: DOP14 Stuck at High Recovered"
+  },
+  "598": {
+   "msg": "CPU-A: DOP15 Stuck at High",
+   "rec_code": 16982,
+   "rec_msg": "CPU-A: DOP15 Stuck at High Recovered"
+  },
+  "599": {
+   "msg": "CPU-A: DOP16 Stuck at High",
+   "rec_code": 16983,
+   "rec_msg": "CPU-A: DOP16 Stuck at High Recovered"
+  },
+  "600": {
+   "msg": "CPU-A: Radio 1 Tx Faulty",
+   "rec_code": 16984,
+   "rec_msg": "CPU-A: Radio 1 Tx Faulty Recovered"
+  },
+  "601": {
+   "msg": "CPU-A: Radio 2 Tx Faulty",
+   "rec_code": 16985,
+   "rec_msg": "CPU-A: Radio 2 Tx Faulty Recovered"
+  },
+  "602": {
+   "msg": "CPU-A: Radio 1 Rx Faulty",
+   "rec_code": 16986,
+   "rec_msg": "CPU-A: Radio 1 Rx Faulty Recovered"
+  },
+  "603": {
+   "msg": "CPU-A: Radio 2 Rx Faulty",
+   "rec_code": 16987,
+   "rec_msg": "CPU-A: Radio 2 Rx Faulty Recovered"
+  },
+  "604": {
+   "msg": "CPU-A: Radio 1 Tx May Faulty",
+   "rec_code": 16988,
+   "rec_msg": "CPU-A: Radio 1 Tx May Faulty Recovered"
+  },
+  "605": {
+   "msg": "CPU-A: Radio 2 Tx May Faulty",
+   "rec_code": 16989,
+   "rec_msg": "CPU-A: Radio 2 Tx May Faulty Recovered"
+  },
+  "606": {
+   "msg": "CPU-A: Radio 1 Rx May Faulty",
+   "rec_code": 16990,
+   "rec_msg": "CPU-A: Radio 1 Rx May Faulty Recovered"
+  },
+  "607": {
+   "msg": "CPU-A: Radio 2 Rx May Faulty",
+   "rec_code": 16991,
+   "rec_msg": "CPU-A: Radio 2 Rx May Faulty Recovered"
+  },
+  "4096": {
+   "msg": "EVL ComFail CPU-A",
+   "rec_code": 20480,
+   "rec_msg": "EVL ComFail CPU-A Recovered"
+  },
+  "4097": {
+   "msg": "EVL ComFail CPU-B",
+   "rec_code": 20481,
+   "rec_msg": "EVL ComFail CPU-B Recovered"
+  },
+  "4098": {
+   "msg": "EVL No ODL Cfg",
+   "rec_code": 20482,
+   "rec_msg": "EVL No ODL Cfg Recovered"
+  },
+  "4099": {
+   "msg": "EVL CPUA CTC Mismatch",
+   "rec_code": 20483,
+   "rec_msg": "EVL CPUA CTC Mismatch Recovered"
+  },
+  "4100": {
+   "msg": "EVL CPUB CRC Mismatch",
+   "rec_code": 20484,
+   "rec_msg": "EVL CPUB CRC Mismatch Recovered"
+  },
+  "4101": {
+   "msg": "EVL_Reserved fault Code_4103",
+   "rec_code": 20485,
+   "rec_msg": "EVL_Reserved fault Code_4103 Recovered"
+  },
+  "4102": {
+   "msg": "EVL_Reserved fault Code_4103",
+   "rec_code": 20486,
+   "rec_msg": "EVL_Reserved fault Code_4103 Recovered"
+  },
+  "4103": {
+   "msg": "EVL POST Fail Watchdog",
+   "rec_code": 20487,
+   "rec_msg": "EVL POST Fail Watchdog Recovered"
+  },
+  "4104": {
+   "msg": "EVL POST Fail Data Memory",
+   "rec_code": 20488,
+   "rec_msg": "EVL POST Fail Data Memory Recovered"
+  },
+  "4105": {
+   "msg": "EVL_Reserved fault Code_4103",
+   "rec_code": 20489,
+   "rec_msg": "EVL_Reserved fault Code_4103 Recovered"
+  },
+  "4106": {
+   "msg": "EVL POST Fail ALU Valid",
+   "rec_code": 20490,
+   "rec_msg": "EVL POST Fail ALU Valid Recovered"
+  },
+  "4107": {
+   "msg": "EVL POST Fail CAN1",
+   "rec_code": 20491,
+   "rec_msg": "EVL POST Fail CAN1 Recovered"
+  },
+  "4108": {
+   "msg": "EVL POST Fail CAN2",
+   "rec_code": 20492,
+   "rec_msg": "EVL POST Fail CAN2 Recovered"
+  },
+  "4109": {
+   "msg": "EVL POST Fail Ext Bus",
+   "rec_code": 20493,
+   "rec_msg": "EVL POST Fail Ext Bus Recovered"
+  },
+  "4110": {
+   "msg": "EVL POST Fail FPGA UART1",
+   "rec_code": 20494,
+   "rec_msg": "EVL POST Fail FPGA UART1 Recovered"
+  },
+  "4111": {
+   "msg": "EVL POST Fail FPGA UART2",
+   "rec_code": 20495,
+   "rec_msg": "EVL POST Fail FPGA UART2 Recovered"
+  },
+  "4112": {
+   "msg": "EVL POST Fail Flash Block1",
+   "rec_code": 20496,
+   "rec_msg": "EVL POST Fail Flash Block1 Recovered"
+  },
+  "4113": {
+   "msg": "EVL POST Fail Flash Block2",
+   "rec_code": 20497,
+   "rec_msg": "EVL POST Fail Flash Block2 Recovered"
+  },
+  "4114": {
+   "msg": "EVL GSM Chipset1 Not Working",
+   "rec_code": 20498,
+   "rec_msg": "EVL GSM Chipset1 Not Working Recovered"
+  },
+  "4115": {
+   "msg": "EVL GSM Chipset2 Not Working",
+   "rec_code": 20499,
+   "rec_msg": "EVL GSM Chipset2 Not Working Recovered"
+  },
+  "4116": {
+   "msg": "EVL GSM No SIM1",
+   "rec_code": 20500,
+   "rec_msg": "EVL GSM No SIM1 Recovered"
+  },
+  "4117": {
+   "msg": "EVL GSM No SIM2",
+   "rec_code": 20501,
+   "rec_msg": "EVL GSM No SIM2 Recovered"
+  },
+  "4118": {
+   "msg": "EVL TCAS Not Registered",
+   "rec_code": 20502,
+   "rec_msg": "EVL TCAS Not Registered Recovered"
+  },
+  "4119": {
+   "msg": "EVL No Valid Config",
+   "rec_code": 20503,
+   "rec_msg": "EVL No Valid Config Recovered"
+  },
+  "4120": {
+   "msg": "EVL PowerOn",
+   "rec_code": 20504,
+   "rec_msg": "EVL PowerOn Recovered"
+  },
+  "4121": {
+   "msg": "EVL Query RQST",
+   "rec_code": 20505,
+   "rec_msg": "EVL Query RQST Recovered"
+  },
+  "4128": {
+   "msg": "EVL AUC RQST",
+   "rec_code": 20512,
+   "rec_msg": "EVL AUC RQST Recovered"
+  },
+  "32769": {
+   "msg": "CPU-B : Reserved fault Code_1",
+   "rec_code": 49153,
+   "rec_msg": "CPU-B : Reserved fault Code_1 Recovered"
+  },
+  "32770": {
+   "msg": "CPU-B : Reserved fault Code_2",
+   "rec_code": 49154,
+   "rec_msg": "CPU-B : Reserved fault Code_2 Recovered"
+  },
+  "32771": {
+   "msg": "CPU-B : Reserved fault Code_3",
+   "rec_code": 49155,
+   "rec_msg": "CPU-B : Reserved fault Code_3 Recovered"
+  },
+  "32772": {
+   "msg": "CPU-B : Reserved fault Code_4",
+   "rec_code": 49156,
+   "rec_msg": "CPU-B : Reserved fault Code_4 Recovered"
+  },
+  "32773": {
+   "msg": "CPU-B : Reserved fault Code_5",
+   "rec_code": 49157,
+   "rec_msg": "CPU-B : Reserved fault Code_5 Recovered"
+  },
+  "32774": {
+   "msg": "CPU-B : Reserved fault Code_6",
+   "rec_code": 49158,
+   "rec_msg": "CPU-B : Reserved fault Code_6 Recovered"
+  },
+  "32775": {
+   "msg": "CPU-B : Reserved fault Code_7",
+   "rec_code": 49159,
+   "rec_msg": "CPU-B : Reserved fault Code_7 Recovered"
+  },
+  "32776": {
+   "msg": "CPU-B : Reserved fault Code_8",
+   "rec_code": 49160,
+   "rec_msg": "CPU-B : Reserved fault Code_8 Recovered"
+  },
+  "32777": {
+   "msg": "CPU-B : Reserved fault Code_9",
+   "rec_code": 49161,
+   "rec_msg": "CPU-B : Reserved fault Code_9 Recovered"
+  },
+  "32778": {
+   "msg": "CPU-B : Reserved fault Code_10",
+   "rec_code": 49162,
+   "rec_msg": "CPU-B : Reserved fault Code_10 Recovered"
+  },
+  "32779": {
+   "msg": "CPU-B : Reserved fault Code_11",
+   "rec_code": 49163,
+   "rec_msg": "CPU-B : Reserved fault Code_11 Recovered"
+  },
+  "32780": {
+   "msg": "CPU-B : Reserved fault Code_12",
+   "rec_code": 49164,
+   "rec_msg": "CPU-B : Reserved fault Code_12 Recovered"
+  },
+  "32781": {
+   "msg": "CPU-B : Reserved fault Code_13",
+   "rec_code": 49165,
+   "rec_msg": "CPU-B : Reserved fault Code_13 Recovered"
+  },
+  "32782": {
+   "msg": "CPU-B : Reserved fault Code_14",
+   "rec_code": 49166,
+   "rec_msg": "CPU-B : Reserved fault Code_14 Recovered"
+  },
+  "32783": {
+   "msg": "CPU-B : Reserved fault Code_15",
+   "rec_code": 49167,
+   "rec_msg": "CPU-B : Reserved fault Code_15 Recovered"
+  },
+  "32784": {
+   "msg": "CPU-B : Reserved fault Code_16",
+   "rec_code": 49168,
+   "rec_msg": "CPU-B : Reserved fault Code_16 Recovered"
+  },
+  "32785": {
+   "msg": "CPU-B : Reserved fault Code_17",
+   "rec_code": 49169,
+   "rec_msg": "CPU-B : Reserved fault Code_17 Recovered"
+  },
+  "32786": {
+   "msg": "CPU-B : Reserved fault Code_18",
+   "rec_code": 49170,
+   "rec_msg": "CPU-B : Reserved fault Code_18 Recovered"
+  },
+  "32787": {
+   "msg": "CPU-B : Reserved fault Code_19",
+   "rec_code": 49171,
+   "rec_msg": "CPU-B : Reserved fault Code_19 Recovered"
+  },
+  "32788": {
+   "msg": "CPU-B : Program Flow Fail",
+   "rec_code": 49172,
+   "rec_msg": "CPU-B : Program Flow Fail Recovered"
+  },
+  "32789": {
+   "msg": "CPU-B: Watch Dog Not Working",
+   "rec_code": 49173,
+   "rec_msg": "CPU-B: Watch Dog Not Working Recovered"
+  },
+  "32790": {
+   "msg": "CPU-B: Watch Dog Trigger Time Error",
+   "rec_code": 49174,
+   "rec_msg": "CPU-B: Watch Dog Trigger Time Error Recovered"
+  },
+  "32791": {
+   "msg": "CPU-B: RAM Test Fail ( Data = 0x00 )",
+   "rec_code": 49175,
+   "rec_msg": "CPU-B: RAM Test Fail ( Data = 0x00 ) Recovered"
+  },
+  "32792": {
+   "msg": "CPU-B: RAM Test Fail ( Data = 0x55 )",
+   "rec_code": 49176,
+   "rec_msg": "CPU-B: RAM Test Fail ( Data = 0x55 ) Recovered"
+  },
+  "32793": {
+   "msg": "CPU-B: RAM Test Fail ( Data = 0xAA )",
+   "rec_code": 49177,
+   "rec_msg": "CPU-B: RAM Test Fail ( Data = 0xAA ) Recovered"
+  },
+  "32794": {
+   "msg": "CPU-B: RAM Test Fail ( Data = 0xFF )",
+   "rec_code": 49178,
+   "rec_msg": "CPU-B: RAM Test Fail ( Data = 0xFF ) Recovered"
+  },
+  "32795": {
+   "msg": "CPU-B: RAM Test Fail ( Data = Address )",
+   "rec_code": 49179,
+   "rec_msg": "CPU-B: RAM Test Fail ( Data = Address ) Recovered"
+  },
+  "32796": {
+   "msg": "CPU-B: RAM Data Corrupted",
+   "rec_code": 49180,
+   "rec_msg": "CPU-B: RAM Data Corrupted Recovered"
+  },
+  "32797": {
+   "msg": "CPU-B: Flash Test Fail (Block 1)",
+   "rec_code": 49181,
+   "rec_msg": "CPU-B: Flash Test Fail (Block 1) Recovered"
+  },
+  "32798": {
+   "msg": "CPU-B: Flash Test Fail (Block 2)",
+   "rec_code": 49182,
+   "rec_msg": "CPU-B: Flash Test Fail (Block 2) Recovered"
+  },
+  "32799": {
+   "msg": "CPU-B: Flash Test Fail (Block 3)",
+   "rec_code": 49183,
+   "rec_msg": "CPU-B: Flash Test Fail (Block 3) Recovered"
+  },
+  "32800": {
+   "msg": "CPU-B: Flash Test Fail (Block 4)",
+   "rec_code": 49184,
+   "rec_msg": "CPU-B: Flash Test Fail (Block 4) Recovered"
+  },
+  "32801": {
+   "msg": "CPU-B : Reserved fault Code_33",
+   "rec_code": 49185,
+   "rec_msg": "CPU-B : Reserved fault Code_33 Recovered"
+  },
+  "32802": {
+   "msg": "CPU-B : Reserved fault Code_34",
+   "rec_code": 49186,
+   "rec_msg": "CPU-B : Reserved fault Code_34 Recovered"
+  },
+  "32803": {
+   "msg": "CPU-B : Reserved fault Code_35",
+   "rec_code": 49187,
+   "rec_msg": "CPU-B : Reserved fault Code_35 Recovered"
+  },
+  "32804": {
+   "msg": "CPU-B : Reserved fault Code_36",
+   "rec_code": 49188,
+   "rec_msg": "CPU-B : Reserved fault Code_36 Recovered"
+  },
+  "32805": {
+   "msg": "CPU-B: Invalid CPU ID",
+   "rec_code": 49189,
+   "rec_msg": "CPU-B: Invalid CPU ID Recovered"
+  },
+  "32806": {
+   "msg": "CPU-B: CPU ALU Faulty",
+   "rec_code": 49190,
+   "rec_msg": "CPU-B: CPU ALU Faulty Recovered"
+  },
+  "32807": {
+   "msg": "CPU-B: Clock Source Error",
+   "rec_code": 49191,
+   "rec_msg": "CPU-B: Clock Source Error Recovered"
+  },
+  "32808": {
+   "msg": "CPU-B: IPC CAN Loop back Error",
+   "rec_code": 49192,
+   "rec_msg": "CPU-B: IPC CAN Loop back Error Recovered"
+  },
+  "32809": {
+   "msg": "CPU-B: EVL CAN Loop back Error",
+   "rec_code": 49193,
+   "rec_msg": "CPU-B: EVL CAN Loop back Error Recovered"
+  },
+  "32810": {
+   "msg": "CPU-B: CAN 3 Loop back Error",
+   "rec_code": 49194,
+   "rec_msg": "CPU-B: CAN 3 Loop back Error Recovered"
+  },
+  "32811": {
+   "msg": "CPU-B: External Data bus Problem",
+   "rec_code": 49195,
+   "rec_msg": "CPU-B: External Data bus Problem Recovered"
+  },
+  "32812": {
+   "msg": "CPU-B: FPGA version Incompatible",
+   "rec_code": 49196,
+   "rec_msg": "CPU-B: FPGA version Incompatible Recovered"
+  },
+  "32813": {
+   "msg": "CPU-B: UART1 Loop back error",
+   "rec_code": 49197,
+   "rec_msg": "CPU-B: UART1 Loop back error Recovered"
+  },
+  "32814": {
+   "msg": "CPU-B: UART2 Loop back error",
+   "rec_code": 49198,
+   "rec_msg": "CPU-B: UART2 Loop back error Recovered"
+  },
+  "32815": {
+   "msg": "CPU-B: UART3 Loop back error",
+   "rec_code": 49199,
+   "rec_msg": "CPU-B: UART3 Loop back error Recovered"
+  },
+  "32816": {
+   "msg": "CPU-B: UART4 Loop back error",
+   "rec_code": 49200,
+   "rec_msg": "CPU-B: UART4 Loop back error Recovered"
+  },
+  "32817": {
+   "msg": "CPU-B: UART5 Loop back error",
+   "rec_code": 49201,
+   "rec_msg": "CPU-B: UART5 Loop back error Recovered"
+  },
+  "32818": {
+   "msg": "CPU-B: UART6 Loop back error",
+   "rec_code": 49202,
+   "rec_msg": "CPU-B: UART6 Loop back error Recovered"
+  },
+  "32819": {
+   "msg": "CPU-B: UART7 Loop back error",
+   "rec_code": 49203,
+   "rec_msg": "CPU-B: UART7 Loop back error Recovered"
+  },
+  "32820": {
+   "msg": "CPU-B: UART8 Loop back error",
+   "rec_code": 49204,
+   "rec_msg": "CPU-B: UART8 Loop back error Recovered"
+  },
+  "32821": {
+   "msg": "CPU-B: UART9 Loop back error",
+   "rec_code": 49205,
+   "rec_msg": "CPU-B: UART9 Loop back error Recovered"
+  },
+  "32822": {
+   "msg": "CPU-B: UART10 Loop back error",
+   "rec_code": 49206,
+   "rec_msg": "CPU-B: UART10 Loop back error Recovered"
+  },
+  "32823": {
+   "msg": "CPU-B: UART11 Loop back error",
+   "rec_code": 49207,
+   "rec_msg": "CPU-B: UART11 Loop back error Recovered"
+  },
+  "32824": {
+   "msg": "CPU-B: UART12 Loop back error",
+   "rec_code": 49208,
+   "rec_msg": "CPU-B: UART12 Loop back error Recovered"
+  },
+  "32825": {
+   "msg": "CPU-B: UART13 Loop back error",
+   "rec_code": 49209,
+   "rec_msg": "CPU-B: UART13 Loop back error Recovered"
+  },
+  "32826": {
+   "msg": "CPU-B: UART14 Loop back error",
+   "rec_code": 49210,
+   "rec_msg": "CPU-B: UART14 Loop back error Recovered"
+  },
+  "32827": {
+   "msg": "CPU-B: UART15 Loop back error",
+   "rec_code": 49211,
+   "rec_msg": "CPU-B: UART15 Loop back error Recovered"
+  },
+  "32828": {
+   "msg": "CPU-B: UART16 Loop back error",
+   "rec_code": 49212,
+   "rec_msg": "CPU-B: UART16 Loop back error Recovered"
+  },
+  "32829": {
+   "msg": "CPU-B: DIP1 Missing",
+   "rec_code": 49213,
+   "rec_msg": "CPU-B: DIP1 Missing Recovered"
+  },
+  "32830": {
+   "msg": "CPU-B: DIP2 Missing",
+   "rec_code": 49214,
+   "rec_msg": "CPU-B: DIP2 Missing Recovered"
+  },
+  "32831": {
+   "msg": "CPU-B: DOP Missing",
+   "rec_code": 49215,
+   "rec_msg": "CPU-B: DOP Missing Recovered"
+  },
+  "32832": {
+   "msg": "CPU-B: EVL Missing",
+   "rec_code": 49216,
+   "rec_msg": "CPU-B: EVL Missing Recovered"
+  },
+  "32833": {
+   "msg": "CPU-B: CARD5 Missing",
+   "rec_code": 49217,
+   "rec_msg": "CPU-B: CARD5 Missing Recovered"
+  },
+  "32834": {
+   "msg": "CPU-B: CRD Missing",
+   "rec_code": 49218,
+   "rec_msg": "CPU-B: CRD Missing Recovered"
+  },
+  "32835": {
+   "msg": "CPU-B: TACHO Disconnected",
+   "rec_code": 49219,
+   "rec_msg": "CPU-B: TACHO Disconnected Recovered"
+  },
+  "32836": {
+   "msg": "CPU-B: CARD8 Missing",
+   "rec_code": 49220,
+   "rec_msg": "CPU-B: CARD8 Missing Recovered"
+  },
+  "32837": {
+   "msg": "CPU-B : Reserved fault Code_69",
+   "rec_code": 49221,
+   "rec_msg": "CPU-B : Reserved fault Code_69 Recovered"
+  },
+  "32838": {
+   "msg": "CPU-B : Reserved fault Code_70",
+   "rec_code": 49222,
+   "rec_msg": "CPU-B : Reserved fault Code_70 Recovered"
+  },
+  "32839": {
+   "msg": "CPU-B: External Config Bad Record",
+   "rec_code": 49223,
+   "rec_msg": "CPU-B: External Config Bad Record Recovered"
+  },
+  "32840": {
+   "msg": "CPU-B: External Configuration Data Corrupted",
+   "rec_code": 49224,
+   "rec_msg": "CPU-B: External Configuration Data Corrupted Recovered"
+  },
+  "32841": {
+   "msg": "CPU-B: Extenal Configuration Data Limits Error",
+   "rec_code": 49225,
+   "rec_msg": "CPU-B: Extenal Configuration Data Limits Error Recovered"
+  },
+  "32842": {
+   "msg": "CPU-B: Internal Configuration Bad Record",
+   "rec_code": 49226,
+   "rec_msg": "CPU-B: Internal Configuration Bad Record Recovered"
+  },
+  "32843": {
+   "msg": "CPU-B: Internal Configuration Data Corrupted",
+   "rec_code": 49227,
+   "rec_msg": "CPU-B: Internal Configuration Data Corrupted Recovered"
+  },
+  "32844": {
+   "msg": "CPU-B: Intenal Configuration Data Limits Error",
+   "rec_code": 49228,
+   "rec_msg": "CPU-B: Intenal Configuration Data Limits Error Recovered"
+  },
+  "32845": {
+   "msg": "CPU-B: Train Configuration Bad Record",
+   "rec_code": 49229,
+   "rec_msg": "CPU-B: Train Configuration Bad Record Recovered"
+  },
+  "32846": {
+   "msg": "CPU-B: Train Configuration Data Corrupted",
+   "rec_code": 49230,
+   "rec_msg": "CPU-B: Train Configuration Data Corrupted Recovered"
+  },
+  "32847": {
+   "msg": "CPU-B: Train Configuration Data Limits Error",
+   "rec_code": 49231,
+   "rec_msg": "CPU-B: Train Configuration Data Limits Error Recovered"
+  },
+  "32848": {
+   "msg": "CPU-B:  Authentation Key Configuration Bad Record",
+   "rec_code": 49232,
+   "rec_msg": "CPU-B:  Authentation Key Configuration Bad Record Recovered"
+  },
+  "32849": {
+   "msg": "CPU-B: Authentation Key Configuration Data Corrupted",
+   "rec_code": 49233,
+   "rec_msg": "CPU-B: Authentation Key Configuration Data Corrupted Recovered"
+  },
+  "32850": {
+   "msg": "CPU-B:  Authentation Key Configuration Limits Error",
+   "rec_code": 49234,
+   "rec_msg": "CPU-B:  Authentation Key Configuration Limits Error Recovered"
+  },
+  "32851": {
+   "msg": "CPU-B: Software Version Mismatch",
+   "rec_code": 49235,
+   "rec_msg": "CPU-B: Software Version Mismatch Recovered"
+  },
+  "32852": {
+   "msg": "CPU-B: Software Checksum  Mismatch",
+   "rec_code": 49236,
+   "rec_msg": "CPU-B: Software Checksum  Mismatch Recovered"
+  },
+  "32853": {
+   "msg": "CPU-B: External Configuration CRC Mismatch",
+   "rec_code": 49237,
+   "rec_msg": "CPU-B: External Configuration CRC Mismatch Recovered"
+  },
+  "32854": {
+   "msg": "CPU-B: Internal Configuration CRC Mismatch",
+   "rec_code": 49238,
+   "rec_msg": "CPU-B: Internal Configuration CRC Mismatch Recovered"
+  },
+  "32855": {
+   "msg": "CPU-B: Train Configuration CRC Mismatch",
+   "rec_code": 49239,
+   "rec_msg": "CPU-B: Train Configuration CRC Mismatch Recovered"
+  },
+  "32856": {
+   "msg": "CPU-B: Authentication Key CRC Mismatch",
+   "rec_code": 49240,
+   "rec_msg": "CPU-B: Authentication Key CRC Mismatch Recovered"
+  },
+  "32857": {
+   "msg": "CPU-B : Train Entry Menu Configuration CRC Mismatch",
+   "rec_code": 49241,
+   "rec_msg": "CPU-B : Train Entry Menu Configuration CRC Mismatch Recovered"
+  },
+  "32858": {
+   "msg": "CPU-B : Train Entry Menu Configuration Bad Record",
+   "rec_code": 49242,
+   "rec_msg": "CPU-B : Train Entry Menu Configuration Bad Record Recovered"
+  },
+  "32859": {
+   "msg": "CPU-B : Train Entry Menu Configuration Corrupted",
+   "rec_code": 49243,
+   "rec_msg": "CPU-B : Train Entry Menu Configuration Corrupted Recovered"
+  },
+  "32860": {
+   "msg": "CPU-B : Train Entry Menu Configuration Limit Error",
+   "rec_code": 49244,
+   "rec_msg": "CPU-B : Train Entry Menu Configuration Limit Error Recovered"
+  },
+  "32861": {
+   "msg": "CPU-B : Reserved fault Code_93",
+   "rec_code": 49245,
+   "rec_msg": "CPU-B : Reserved fault Code_93 Recovered"
+  },
+  "32862": {
+   "msg": "CPU-B : Reserved fault Code_94",
+   "rec_code": 49246,
+   "rec_msg": "CPU-B : Reserved fault Code_94 Recovered"
+  },
+  "32863": {
+   "msg": "CPU-B : Reserved fault Code_95",
+   "rec_code": 49247,
+   "rec_msg": "CPU-B : Reserved fault Code_95 Recovered"
+  },
+  "32864": {
+   "msg": "CPU-B : Reserved fault Code_96",
+   "rec_code": 49248,
+   "rec_msg": "CPU-B : Reserved fault Code_96 Recovered"
+  },
+  "32865": {
+   "msg": "CPU-B : Reserved fault Code_97",
+   "rec_code": 49249,
+   "rec_msg": "CPU-B : Reserved fault Code_97 Recovered"
+  },
+  "32866": {
+   "msg": "CPU-B : Reserved fault Code_98",
+   "rec_code": 49250,
+   "rec_msg": "CPU-B : Reserved fault Code_98 Recovered"
+  },
+  "32867": {
+   "msg": "CPU-B: Vital EB Drive 1 Fault",
+   "rec_code": 49251,
+   "rec_msg": "CPU-B: Vital EB Drive 1 Fault Recovered"
+  },
+  "32868": {
+   "msg": "CPU-B: Vital EB Drive 2 Fault",
+   "rec_code": 49252,
+   "rec_msg": "CPU-B: Vital EB Drive 2 Fault Recovered"
+  },
+  "32869": {
+   "msg": "CPU-B: Service Brake Faulty",
+   "rec_code": 49253,
+   "rec_msg": "CPU-B: Service Brake Faulty Recovered"
+  },
+  "32870": {
+   "msg": "CPU-B: Vital EB Brake Fault",
+   "rec_code": 49254,
+   "rec_msg": "CPU-B: Vital EB Brake Fault Recovered"
+  },
+  "32871": {
+   "msg": "CPU-B: Vital EB Relay Stuck ON",
+   "rec_code": 49255,
+   "rec_msg": "CPU-B: Vital EB Relay Stuck ON Recovered"
+  },
+  "32872": {
+   "msg": "CPU-B: Vital EB Relay Stuck OFF",
+   "rec_code": 49256,
+   "rec_msg": "CPU-B: Vital EB Relay Stuck OFF Recovered"
+  },
+  "32873": {
+   "msg": "CPU-B: IPC Link Fail",
+   "rec_code": 49257,
+   "rec_msg": "CPU-B: IPC Link Fail Recovered"
+  },
+  "32874": {
+   "msg": "CPU-B: IPC Cycle Start DHS Error",
+   "rec_code": 49258,
+   "rec_msg": "CPU-B: IPC Cycle Start DHS Error Recovered"
+  },
+  "32875": {
+   "msg": "CPU-B: IPC Inputs DHS Error",
+   "rec_code": 49259,
+   "rec_msg": "CPU-B: IPC Inputs DHS Error Recovered"
+  },
+  "32876": {
+   "msg": "CPU-B: IPC Outputs DHS Error",
+   "rec_code": 49260,
+   "rec_msg": "CPU-B: IPC Outputs DHS Error Recovered"
+  },
+  "32877": {
+   "msg": "CPU-B: IPC Cycle End DHS Error",
+   "rec_code": 49261,
+   "rec_msg": "CPU-B: IPC Cycle End DHS Error Recovered"
+  },
+  "32878": {
+   "msg": "CPU-B: IPC DIP Mismatch",
+   "rec_code": 49262,
+   "rec_msg": "CPU-B: IPC DIP Mismatch Recovered"
+  },
+  "32879": {
+   "msg": "CPU-B: IPC Sensor-1 Speed Mismatch",
+   "rec_code": 49263,
+   "rec_msg": "CPU-B: IPC Sensor-1 Speed Mismatch Recovered"
+  },
+  "32880": {
+   "msg": "CPU-B: IPC Sensor-1 Direction Mismatch",
+   "rec_code": 49264,
+   "rec_msg": "CPU-B: IPC Sensor-1 Direction Mismatch Recovered"
+  },
+  "32881": {
+   "msg": "CPU-B: IPC DOP Mismatch",
+   "rec_code": 49265,
+   "rec_msg": "CPU-B: IPC DOP Mismatch Recovered"
+  },
+  "32882": {
+   "msg": "CPU-B: IPC Cycle Data Mismatch",
+   "rec_code": 49266,
+   "rec_msg": "CPU-B: IPC Cycle Data Mismatch Recovered"
+  },
+  "32883": {
+   "msg": "CPU-B: IPC RFID Packet miss",
+   "rec_code": 49267,
+   "rec_msg": "CPU-B: IPC RFID Packet miss Recovered"
+  },
+  "32884": {
+   "msg": "CPU-B: IPC STN MA Packet miss",
+   "rec_code": 49268,
+   "rec_msg": "CPU-B: IPC STN MA Packet miss Recovered"
+  },
+  "32885": {
+   "msg": "CPU-B: IPC STN EMR Packet miss",
+   "rec_code": 49269,
+   "rec_msg": "CPU-B: IPC STN EMR Packet miss Recovered"
+  },
+  "32886": {
+   "msg": "CPU-B: IPC STN ACC Packet miss",
+   "rec_code": 49270,
+   "rec_msg": "CPU-B: IPC STN ACC Packet miss Recovered"
+  },
+  "32887": {
+   "msg": "CPU-B: IPC STN TP Packet miss",
+   "rec_code": 49271,
+   "rec_msg": "CPU-B: IPC STN TP Packet miss Recovered"
+  },
+  "32888": {
+   "msg": "CPU-B: IPC Loco Packet miss",
+   "rec_code": 49272,
+   "rec_msg": "CPU-B: IPC Loco Packet miss Recovered"
+  },
+  "32889": {
+   "msg": "CPU-B: IPC DMI Packet miss",
+   "rec_code": 49273,
+   "rec_msg": "CPU-B: IPC DMI Packet miss Recovered"
+  },
+  "32890": {
+   "msg": "CPU-B: IPC BIU Packet miss",
+   "rec_code": 49274,
+   "rec_msg": "CPU-B: IPC BIU Packet miss Recovered"
+  },
+  "32891": {
+   "msg": "CPU-B: IPC Config Packet miss",
+   "rec_code": 49275,
+   "rec_msg": "CPU-B: IPC Config Packet miss Recovered"
+  },
+  "32892": {
+   "msg": "CPU-B: IPC GPS 1 Packet miss",
+   "rec_code": 49276,
+   "rec_msg": "CPU-B: IPC GPS 1 Packet miss Recovered"
+  },
+  "32893": {
+   "msg": "CPU-B: IPC GPS 2 Packet miss",
+   "rec_code": 49277,
+   "rec_msg": "CPU-B: IPC GPS 2 Packet miss Recovered"
+  },
+  "32894": {
+   "msg": "CPU-B : Reserved fault Code_126",
+   "rec_code": 49278,
+   "rec_msg": "CPU-B : Reserved fault Code_126 Recovered"
+  },
+  "32895": {
+   "msg": "CPU-B : Reserved fault Code_127",
+   "rec_code": 49279,
+   "rec_msg": "CPU-B : Reserved fault Code_127 Recovered"
+  },
+  "32896": {
+   "msg": "CPU-B : Reserved fault Code_128",
+   "rec_code": 49280,
+   "rec_msg": "CPU-B : Reserved fault Code_128 Recovered"
+  },
+  "32897": {
+   "msg": "CPU-B : Reserved fault Code_129",
+   "rec_code": 49281,
+   "rec_msg": "CPU-B : Reserved fault Code_129 Recovered"
+  },
+  "32898": {
+   "msg": "CPU-B : Reserved fault Code_130",
+   "rec_code": 49282,
+   "rec_msg": "CPU-B : Reserved fault Code_130 Recovered"
+  },
+  "32899": {
+   "msg": "CPU-B: IPC RFID Packet Mismatch",
+   "rec_code": 49283,
+   "rec_msg": "CPU-B: IPC RFID Packet Mismatch Recovered"
+  },
+  "32900": {
+   "msg": "CPU-B: IPC STN MA Packet Mismatch",
+   "rec_code": 49284,
+   "rec_msg": "CPU-B: IPC STN MA Packet Mismatch Recovered"
+  },
+  "32901": {
+   "msg": "CPU-B: IPC STN EMR Packet Mismatch",
+   "rec_code": 49285,
+   "rec_msg": "CPU-B: IPC STN EMR Packet Mismatch Recovered"
+  },
+  "32902": {
+   "msg": "CPU-B: IPC STN ACC Packet Mismatch",
+   "rec_code": 49286,
+   "rec_msg": "CPU-B: IPC STN ACC Packet Mismatch Recovered"
+  },
+  "32903": {
+   "msg": "CPU-B: IPC STN TP Packet Mismatch",
+   "rec_code": 49287,
+   "rec_msg": "CPU-B: IPC STN TP Packet Mismatch Recovered"
+  },
+  "32904": {
+   "msg": "CPU-B: IPC Loco Packet Mismatch",
+   "rec_code": 49288,
+   "rec_msg": "CPU-B: IPC Loco Packet Mismatch Recovered"
+  },
+  "32905": {
+   "msg": "CPU-B: IPC DMI Packet Mismatch",
+   "rec_code": 49289,
+   "rec_msg": "CPU-B: IPC DMI Packet Mismatch Recovered"
+  },
+  "32906": {
+   "msg": "CPU-B: IPC BIU Packet Mismatch",
+   "rec_code": 49290,
+   "rec_msg": "CPU-B: IPC BIU Packet Mismatch Recovered"
+  },
+  "32907": {
+   "msg": "CPU-B: IPC Config Packet Mismatch",
+   "rec_code": 49291,
+   "rec_msg": "CPU-B: IPC Config Packet Mismatch Recovered"
+  },
+  "32908": {
+   "msg": "CPU-B: IPC GPS 1 Packet Mismatch",
+   "rec_code": 49292,
+   "rec_msg": "CPU-B: IPC GPS 1 Packet Mismatch Recovered"
+  },
+  "32909": {
+   "msg": "CPU-B: IPC GPS 2 Packet Mismatch",
+   "rec_code": 49293,
+   "rec_msg": "CPU-B: IPC GPS 2 Packet Mismatch Recovered"
+  },
+  "32910": {
+   "msg": "CPU-B : Reserved fault Code_142",
+   "rec_code": 49294,
+   "rec_msg": "CPU-B : Reserved fault Code_142 Recovered"
+  },
+  "32911": {
+   "msg": "CPU-B : Reserved fault Code_143",
+   "rec_code": 49295,
+   "rec_msg": "CPU-B : Reserved fault Code_143 Recovered"
+  },
+  "32912": {
+   "msg": "CPU-B : Reserved fault Code_144",
+   "rec_code": 49296,
+   "rec_msg": "CPU-B : Reserved fault Code_144 Recovered"
+  },
+  "32913": {
+   "msg": "CPU-B : Reserved fault Code_145",
+   "rec_code": 49297,
+   "rec_msg": "CPU-B : Reserved fault Code_145 Recovered"
+  },
+  "32914": {
+   "msg": "CPU-B : Reserved fault Code_146",
+   "rec_code": 49298,
+   "rec_msg": "CPU-B : Reserved fault Code_146 Recovered"
+  },
+  "32915": {
+   "msg": "CPU-B: IPC TDMA Event Miss",
+   "rec_code": 49299,
+   "rec_msg": "CPU-B: IPC TDMA Event Miss Recovered"
+  },
+  "32916": {
+   "msg": "CPU-B: IPC Radio Tx Event Miss",
+   "rec_code": 49300,
+   "rec_msg": "CPU-B: IPC Radio Tx Event Miss Recovered"
+  },
+  "32917": {
+   "msg": "CPU-B : Reserved fault Code_149",
+   "rec_code": 49301,
+   "rec_msg": "CPU-B : Reserved fault Code_149 Recovered"
+  },
+  "32918": {
+   "msg": "CPU-B : Reserved fault Code_150",
+   "rec_code": 49302,
+   "rec_msg": "CPU-B : Reserved fault Code_150 Recovered"
+  },
+  "32919": {
+   "msg": "CPU-B : Reserved fault Code_151",
+   "rec_code": 49303,
+   "rec_msg": "CPU-B : Reserved fault Code_151 Recovered"
+  },
+  "32920": {
+   "msg": "CPU-B : Reserved fault Code_152",
+   "rec_code": 49304,
+   "rec_msg": "CPU-B : Reserved fault Code_152 Recovered"
+  },
+  "32921": {
+   "msg": "CPU-B : Reserved fault Code_153",
+   "rec_code": 49305,
+   "rec_msg": "CPU-B : Reserved fault Code_153 Recovered"
+  },
+  "32922": {
+   "msg": "CPU-B : Reserved fault Code_154",
+   "rec_code": 49306,
+   "rec_msg": "CPU-B : Reserved fault Code_154 Recovered"
+  },
+  "32923": {
+   "msg": "CPU-B: SS1 sensor signal 1 Dead",
+   "rec_code": 49307,
+   "rec_msg": "CPU-B: SS1 sensor signal 1 Dead Recovered"
+  },
+  "32924": {
+   "msg": "CPU-B: SS1 sensor signal 2 Dead",
+   "rec_code": 49308,
+   "rec_msg": "CPU-B: SS1 sensor signal 2 Dead Recovered"
+  },
+  "32925": {
+   "msg": "CPU-B: SS1 sensor signal Mismatch",
+   "rec_code": 49309,
+   "rec_msg": "CPU-B: SS1 sensor signal Mismatch Recovered"
+  },
+  "32926": {
+   "msg": "CPU-B: SS2 sensor signal 1 Dead",
+   "rec_code": 49310,
+   "rec_msg": "CPU-B: SS2 sensor signal 1 Dead Recovered"
+  },
+  "32927": {
+   "msg": "CPU-B: SS2 sensor signal 2 Dead",
+   "rec_code": 49311,
+   "rec_msg": "CPU-B: SS2 sensor signal 2 Dead Recovered"
+  },
+  "32928": {
+   "msg": "CPU-B: SS2 sensor signal Mismatch",
+   "rec_code": 49312,
+   "rec_msg": "CPU-B: SS2 sensor signal Mismatch Recovered"
+  },
+  "32929": {
+   "msg": "CPU-B: Tacho Dead By Tag Distance",
+   "rec_code": 49313,
+   "rec_msg": "CPU-B: Tacho Dead By Tag Distance Recovered"
+  },
+  "32930": {
+   "msg": "CPU-B: Tacho Dead By GPS Speed",
+   "rec_code": 49314,
+   "rec_msg": "CPU-B: Tacho Dead By GPS Speed Recovered"
+  },
+  "32931": {
+   "msg": "CPU-B: Excess Odo error -  warning",
+   "rec_code": 49315,
+   "rec_msg": "CPU-B: Excess Odo error -  warning Recovered"
+  },
+  "32932": {
+   "msg": "CPU-B: RFID Normal Tag Missed",
+   "rec_code": 49316,
+   "rec_msg": "CPU-B: RFID Normal Tag Missed Recovered"
+  },
+  "32933": {
+   "msg": "CPU-B: Consequent Normal Tag Missed",
+   "rec_code": 49317,
+   "rec_msg": "CPU-B: Consequent Normal Tag Missed Recovered"
+  },
+  "32934": {
+   "msg": "CPU-B: Wrong Wheel Dia Odo Fault",
+   "rec_code": 49318,
+   "rec_msg": "CPU-B: Wrong Wheel Dia Odo Fault Recovered"
+  },
+  "32935": {
+   "msg": "CPU-B : 3+ tags missing",
+   "rec_code": 49319,
+   "rec_msg": "CPU-B : 3+ tags missing Recovered"
+  },
+  "32936": {
+   "msg": "CPU-B : Reserved fault Code_168",
+   "rec_code": 49320,
+   "rec_msg": "CPU-B : Reserved fault Code_168 Recovered"
+  },
+  "32937": {
+   "msg": "CPU-B : Reserved fault Code_169",
+   "rec_code": 49321,
+   "rec_msg": "CPU-B : Reserved fault Code_169 Recovered"
+  },
+  "32938": {
+   "msg": "CPU-B: EVL Link fail",
+   "rec_code": 49322,
+   "rec_msg": "CPU-B: EVL Link fail Recovered"
+  },
+  "32939": {
+   "msg": "CPU-B : Reserved fault Code_171",
+   "rec_code": 49323,
+   "rec_msg": "CPU-B : Reserved fault Code_171 Recovered"
+  },
+  "32940": {
+   "msg": "CPU-B : Reserved fault Code_172",
+   "rec_code": 49324,
+   "rec_msg": "CPU-B : Reserved fault Code_172 Recovered"
+  },
+  "32941": {
+   "msg": "CPU-B : Reserved fault Code_173",
+   "rec_code": 49325,
+   "rec_msg": "CPU-B : Reserved fault Code_173 Recovered"
+  },
+  "32942": {
+   "msg": "CPU-B : Reserved fault Code_174",
+   "rec_code": 49326,
+   "rec_msg": "CPU-B : Reserved fault Code_174 Recovered"
+  },
+  "32943": {
+   "msg": "CPU-B : Reserved fault Code_175",
+   "rec_code": 49327,
+   "rec_msg": "CPU-B : Reserved fault Code_175 Recovered"
+  },
+  "32944": {
+   "msg": "CPU-B : Reserved fault Code_176",
+   "rec_code": 49328,
+   "rec_msg": "CPU-B : Reserved fault Code_176 Recovered"
+  },
+  "32945": {
+   "msg": "CPU-B : Reserved fault Code_177",
+   "rec_code": 49329,
+   "rec_msg": "CPU-B : Reserved fault Code_177 Recovered"
+  },
+  "32946": {
+   "msg": "CPU-B : Reserved fault Code_178",
+   "rec_code": 49330,
+   "rec_msg": "CPU-B : Reserved fault Code_178 Recovered"
+  },
+  "32947": {
+   "msg": "CPU-B : Reserved fault Code_179",
+   "rec_code": 49331,
+   "rec_msg": "CPU-B : Reserved fault Code_179 Recovered"
+  },
+  "32948": {
+   "msg": "CPU-B: GPS 1 Configuration Error",
+   "rec_code": 49332,
+   "rec_msg": "CPU-B: GPS 1 Configuration Error Recovered"
+  },
+  "32949": {
+   "msg": "CPU-B: GPS 2 Configuration Error",
+   "rec_code": 49333,
+   "rec_msg": "CPU-B: GPS 2 Configuration Error Recovered"
+  },
+  "32950": {
+   "msg": "CPU-B: GPS 1 Communication Link Fail",
+   "rec_code": 49334,
+   "rec_msg": "CPU-B: GPS 1 Communication Link Fail Recovered"
+  },
+  "32951": {
+   "msg": "CPU-B: GPS 2 Communication Link Fail",
+   "rec_code": 49335,
+   "rec_msg": "CPU-B: GPS 2 Communication Link Fail Recovered"
+  },
+  "32952": {
+   "msg": "CPU-B: GPS 1 Data Integrity Fail",
+   "rec_code": 49336,
+   "rec_msg": "CPU-B: GPS 1 Data Integrity Fail Recovered"
+  },
+  "32953": {
+   "msg": "CPU-B: GPS 2 Data Integrity Fail",
+   "rec_code": 49337,
+   "rec_msg": "CPU-B: GPS 2 Data Integrity Fail Recovered"
+  },
+  "32954": {
+   "msg": "CPU-B: GPS 1 PPS Missed",
+   "rec_code": 49338,
+   "rec_msg": "CPU-B: GPS 1 PPS Missed Recovered"
+  },
+  "32955": {
+   "msg": "CPU-B: GPS 2 PPS Missed",
+   "rec_code": 49339,
+   "rec_msg": "CPU-B: GPS 2 PPS Missed Recovered"
+  },
+  "32956": {
+   "msg": "CPU-B: GPS Frame Mismatch",
+   "rec_code": 49340,
+   "rec_msg": "CPU-B: GPS Frame Mismatch Recovered"
+  },
+  "32957": {
+   "msg": "CPU-B : Reserved fault Code_189",
+   "rec_code": 49341,
+   "rec_msg": "CPU-B : Reserved fault Code_189 Recovered"
+  },
+  "32958": {
+   "msg": "CPU-B: RFID 1 Configuration Error",
+   "rec_code": 49342,
+   "rec_msg": "CPU-B: RFID 1 Configuration Error Recovered"
+  },
+  "32959": {
+   "msg": "CPU-B: RFID 2 Configuration Error",
+   "rec_code": 49343,
+   "rec_msg": "CPU-B: RFID 2 Configuration Error Recovered"
+  },
+  "32960": {
+   "msg": "CPU-B: RFID 1 Link Fail",
+   "rec_code": 49344,
+   "rec_msg": "CPU-B: RFID 1 Link Fail Recovered"
+  },
+  "32961": {
+   "msg": "CPU-B: RFID 2 Link Fail",
+   "rec_code": 49345,
+   "rec_msg": "CPU-B: RFID 2 Link Fail Recovered"
+  },
+  "32962": {
+   "msg": "CPU-B: Tag Missed By Reader 1",
+   "rec_code": 49346,
+   "rec_msg": "CPU-B: Tag Missed By Reader 1 Recovered"
+  },
+  "32963": {
+   "msg": "CPU-B: Tag Missed By Reader 2",
+   "rec_code": 49347,
+   "rec_msg": "CPU-B: Tag Missed By Reader 2 Recovered"
+  },
+  "32964": {
+   "msg": "CPU-B: Duplicate Tag Missed",
+   "rec_code": 49348,
+   "rec_msg": "CPU-B: Duplicate Tag Missed Recovered"
+  },
+  "32965": {
+   "msg": "CPU-B: Duplicate Tag Data Error",
+   "rec_code": 49349,
+   "rec_msg": "CPU-B: Duplicate Tag Data Error Recovered"
+  },
+  "32966": {
+   "msg": "CPU-B: RFID 1 Link Warning",
+   "rec_code": 49350,
+   "rec_msg": "CPU-B: RFID 1 Link Warning Recovered"
+  },
+  "32967": {
+   "msg": "CPU-B: RFID 2 Link Warning",
+   "rec_code": 49351,
+   "rec_msg": "CPU-B: RFID 2 Link Warning Recovered"
+  },
+  "32968": {
+   "msg": "CPU-B: Radio 2 Diag Link Fail",
+   "rec_code": 49352,
+   "rec_msg": "CPU-B: Radio 2 Diag Link Fail Recovered"
+  },
+  "32969": {
+   "msg": "CPU-B: Radio 1 Diag Link Fail",
+   "rec_code": 49353,
+   "rec_msg": "CPU-B: Radio 1 Diag Link Fail Recovered"
+  },
+  "32970": {
+   "msg": "CPU-B: Radio 2 Error State",
+   "rec_code": 49354,
+   "rec_msg": "CPU-B: Radio 2 Error State Recovered"
+  },
+  "32971": {
+   "msg": "CPU-B: Radio 1 Error State",
+   "rec_code": 49355,
+   "rec_msg": "CPU-B: Radio 1 Error State Recovered"
+  },
+  "32972": {
+   "msg": "CPU-B : Reserved fault Code_204",
+   "rec_code": 49356,
+   "rec_msg": "CPU-B : Reserved fault Code_204 Recovered"
+  },
+  "32973": {
+   "msg": "CPU-B : Reserved fault Code_205",
+   "rec_code": 49357,
+   "rec_msg": "CPU-B : Reserved fault Code_205 Recovered"
+  },
+  "32974": {
+   "msg": "CPU-B : Reserved fault Code_206",
+   "rec_code": 49358,
+   "rec_msg": "CPU-B : Reserved fault Code_206 Recovered"
+  },
+  "32975": {
+   "msg": "CPU-B : Reserved fault Code_207",
+   "rec_code": 49359,
+   "rec_msg": "CPU-B : Reserved fault Code_207 Recovered"
+  },
+  "32976": {
+   "msg": "CPU-B : Reserved fault Code_208",
+   "rec_code": 49360,
+   "rec_msg": "CPU-B : Reserved fault Code_208 Recovered"
+  },
+  "32977": {
+   "msg": "CPU-B : Reserved fault Code_209",
+   "rec_code": 49361,
+   "rec_msg": "CPU-B : Reserved fault Code_209 Recovered"
+  },
+  "32978": {
+   "msg": "CPU-B: CAB 1 Display Main Channel link Fail",
+   "rec_code": 49362,
+   "rec_msg": "CPU-B: CAB 1 Display Main Channel link Fail Recovered"
+  },
+  "32979": {
+   "msg": "CPU-B: CAB 2 Display Main Channel link Fail",
+   "rec_code": 49363,
+   "rec_msg": "CPU-B: CAB 2 Display Main Channel link Fail Recovered"
+  },
+  "32980": {
+   "msg": "CPU-B: CAB 1 Display Redundant  Channel link Fail",
+   "rec_code": 49364,
+   "rec_msg": "CPU-B: CAB 1 Display Redundant  Channel link Fail Recovered"
+  },
+  "32981": {
+   "msg": "CPU-B: CAB 2 Display Redundant  Channel link Fail",
+   "rec_code": 49365,
+   "rec_msg": "CPU-B: CAB 2 Display Redundant  Channel link Fail Recovered"
+  },
+  "32982": {
+   "msg": "CPU-B : Reserved fault Code_214",
+   "rec_code": 49366,
+   "rec_msg": "CPU-B : Reserved fault Code_214 Recovered"
+  },
+  "32983": {
+   "msg": "CPU-B : Reserved fault Code_215",
+   "rec_code": 49367,
+   "rec_msg": "CPU-B : Reserved fault Code_215 Recovered"
+  },
+  "32984": {
+   "msg": "CPU-B : Reserved fault Code_216",
+   "rec_code": 49368,
+   "rec_msg": "CPU-B : Reserved fault Code_216 Recovered"
+  },
+  "32985": {
+   "msg": "CPU-B : Reserved fault Code_217",
+   "rec_code": 49369,
+   "rec_msg": "CPU-B : Reserved fault Code_217 Recovered"
+  },
+  "32986": {
+   "msg": "CPU-B : Reserved fault Code_218",
+   "rec_code": 49370,
+   "rec_msg": "CPU-B : Reserved fault Code_218 Recovered"
+  },
+  "32987": {
+   "msg": "CPU-B : Reserved fault Code_219",
+   "rec_code": 49371,
+   "rec_msg": "CPU-B : Reserved fault Code_219 Recovered"
+  },
+  "32988": {
+   "msg": "CPU-B: BIU Link Fail",
+   "rec_code": 49372,
+   "rec_msg": "CPU-B: BIU Link Fail Recovered"
+  },
+  "32989": {
+   "msg": "CPU-B: Brake System Health Fail",
+   "rec_code": 49373,
+   "rec_msg": "CPU-B: Brake System Health Fail Recovered"
+  },
+  "32990": {
+   "msg": "CPU-B : Reserved fault Code_222",
+   "rec_code": 49374,
+   "rec_msg": "CPU-B : Reserved fault Code_222 Recovered"
+  },
+  "32991": {
+   "msg": "CPU-B: IPC Loco Regular transmit Packet miss",
+   "rec_code": 49375,
+   "rec_msg": "CPU-B: IPC Loco Regular transmit Packet miss Recovered"
+  },
+  "32992": {
+   "msg": "CPU-B: IPC Loco Access Request transmit Packet miss",
+   "rec_code": 49376,
+   "rec_msg": "CPU-B: IPC Loco Access Request transmit Packet miss Recovered"
+  },
+  "32993": {
+   "msg": "CPU-B: IPC DMI transmit Packet miss",
+   "rec_code": 49377,
+   "rec_msg": "CPU-B: IPC DMI transmit Packet miss Recovered"
+  },
+  "32994": {
+   "msg": "CPU-B: IPC BIU transmit Packet miss",
+   "rec_code": 49378,
+   "rec_msg": "CPU-B: IPC BIU transmit Packet miss Recovered"
+  },
+  "32995": {
+   "msg": "CPU-B : Reserved fault Code_227",
+   "rec_code": 49379,
+   "rec_msg": "CPU-B : Reserved fault Code_227 Recovered"
+  },
+  "32996": {
+   "msg": "CPU-B : Reserved fault Code_228",
+   "rec_code": 49380,
+   "rec_msg": "CPU-B : Reserved fault Code_228 Recovered"
+  },
+  "32997": {
+   "msg": "CPU-B : Reserved fault Code_229",
+   "rec_code": 49381,
+   "rec_msg": "CPU-B : Reserved fault Code_229 Recovered"
+  },
+  "32998": {
+   "msg": "CPU-B : Reserved fault Code_230",
+   "rec_code": 49382,
+   "rec_msg": "CPU-B : Reserved fault Code_230 Recovered"
+  },
+  "32999": {
+   "msg": "CPU-B : Reserved fault Code_231",
+   "rec_code": 49383,
+   "rec_msg": "CPU-B : Reserved fault Code_231 Recovered"
+  },
+  "33000": {
+   "msg": "CPU-B : Reserved fault Code_232",
+   "rec_code": 49384,
+   "rec_msg": "CPU-B : Reserved fault Code_232 Recovered"
+  },
+  "33001": {
+   "msg": "CPU-B: IPC Loco Regular transmit Packet mismatch",
+   "rec_code": 49385,
+   "rec_msg": "CPU-B: IPC Loco Regular transmit Packet mismatch Recovered"
+  },
+  "33002": {
+   "msg": "CPU-B: IPC Loco Access Request transmit Packet mismatch",
+   "rec_code": 49386,
+   "rec_msg": "CPU-B: IPC Loco Access Request transmit Packet mismatch Recovered"
+  },
+  "33003": {
+   "msg": "CPU-B: IPC DMI transmit Packet mismatch",
+   "rec_code": 49387,
+   "rec_msg": "CPU-B: IPC DMI transmit Packet mismatch Recovered"
+  },
+  "33004": {
+   "msg": "CPU-B: IPC BIU transmit Packet mismatch",
+   "rec_code": 49388,
+   "rec_msg": "CPU-B: IPC BIU transmit Packet mismatch Recovered"
+  },
+  "33005": {
+   "msg": "CPU-B : Reserved fault Code_237",
+   "rec_code": 49389,
+   "rec_msg": "CPU-B : Reserved fault Code_237 Recovered"
+  },
+  "33006": {
+   "msg": "CPU-B : Reserved fault Code_238",
+   "rec_code": 49390,
+   "rec_msg": "CPU-B : Reserved fault Code_238 Recovered"
+  },
+  "33007": {
+   "msg": "CPU-B : Reserved fault Code_239",
+   "rec_code": 49391,
+   "rec_msg": "CPU-B : Reserved fault Code_239 Recovered"
+  },
+  "33008": {
+   "msg": "CPU-B : Reserved fault Code_240",
+   "rec_code": 49392,
+   "rec_msg": "CPU-B : Reserved fault Code_240 Recovered"
+  },
+  "33009": {
+   "msg": "CPU-B : Reserved fault Code_241",
+   "rec_code": 49393,
+   "rec_msg": "CPU-B : Reserved fault Code_241 Recovered"
+  },
+  "33010": {
+   "msg": "CPU-B : Reserved fault Code_242",
+   "rec_code": 49394,
+   "rec_msg": "CPU-B : Reserved fault Code_242 Recovered"
+  },
+  "33011": {
+   "msg": "CPU-B: IPC Sensor-2 Speed Mismatch",
+   "rec_code": 49395,
+   "rec_msg": "CPU-B: IPC Sensor-2 Speed Mismatch Recovered"
+  },
+  "33012": {
+   "msg": "CPU-B: IPC Sensor-2 Direction Mismatch",
+   "rec_code": 49396,
+   "rec_msg": "CPU-B: IPC Sensor-2 Direction Mismatch Recovered"
+  },
+  "33013": {
+   "msg": "CPU-B: Both Sensors Speed Mismatch",
+   "rec_code": 49397,
+   "rec_msg": "CPU-B: Both Sensors Speed Mismatch Recovered"
+  },
+  "33014": {
+   "msg": "CPU-B: Both Sensors Direction Mismatch",
+   "rec_code": 49398,
+   "rec_msg": "CPU-B: Both Sensors Direction Mismatch Recovered"
+  },
+  "33015": {
+   "msg": "CPU-B : Reserved fault Code_247",
+   "rec_code": 49399,
+   "rec_msg": "CPU-B : Reserved fault Code_247 Recovered"
+  },
+  "33016": {
+   "msg": "CPU-B : Reserved fault Code_248",
+   "rec_code": 49400,
+   "rec_msg": "CPU-B : Reserved fault Code_248 Recovered"
+  },
+  "33017": {
+   "msg": "CPU-B : Reserved fault Code_249",
+   "rec_code": 49401,
+   "rec_msg": "CPU-B : Reserved fault Code_249 Recovered"
+  },
+  "33018": {
+   "msg": "CPU-B : Reserved fault Code_250",
+   "rec_code": 49402,
+   "rec_msg": "CPU-B : Reserved fault Code_250 Recovered"
+  },
+  "33019": {
+   "msg": "CPU-B : Reserved fault Code_251",
+   "rec_code": 49403,
+   "rec_msg": "CPU-B : Reserved fault Code_251 Recovered"
+  },
+  "33020": {
+   "msg": "CPU-B : Reserved fault Code_252",
+   "rec_code": 49404,
+   "rec_msg": "CPU-B : Reserved fault Code_252 Recovered"
+  },
+  "33021": {
+   "msg": "CPU-B : Reserved fault Code_253",
+   "rec_code": 49405,
+   "rec_msg": "CPU-B : Reserved fault Code_253 Recovered"
+  },
+  "33022": {
+   "msg": "CPU-B : Reserved fault Code_254",
+   "rec_code": 49406,
+   "rec_msg": "CPU-B : Reserved fault Code_254 Recovered"
+  },
+  "33023": {
+   "msg": "CPU-B : Reserved fault Code_255",
+   "rec_code": 49407,
+   "rec_msg": "CPU-B : Reserved fault Code_255 Recovered"
+  },
+  "33024": {
+   "msg": "CPU-B: Brake Bypassed",
+   "rec_code": 49408,
+   "rec_msg": "CPU-B: Brake Bypassed Recovered"
+  },
+  "33025": {
+   "msg": "CPU-B: AIP Link Fail",
+   "rec_code": 49409,
+   "rec_msg": "CPU-B: AIP Link Fail Recovered"
+  },
+  "33026": {
+   "msg": "CPU-B: AIP Health Fail",
+   "rec_code": 49410,
+   "rec_msg": "CPU-B: AIP Health Fail Recovered"
+  },
+  "33027": {
+   "msg": "CPU-B : Error Code Log",
+   "rec_code": 49411,
+   "rec_msg": "CPU-B : Error Code Log Recovered"
+  },
+  "33028": {
+   "msg": "CPU-B : Fault Code Log",
+   "rec_code": 49412,
+   "rec_msg": "CPU-B : Fault Code Log Recovered"
+  },
+  "33029": {
+   "msg": "CPU-B : Sensor 1 Speed Switch",
+   "rec_code": 49413,
+   "rec_msg": "CPU-B : Reserved fault Code_261 Recovered"
+  },
+  "33030": {
+   "msg": "CPU-B : Sensor 2 Speed Switch",
+   "rec_code": 49414,
+   "rec_msg": "CPU-B : Reserved fault Code_262 Recovered"
+  },
+  "33031": {
+   "msg": "CPU-B : Reserved fault Code_263",
+   "rec_code": 49415,
+   "rec_msg": "CPU-B : Reserved fault Code_263 Recovered"
+  },
+  "33032": {
+   "msg": "CPU-B : Reserved fault Code_264",
+   "rec_code": 49416,
+   "rec_msg": "CPU-B : Reserved fault Code_264 Recovered"
+  },
+  "33033": {
+   "msg": "CPU-B : Reserved fault Code_265",
+   "rec_code": 49417,
+   "rec_msg": "CPU-B : Reserved fault Code_265 Recovered"
+  },
+  "33034": {
+   "msg": "CPU-B : Reserved fault Code_266",
+   "rec_code": 49418,
+   "rec_msg": "CPU-B : Reserved fault Code_266 Recovered"
+  },
+  "33035": {
+   "msg": "CPU-B : Reserved fault Code_267",
+   "rec_code": 49419,
+   "rec_msg": "CPU-B : Reserved fault Code_267 Recovered"
+  },
+  "33036": {
+   "msg": "CPU-B : Reserved fault Code_268",
+   "rec_code": 49420,
+   "rec_msg": "CPU-B : Reserved fault Code_268 Recovered"
+  },
+  "33037": {
+   "msg": "CPU-B : Reserved fault Code_269",
+   "rec_code": 49421,
+   "rec_msg": "CPU-B : Reserved fault Code_269 Recovered"
+  },
+  "33038": {
+   "msg": "CPU-B : Reserved fault Code_270",
+   "rec_code": 49422,
+   "rec_msg": "CPU-B : Reserved fault Code_270 Recovered"
+  },
+  "33039": {
+   "msg": "CPU-B : Reserved fault Code_271",
+   "rec_code": 49423,
+   "rec_msg": "CPU-B : Reserved fault Code_271 Recovered"
+  },
+  "33040": {
+   "msg": "CPU-B : Reserved fault Code_272",
+   "rec_code": 49424,
+   "rec_msg": "CPU-B : Reserved fault Code_272 Recovered"
+  },
+  "33041": {
+   "msg": "CPU-B : Reserved fault Code_273",
+   "rec_code": 49425,
+   "rec_msg": "CPU-B : Reserved fault Code_273 Recovered"
+  },
+  "33042": {
+   "msg": "CPU-B : Reserved fault Code_274",
+   "rec_code": 49426,
+   "rec_msg": "CPU-B : Reserved fault Code_274 Recovered"
+  },
+  "33043": {
+   "msg": "CPU-B : Reserved fault Code_275",
+   "rec_code": 49427,
+   "rec_msg": "CPU-B : Reserved fault Code_275 Recovered"
+  },
+  "33044": {
+   "msg": "CPU-B : Reserved fault Code_276",
+   "rec_code": 49428,
+   "rec_msg": "CPU-B : Reserved fault Code_276 Recovered"
+  },
+  "33045": {
+   "msg": "CPU-B : Reserved fault Code_277",
+   "rec_code": 49429,
+   "rec_msg": "CPU-B : Reserved fault Code_277 Recovered"
+  },
+  "33046": {
+   "msg": "CPU-B : Reserved fault Code_278",
+   "rec_code": 49430,
+   "rec_msg": "CPU-B : Reserved fault Code_278 Recovered"
+  },
+  "33047": {
+   "msg": "CPU-B : Reserved fault Code_279",
+   "rec_code": 49431,
+   "rec_msg": "CPU-B : Reserved fault Code_279 Recovered"
+  },
+  "33048": {
+   "msg": "CPU-B : Reserved fault Code_280",
+   "rec_code": 49432,
+   "rec_msg": "CPU-B : Reserved fault Code_280 Recovered"
+  },
+  "33049": {
+   "msg": "CPU-B : Reserved fault Code_281",
+   "rec_code": 49433,
+   "rec_msg": "CPU-B : Reserved fault Code_281 Recovered"
+  },
+  "33050": {
+   "msg": "CPU-B : Reserved fault Code_282",
+   "rec_code": 49434,
+   "rec_msg": "CPU-B : Reserved fault Code_282 Recovered"
+  },
+  "33051": {
+   "msg": "CPU-B : Reserved fault Code_283",
+   "rec_code": 49435,
+   "rec_msg": "CPU-B : Reserved fault Code_283 Recovered"
+  },
+  "33052": {
+   "msg": "CPU-B : Reserved fault Code_284",
+   "rec_code": 49436,
+   "rec_msg": "CPU-B : Reserved fault Code_284 Recovered"
+  },
+  "33053": {
+   "msg": "CPU-B : Reserved fault Code_285",
+   "rec_code": 49437,
+   "rec_msg": "CPU-B : Reserved fault Code_285 Recovered"
+  },
+  "33054": {
+   "msg": "CPU-B : Reserved fault Code_286",
+   "rec_code": 49438,
+   "rec_msg": "CPU-B : Reserved fault Code_286 Recovered"
+  },
+  "33055": {
+   "msg": "CPU-B : Reserved fault Code_287",
+   "rec_code": 49439,
+   "rec_msg": "CPU-B : Reserved fault Code_287 Recovered"
+  },
+  "33056": {
+   "msg": "CPU-B : Reserved fault Code_288",
+   "rec_code": 49440,
+   "rec_msg": "CPU-B : Reserved fault Code_288 Recovered"
+  },
+  "33057": {
+   "msg": "CPU-B : Reserved fault Code_289",
+   "rec_code": 49441,
+   "rec_msg": "CPU-B : Reserved fault Code_289 Recovered"
+  },
+  "33058": {
+   "msg": "CPU-B : Reserved fault Code_290",
+   "rec_code": 49442,
+   "rec_msg": "CPU-B : Reserved fault Code_290 Recovered"
+  },
+  "33059": {
+   "msg": "CPU-B : Reserved fault Code_291",
+   "rec_code": 49443,
+   "rec_msg": "CPU-B : Reserved fault Code_291 Recovered"
+  },
+  "33060": {
+   "msg": "CPU-B : Reserved fault Code_292",
+   "rec_code": 49444,
+   "rec_msg": "CPU-B : Reserved fault Code_292 Recovered"
+  },
+  "33061": {
+   "msg": "CPU-B : Reserved fault Code_293",
+   "rec_code": 49445,
+   "rec_msg": "CPU-B : Reserved fault Code_293 Recovered"
+  },
+  "33062": {
+   "msg": "CPU-B : Reserved fault Code_294",
+   "rec_code": 49446,
+   "rec_msg": "CPU-B : Reserved fault Code_294 Recovered"
+  },
+  "33063": {
+   "msg": "CPU-B : Reserved fault Code_295",
+   "rec_code": 49447,
+   "rec_msg": "CPU-B : Reserved fault Code_295 Recovered"
+  },
+  "33064": {
+   "msg": "CPU-B : Reserved fault Code_296",
+   "rec_code": 49448,
+   "rec_msg": "CPU-B : Reserved fault Code_296 Recovered"
+  },
+  "33065": {
+   "msg": "CPU-B : Reserved fault Code_297",
+   "rec_code": 49449,
+   "rec_msg": "CPU-B : Reserved fault Code_297 Recovered"
+  },
+  "33066": {
+   "msg": "CPU-B : Reserved fault Code_298",
+   "rec_code": 49450,
+   "rec_msg": "CPU-B : Reserved fault Code_298 Recovered"
+  },
+  "33067": {
+   "msg": "CPU-B : Reserved fault Code_299",
+   "rec_code": 49451,
+   "rec_msg": "CPU-B : Reserved fault Code_299 Recovered"
+  },
+  "33068": {
+   "msg": "CPU-B : Reserved fault Code_300",
+   "rec_code": 49452,
+   "rec_msg": "CPU-B : Reserved fault Code_300 Recovered"
+  },
+  "33069": {
+   "msg": "CPU-B : Reserved fault Code_301",
+   "rec_code": 49453,
+   "rec_msg": "CPU-B : Reserved fault Code_301 Recovered"
+  },
+  "33070": {
+   "msg": "CPU-B : Reserved fault Code_302",
+   "rec_code": 49454,
+   "rec_msg": "CPU-B : Reserved fault Code_302 Recovered"
+  },
+  "33071": {
+   "msg": "CPU-B : Reserved fault Code_303",
+   "rec_code": 49455,
+   "rec_msg": "CPU-B : Reserved fault Code_303 Recovered"
+  },
+  "33072": {
+   "msg": "CPU-B : Reserved fault Code_304",
+   "rec_code": 49456,
+   "rec_msg": "CPU-B : Reserved fault Code_304 Recovered"
+  },
+  "33073": {
+   "msg": "CPU-B : Reserved fault Code_305",
+   "rec_code": 49457,
+   "rec_msg": "CPU-B : Reserved fault Code_305 Recovered"
+  },
+  "33074": {
+   "msg": "CPU-B : Reserved fault Code_306",
+   "rec_code": 49458,
+   "rec_msg": "CPU-B : Reserved fault Code_306 Recovered"
+  },
+  "33075": {
+   "msg": "CPU-B : Reserved fault Code_307",
+   "rec_code": 49459,
+   "rec_msg": "CPU-B : Reserved fault Code_307 Recovered"
+  },
+  "33076": {
+   "msg": "CPU-B : Reserved fault Code_308",
+   "rec_code": 49460,
+   "rec_msg": "CPU-B : Reserved fault Code_308 Recovered"
+  },
+  "33077": {
+   "msg": "CPU-B : Reserved fault Code_309",
+   "rec_code": 49461,
+   "rec_msg": "CPU-B : Reserved fault Code_309 Recovered"
+  },
+  "33078": {
+   "msg": "CPU-B : Reserved fault Code_310",
+   "rec_code": 49462,
+   "rec_msg": "CPU-B : Reserved fault Code_310 Recovered"
+  },
+  "33079": {
+   "msg": "CPU-B : Reserved fault Code_311",
+   "rec_code": 49463,
+   "rec_msg": "CPU-B : Reserved fault Code_311 Recovered"
+  },
+  "33080": {
+   "msg": "CPU-B : Reserved fault Code_312",
+   "rec_code": 49464,
+   "rec_msg": "CPU-B : Reserved fault Code_312 Recovered"
+  },
+  "33081": {
+   "msg": "CPU-B : Reserved fault Code_313",
+   "rec_code": 49465,
+   "rec_msg": "CPU-B : Reserved fault Code_313 Recovered"
+  },
+  "33082": {
+   "msg": "CPU-B : Reserved fault Code_314",
+   "rec_code": 49466,
+   "rec_msg": "CPU-B : Reserved fault Code_314 Recovered"
+  },
+  "33083": {
+   "msg": "CPU-B : Reserved fault Code_315",
+   "rec_code": 49467,
+   "rec_msg": "CPU-B : Reserved fault Code_315 Recovered"
+  },
+  "33084": {
+   "msg": "CPU-B : Reserved fault Code_316",
+   "rec_code": 49468,
+   "rec_msg": "CPU-B : Reserved fault Code_316 Recovered"
+  },
+  "33085": {
+   "msg": "CPU-B : Reserved fault Code_317",
+   "rec_code": 49469,
+   "rec_msg": "CPU-B : Reserved fault Code_317 Recovered"
+  },
+  "33086": {
+   "msg": "CPU-B : Reserved fault Code_318",
+   "rec_code": 49470,
+   "rec_msg": "CPU-B : Reserved fault Code_318 Recovered"
+  },
+  "33087": {
+   "msg": "CPU-B : Reserved fault Code_319",
+   "rec_code": 49471,
+   "rec_msg": "CPU-B : Reserved fault Code_319 Recovered"
+  },
+  "33088": {
+   "msg": "CPU-B : Reserved fault Code_320",
+   "rec_code": 49472,
+   "rec_msg": "CPU-B : Reserved fault Code_320 Recovered"
+  },
+  "33089": {
+   "msg": "CPU-B : Reserved fault Code_321",
+   "rec_code": 49473,
+   "rec_msg": "CPU-B : Reserved fault Code_321 Recovered"
+  },
+  "33090": {
+   "msg": "CPU-B : Reserved fault Code_322",
+   "rec_code": 49474,
+   "rec_msg": "CPU-B : Reserved fault Code_322 Recovered"
+  },
+  "33091": {
+   "msg": "CPU-B : Reserved fault Code_323",
+   "rec_code": 49475,
+   "rec_msg": "CPU-B : Reserved fault Code_323 Recovered"
+  },
+  "33092": {
+   "msg": "CPU-B : Reserved fault Code_324",
+   "rec_code": 49476,
+   "rec_msg": "CPU-B : Reserved fault Code_324 Recovered"
+  },
+  "33093": {
+   "msg": "CPU-B : Reserved fault Code_325",
+   "rec_code": 49477,
+   "rec_msg": "CPU-B : Reserved fault Code_325 Recovered"
+  },
+  "33094": {
+   "msg": "CPU-B : Reserved fault Code_326",
+   "rec_code": 49478,
+   "rec_msg": "CPU-B : Reserved fault Code_326 Recovered"
+  },
+  "33095": {
+   "msg": "CPU-B : Reserved fault Code_327",
+   "rec_code": 49479,
+   "rec_msg": "CPU-B : Reserved fault Code_327 Recovered"
+  },
+  "33096": {
+   "msg": "CPU-B : Reserved fault Code_328",
+   "rec_code": 49480,
+   "rec_msg": "CPU-B : Reserved fault Code_328 Recovered"
+  },
+  "33097": {
+   "msg": "CPU-B : Reserved fault Code_329",
+   "rec_code": 49481,
+   "rec_msg": "CPU-B : Reserved fault Code_329 Recovered"
+  },
+  "33098": {
+   "msg": "CPU-B : Reserved fault Code_330",
+   "rec_code": 49482,
+   "rec_msg": "CPU-B : Reserved fault Code_330 Recovered"
+  },
+  "33099": {
+   "msg": "CPU-B : Reserved fault Code_331",
+   "rec_code": 49483,
+   "rec_msg": "CPU-B : Reserved fault Code_331 Recovered"
+  },
+  "33100": {
+   "msg": "CPU-B : Reserved fault Code_332",
+   "rec_code": 49484,
+   "rec_msg": "CPU-B : Reserved fault Code_332 Recovered"
+  },
+  "33101": {
+   "msg": "CPU-B : Reserved fault Code_333",
+   "rec_code": 49485,
+   "rec_msg": "CPU-B : Reserved fault Code_333 Recovered"
+  },
+  "33102": {
+   "msg": "CPU-B : Reserved fault Code_334",
+   "rec_code": 49486,
+   "rec_msg": "CPU-B : Reserved fault Code_334 Recovered"
+  },
+  "33103": {
+   "msg": "CPU-B : Reserved fault Code_335",
+   "rec_code": 49487,
+   "rec_msg": "CPU-B : Reserved fault Code_335 Recovered"
+  },
+  "33104": {
+   "msg": "CPU-B : Reserved fault Code_336",
+   "rec_code": 49488,
+   "rec_msg": "CPU-B : Reserved fault Code_336 Recovered"
+  },
+  "33105": {
+   "msg": "CPU-B : Reserved fault Code_337",
+   "rec_code": 49489,
+   "rec_msg": "CPU-B : Reserved fault Code_337 Recovered"
+  },
+  "33106": {
+   "msg": "CPU-B : Reserved fault Code_338",
+   "rec_code": 49490,
+   "rec_msg": "CPU-B : Reserved fault Code_338 Recovered"
+  },
+  "33107": {
+   "msg": "CPU-B : Reserved fault Code_339",
+   "rec_code": 49491,
+   "rec_msg": "CPU-B : Reserved fault Code_339 Recovered"
+  },
+  "33108": {
+   "msg": "CPU-B : Reserved fault Code_340",
+   "rec_code": 49492,
+   "rec_msg": "CPU-B : Reserved fault Code_340 Recovered"
+  },
+  "33109": {
+   "msg": "CPU-B : Reserved fault Code_341",
+   "rec_code": 49493,
+   "rec_msg": "CPU-B : Reserved fault Code_341 Recovered"
+  },
+  "33110": {
+   "msg": "CPU-B : Reserved fault Code_342",
+   "rec_code": 49494,
+   "rec_msg": "CPU-B : Reserved fault Code_342 Recovered"
+  },
+  "33111": {
+   "msg": "CPU-B : Reserved fault Code_343",
+   "rec_code": 49495,
+   "rec_msg": "CPU-B : Reserved fault Code_343 Recovered"
+  },
+  "33112": {
+   "msg": "CPU-B : Reserved fault Code_344",
+   "rec_code": 49496,
+   "rec_msg": "CPU-B : Reserved fault Code_344 Recovered"
+  },
+  "33113": {
+   "msg": "CPU-B : Reserved fault Code_345",
+   "rec_code": 49497,
+   "rec_msg": "CPU-B : Reserved fault Code_345 Recovered"
+  },
+  "33114": {
+   "msg": "CPU-B : Reserved fault Code_346",
+   "rec_code": 49498,
+   "rec_msg": "CPU-B : Reserved fault Code_346 Recovered"
+  },
+  "33115": {
+   "msg": "CPU-B : Reserved fault Code_347",
+   "rec_code": 49499,
+   "rec_msg": "CPU-B : Reserved fault Code_347 Recovered"
+  },
+  "33116": {
+   "msg": "CPU-B : Reserved fault Code_348",
+   "rec_code": 49500,
+   "rec_msg": "CPU-B : Reserved fault Code_348 Recovered"
+  },
+  "33117": {
+   "msg": "CPU-B : Reserved fault Code_349",
+   "rec_code": 49501,
+   "rec_msg": "CPU-B : Reserved fault Code_349 Recovered"
+  },
+  "33118": {
+   "msg": "CPU-B : Reserved fault Code_350",
+   "rec_code": 49502,
+   "rec_msg": "CPU-B : Reserved fault Code_350 Recovered"
+  },
+  "33119": {
+   "msg": "CPU-B : Reserved fault Code_351",
+   "rec_code": 49503,
+   "rec_msg": "CPU-B : Reserved fault Code_351 Recovered"
+  },
+  "33120": {
+   "msg": "CPU-B : Reserved fault Code_352",
+   "rec_code": 49504,
+   "rec_msg": "CPU-B : Reserved fault Code_352 Recovered"
+  },
+  "33121": {
+   "msg": "CPU-B : Reserved fault Code_353",
+   "rec_code": 49505,
+   "rec_msg": "CPU-B : Reserved fault Code_353 Recovered"
+  },
+  "33122": {
+   "msg": "CPU-B : Reserved fault Code_354",
+   "rec_code": 49506,
+   "rec_msg": "CPU-B : Reserved fault Code_354 Recovered"
+  },
+  "33123": {
+   "msg": "CPU-B : Reserved fault Code_355",
+   "rec_code": 49507,
+   "rec_msg": "CPU-B : Reserved fault Code_355 Recovered"
+  },
+  "33124": {
+   "msg": "CPU-B : Reserved fault Code_356",
+   "rec_code": 49508,
+   "rec_msg": "CPU-B : Reserved fault Code_356 Recovered"
+  },
+  "33125": {
+   "msg": "CPU-B : Reserved fault Code_357",
+   "rec_code": 49509,
+   "rec_msg": "CPU-B : Reserved fault Code_357 Recovered"
+  },
+  "33126": {
+   "msg": "CPU-B : Reserved fault Code_358",
+   "rec_code": 49510,
+   "rec_msg": "CPU-B : Reserved fault Code_358 Recovered"
+  },
+  "33127": {
+   "msg": "CPU-B : Reserved fault Code_359",
+   "rec_code": 49511,
+   "rec_msg": "CPU-B : Reserved fault Code_359 Recovered"
+  },
+  "33128": {
+   "msg": "CPU-B : Reserved fault Code_360",
+   "rec_code": 49512,
+   "rec_msg": "CPU-B : Reserved fault Code_360 Recovered"
+  },
+  "33129": {
+   "msg": "CPU-B : Reserved fault Code_361",
+   "rec_code": 49513,
+   "rec_msg": "CPU-B : Reserved fault Code_361 Recovered"
+  },
+  "33130": {
+   "msg": "CPU-B : Reserved fault Code_362",
+   "rec_code": 49514,
+   "rec_msg": "CPU-B : Reserved fault Code_362 Recovered"
+  },
+  "33131": {
+   "msg": "CPU-B : Reserved fault Code_363",
+   "rec_code": 49515,
+   "rec_msg": "CPU-B : Reserved fault Code_363 Recovered"
+  },
+  "33132": {
+   "msg": "CPU-B : Reserved fault Code_364",
+   "rec_code": 49516,
+   "rec_msg": "CPU-B : Reserved fault Code_364 Recovered"
+  },
+  "33133": {
+   "msg": "CPU-B : Reserved fault Code_365",
+   "rec_code": 49517,
+   "rec_msg": "CPU-B : Reserved fault Code_365 Recovered"
+  },
+  "33134": {
+   "msg": "CPU-B : Reserved fault Code_366",
+   "rec_code": 49518,
+   "rec_msg": "CPU-B : Reserved fault Code_366 Recovered"
+  },
+  "33135": {
+   "msg": "CPU-B : Reserved fault Code_367",
+   "rec_code": 49519,
+   "rec_msg": "CPU-B : Reserved fault Code_367 Recovered"
+  },
+  "33136": {
+   "msg": "CPU-B : Reserved fault Code_368",
+   "rec_code": 49520,
+   "rec_msg": "CPU-B : Reserved fault Code_368 Recovered"
+  },
+  "33137": {
+   "msg": "CPU-B : Reserved fault Code_369",
+   "rec_code": 49521,
+   "rec_msg": "CPU-B : Reserved fault Code_369 Recovered"
+  },
+  "33138": {
+   "msg": "CPU-B : Reserved fault Code_370",
+   "rec_code": 49522,
+   "rec_msg": "CPU-B : Reserved fault Code_370 Recovered"
+  },
+  "33139": {
+   "msg": "CPU-B : Reserved fault Code_371",
+   "rec_code": 49523,
+   "rec_msg": "CPU-B : Reserved fault Code_371 Recovered"
+  },
+  "33140": {
+   "msg": "CPU-B : Reserved fault Code_372",
+   "rec_code": 49524,
+   "rec_msg": "CPU-B : Reserved fault Code_372 Recovered"
+  },
+  "33141": {
+   "msg": "CPU-B : Reserved fault Code_373",
+   "rec_code": 49525,
+   "rec_msg": "CPU-B : Reserved fault Code_373 Recovered"
+  },
+  "33142": {
+   "msg": "CPU-B : Reserved fault Code_374",
+   "rec_code": 49526,
+   "rec_msg": "CPU-B : Reserved fault Code_374 Recovered"
+  },
+  "33143": {
+   "msg": "CPU-B : Reserved fault Code_375",
+   "rec_code": 49527,
+   "rec_msg": "CPU-B : Reserved fault Code_375 Recovered"
+  },
+  "33144": {
+   "msg": "CPU-B : Reserved fault Code_376",
+   "rec_code": 49528,
+   "rec_msg": "CPU-B : Reserved fault Code_376 Recovered"
+  },
+  "33145": {
+   "msg": "CPU-B : Reserved fault Code_377",
+   "rec_code": 49529,
+   "rec_msg": "CPU-B : Reserved fault Code_377 Recovered"
+  },
+  "33146": {
+   "msg": "CPU-B : Reserved fault Code_378",
+   "rec_code": 49530,
+   "rec_msg": "CPU-B : Reserved fault Code_378 Recovered"
+  },
+  "33147": {
+   "msg": "CPU-B : Reserved fault Code_379",
+   "rec_code": 49531,
+   "rec_msg": "CPU-B : Reserved fault Code_379 Recovered"
+  },
+  "33148": {
+   "msg": "CPU-B : Reserved fault Code_380",
+   "rec_code": 49532,
+   "rec_msg": "CPU-B : Reserved fault Code_380 Recovered"
+  },
+  "33149": {
+   "msg": "CPU-B : Reserved fault Code_381",
+   "rec_code": 49533,
+   "rec_msg": "CPU-B : Reserved fault Code_381 Recovered"
+  },
+  "33150": {
+   "msg": "CPU-B : Reserved fault Code_382",
+   "rec_code": 49534,
+   "rec_msg": "CPU-B : Reserved fault Code_382 Recovered"
+  },
+  "33151": {
+   "msg": "CPU-B : Reserved fault Code_383",
+   "rec_code": 49535,
+   "rec_msg": "CPU-B : Reserved fault Code_383 Recovered"
+  },
+  "33152": {
+   "msg": "CPU-B : Cmn Ack Button stuck",
+   "rec_code": 49536,
+   "rec_msg": "CPU-B : Reserved fault Code_384 Recovered"
+  },
+  "33153": {
+   "msg": "CPU-B : SOS Cancel Button stuck",
+   "rec_code": 49537,
+   "rec_msg": "CPU-B : Reserved fault Code_385 Recovered"
+  },
+  "33154": {
+   "msg": "CPU-B : SOS Gen Button stuck",
+   "rec_code": 49538,
+   "rec_msg": "CPU-B : Reserved fault Code_386 Recovered"
+  },
+  "33155": {
+   "msg": "CPU-B: MR Pressure Low Flt",
+   "rec_code": 49539,
+   "rec_msg": "CPU-B: MR Pressure Low Flt Recovered"
+  },
+  "33156": {
+   "msg": "CPU-B: FSB BP Flt",
+   "rec_code": 49540,
+   "rec_msg": "CPU-B: FSB BP Flt Recovered"
+  },
+  "33157": {
+   "msg": "CPU-B: FSB BC Low Flt",
+   "rec_code": 49541,
+   "rec_msg": "CPU-B: FSB BC Low Flt Recovered"
+  },
+  "33158": {
+   "msg": "CPU-B: EB BP Flt",
+   "rec_code": 49542,
+   "rec_msg": "CPU-B: EB BP Flt Recovered"
+  },
+  "33159": {
+   "msg": "CPU-B: EB BC Low Flt",
+   "rec_code": 49543,
+   "rec_msg": "CPU-B: EB BC Low Flt Recovered"
+  },
+  "33160": {
+   "msg": "CPU-B : Reserved fault Code_392",
+   "rec_code": 49544,
+   "rec_msg": "CPU-B : Reserved fault Code_392 Recovered"
+  },
+  "33161": {
+   "msg": "CPU-B : Reserved fault Code_393",
+   "rec_code": 49545,
+   "rec_msg": "CPU-B : Reserved fault Code_393 Recovered"
+  },
+  "33162": {
+   "msg": "CPU-B : Reserved fault Code_394",
+   "rec_code": 49546,
+   "rec_msg": "CPU-B : Reserved fault Code_394 Recovered"
+  },
+  "33163": {
+   "msg": "CPU-B : Reserved fault Code_395",
+   "rec_code": 49547,
+   "rec_msg": "CPU-B : Reserved fault Code_395 Recovered"
+  },
+  "33164": {
+   "msg": "CPU-B : Reserved fault Code_396",
+   "rec_code": 49548,
+   "rec_msg": "CPU-B : Reserved fault Code_396 Recovered"
+  },
+  "33165": {
+   "msg": "CPU-B : Reserved fault Code_397",
+   "rec_code": 49549,
+   "rec_msg": "CPU-B : Reserved fault Code_397 Recovered"
+  },
+  "33166": {
+   "msg": "CPU-B : Reserved fault Code_398",
+   "rec_code": 49550,
+   "rec_msg": "CPU-B : Reserved fault Code_398 Recovered"
+  },
+  "33167": {
+   "msg": "CPU-B : Reserved fault Code_399",
+   "rec_code": 49551,
+   "rec_msg": "CPU-B : Reserved fault Code_399 Recovered"
+  },
+  "33168": {
+   "msg": "CPU-B: LEB Drv Fbk Flt",
+   "rec_code": 49552,
+   "rec_msg": "CPU-B: LEB Drv Fbk Flt Recovered"
+  },
+  "33169": {
+   "msg": "CPU-B: NSB Drv Fbk Flt",
+   "rec_code": 49553,
+   "rec_msg": "CPU-B: NSB Drv Fbk Flt Recovered"
+  },
+  "33170": {
+   "msg": "CPU-B: FSB Drv Fbk Flt",
+   "rec_code": 49554,
+   "rec_msg": "CPU-B: FSB Drv Fbk Flt Recovered"
+  },
+  "33171": {
+   "msg": "CPU-B: EB Drv Fbk Flt",
+   "rec_code": 49555,
+   "rec_msg": "CPU-B: EB Drv Fbk Flt Recovered"
+  },
+  "33172": {
+   "msg": "CPU-B: TCUT Drv Fbk Flt",
+   "rec_code": 49556,
+   "rec_msg": "CPU-B: TCUT Drv Fbk Flt Recovered"
+  },
+  "33173": {
+   "msg": "CPU-B : Reserved fault Code_405",
+   "rec_code": 49557,
+   "rec_msg": "CPU-B : Reserved fault Code_405 Recovered"
+  },
+  "33174": {
+   "msg": "CPU-B : Reserved fault Code_406",
+   "rec_code": 49558,
+   "rec_msg": "CPU-B : Reserved fault Code_406 Recovered"
+  },
+  "33175": {
+   "msg": "CPU-B : Reserved fault Code_407",
+   "rec_code": 49559,
+   "rec_msg": "CPU-B : Reserved fault Code_407 Recovered"
+  },
+  "33176": {
+   "msg": "CPU-B : Reserved fault Code_408",
+   "rec_code": 49560,
+   "rec_msg": "CPU-B : Reserved fault Code_408 Recovered"
+  },
+  "33177": {
+   "msg": "CPU-B : Reserved fault Code_409",
+   "rec_code": 49561,
+   "rec_msg": "CPU-B : Reserved fault Code_409 Recovered"
+  },
+  "33178": {
+   "msg": "CPU-B : Reserved fault Code_410",
+   "rec_code": 49562,
+   "rec_msg": "CPU-B : Reserved fault Code_410 Recovered"
+  },
+  "33179": {
+   "msg": "CPU-B : Reserved fault Code_411",
+   "rec_code": 49563,
+   "rec_msg": "CPU-B : Reserved fault Code_411 Recovered"
+  },
+  "33180": {
+   "msg": "CPU-B : Reserved fault Code_412",
+   "rec_code": 49564,
+   "rec_msg": "CPU-B : Reserved fault Code_412 Recovered"
+  },
+  "33181": {
+   "msg": "CPU-B : Reserved fault Code_413",
+   "rec_code": 49565,
+   "rec_msg": "CPU-B : Reserved fault Code_413 Recovered"
+  },
+  "33182": {
+   "msg": "CPU-B : Reserved fault Code_414",
+   "rec_code": 49566,
+   "rec_msg": "CPU-B : Reserved fault Code_414 Recovered"
+  },
+  "33183": {
+   "msg": "CPU-B : Reserved fault Code_415",
+   "rec_code": 49567,
+   "rec_msg": "CPU-B : Reserved fault Code_415 Recovered"
+  },
+  "33184": {
+   "msg": "CPU-B : Reserved fault Code_416",
+   "rec_code": 49568,
+   "rec_msg": "CPU-B : Reserved fault Code_416 Recovered"
+  },
+  "33185": {
+   "msg": "CPU-B : Reserved fault Code_417",
+   "rec_code": 49569,
+   "rec_msg": "CPU-B : Reserved fault Code_417 Recovered"
+  },
+  "33186": {
+   "msg": "CPU-B : Reserved fault Code_418",
+   "rec_code": 49570,
+   "rec_msg": "CPU-B : Reserved fault Code_418 Recovered"
+  },
+  "33187": {
+   "msg": "CPU-B : Reserved fault Code_419",
+   "rec_code": 49571,
+   "rec_msg": "CPU-B : Reserved fault Code_419 Recovered"
+  },
+  "33188": {
+   "msg": "CPU-B : Reserved fault Code_420",
+   "rec_code": 49572,
+   "rec_msg": "CPU-B : Reserved fault Code_420 Recovered"
+  },
+  "33189": {
+   "msg": "CPU-B : Reserved fault Code_421",
+   "rec_code": 49573,
+   "rec_msg": "CPU-B : Reserved fault Code_421 Recovered"
+  },
+  "33190": {
+   "msg": "CPU-B : Reserved fault Code_422",
+   "rec_code": 49574,
+   "rec_msg": "CPU-B : Reserved fault Code_422 Recovered"
+  },
+  "33191": {
+   "msg": "CPU-B : Reserved fault Code_423",
+   "rec_code": 49575,
+   "rec_msg": "CPU-B : Reserved fault Code_423 Recovered"
+  },
+  "33192": {
+   "msg": "CPU-B : Reserved fault Code_424",
+   "rec_code": 49576,
+   "rec_msg": "CPU-B : Reserved fault Code_424 Recovered"
+  },
+  "33193": {
+   "msg": "CPU-B : Reserved fault Code_425",
+   "rec_code": 49577,
+   "rec_msg": "CPU-B : Reserved fault Code_425 Recovered"
+  },
+  "33194": {
+   "msg": "CPU-B : Reserved fault Code_426",
+   "rec_code": 49578,
+   "rec_msg": "CPU-B : Reserved fault Code_426 Recovered"
+  },
+  "33195": {
+   "msg": "CPU-B : Reserved fault Code_427",
+   "rec_code": 49579,
+   "rec_msg": "CPU-B : Reserved fault Code_427 Recovered"
+  },
+  "33196": {
+   "msg": "CPU-B : Reserved fault Code_428",
+   "rec_code": 49580,
+   "rec_msg": "CPU-B : Reserved fault Code_428 Recovered"
+  },
+  "33197": {
+   "msg": "CPU-B : Reserved fault Code_429",
+   "rec_code": 49581,
+   "rec_msg": "CPU-B : Reserved fault Code_429 Recovered"
+  },
+  "33198": {
+   "msg": "CPU-B : Reserved fault Code_430",
+   "rec_code": 49582,
+   "rec_msg": "CPU-B : Reserved fault Code_430 Recovered"
+  },
+  "33199": {
+   "msg": "CPU-B : Reserved fault Code_431",
+   "rec_code": 49583,
+   "rec_msg": "CPU-B : Reserved fault Code_431 Recovered"
+  },
+  "33200": {
+   "msg": "CPU-B : Reserved fault Code_432",
+   "rec_code": 49584,
+   "rec_msg": "CPU-B : Reserved fault Code_432 Recovered"
+  },
+  "33201": {
+   "msg": "CPU-B : Reserved fault Code_433",
+   "rec_code": 49585,
+   "rec_msg": "CPU-B : Reserved fault Code_433 Recovered"
+  },
+  "33202": {
+   "msg": "CPU-B : Reserved fault Code_434",
+   "rec_code": 49586,
+   "rec_msg": "CPU-B : Reserved fault Code_434 Recovered"
+  },
+  "33203": {
+   "msg": "CPU-B : Reserved fault Code_435",
+   "rec_code": 49587,
+   "rec_msg": "CPU-B : Reserved fault Code_435 Recovered"
+  },
+  "33204": {
+   "msg": "CPU-B : Reserved fault Code_436",
+   "rec_code": 49588,
+   "rec_msg": "CPU-B : Reserved fault Code_436 Recovered"
+  },
+  "33205": {
+   "msg": "CPU-B : Reserved fault Code_437",
+   "rec_code": 49589,
+   "rec_msg": "CPU-B : Reserved fault Code_437 Recovered"
+  },
+  "33206": {
+   "msg": "CPU-B : Reserved fault Code_438",
+   "rec_code": 49590,
+   "rec_msg": "CPU-B : Reserved fault Code_438 Recovered"
+  },
+  "33207": {
+   "msg": "CPU-B : Reserved fault Code_439",
+   "rec_code": 49591,
+   "rec_msg": "CPU-B : Reserved fault Code_439 Recovered"
+  },
+  "33208": {
+   "msg": "CPU-B : Reserved fault Code_440",
+   "rec_code": 49592,
+   "rec_msg": "CPU-B : Reserved fault Code_440 Recovered"
+  },
+  "33209": {
+   "msg": "CPU-B : Reserved fault Code_441",
+   "rec_code": 49593,
+   "rec_msg": "CPU-B : Reserved fault Code_441 Recovered"
+  },
+  "33210": {
+   "msg": "CPU-B : Reserved fault Code_442",
+   "rec_code": 49594,
+   "rec_msg": "CPU-B : Reserved fault Code_442 Recovered"
+  },
+  "33211": {
+   "msg": "CPU-B : Reserved fault Code_443",
+   "rec_code": 49595,
+   "rec_msg": "CPU-B : Reserved fault Code_443 Recovered"
+  },
+  "33212": {
+   "msg": "CPU-B : Reserved fault Code_444",
+   "rec_code": 49596,
+   "rec_msg": "CPU-B : Reserved fault Code_444 Recovered"
+  },
+  "33213": {
+   "msg": "CPU-B : Reserved fault Code_445",
+   "rec_code": 49597,
+   "rec_msg": "CPU-B : Reserved fault Code_445 Recovered"
+  },
+  "33214": {
+   "msg": "CPU-B : Reserved fault Code_446",
+   "rec_code": 49598,
+   "rec_msg": "CPU-B : Reserved fault Code_446 Recovered"
+  },
+  "33215": {
+   "msg": "CPU-B : Reserved fault Code_447",
+   "rec_code": 49599,
+   "rec_msg": "CPU-B : Reserved fault Code_447 Recovered"
+  },
+  "33216": {
+   "msg": "CPU-B : Reserved fault Code_448",
+   "rec_code": 49600,
+   "rec_msg": "CPU-B : Reserved fault Code_448 Recovered"
+  },
+  "33217": {
+   "msg": "CPU-B : Reserved fault Code_449",
+   "rec_code": 49601,
+   "rec_msg": "CPU-B : Reserved fault Code_449 Recovered"
+  },
+  "33218": {
+   "msg": "CPU-B : Reserved fault Code_450",
+   "rec_code": 49602,
+   "rec_msg": "CPU-B : Reserved fault Code_450 Recovered"
+  },
+  "33219": {
+   "msg": "CPU-B : Reserved fault Code_451",
+   "rec_code": 49603,
+   "rec_msg": "CPU-B : Reserved fault Code_451 Recovered"
+  },
+  "33220": {
+   "msg": "CPU-B : Reserved fault Code_452",
+   "rec_code": 49604,
+   "rec_msg": "CPU-B : Reserved fault Code_452 Recovered"
+  },
+  "33221": {
+   "msg": "CPU-B : Reserved fault Code_453",
+   "rec_code": 49605,
+   "rec_msg": "CPU-B : Reserved fault Code_453 Recovered"
+  },
+  "33222": {
+   "msg": "CPU-B : Reserved fault Code_454",
+   "rec_code": 49606,
+   "rec_msg": "CPU-B : Reserved fault Code_454 Recovered"
+  },
+  "33223": {
+   "msg": "CPU-B : Reserved fault Code_455",
+   "rec_code": 49607,
+   "rec_msg": "CPU-B : Reserved fault Code_455 Recovered"
+  },
+  "33224": {
+   "msg": "CPU-B : Reserved fault Code_456",
+   "rec_code": 49608,
+   "rec_msg": "CPU-B : Reserved fault Code_456 Recovered"
+  },
+  "33225": {
+   "msg": "CPU-B : Reserved fault Code_457",
+   "rec_code": 49609,
+   "rec_msg": "CPU-B : Reserved fault Code_457 Recovered"
+  },
+  "33226": {
+   "msg": "CPU-B : Reserved fault Code_458",
+   "rec_code": 49610,
+   "rec_msg": "CPU-B : Reserved fault Code_458 Recovered"
+  },
+  "33227": {
+   "msg": "CPU-B : Reserved fault Code_459",
+   "rec_code": 49611,
+   "rec_msg": "CPU-B : Reserved fault Code_459 Recovered"
+  },
+  "33228": {
+   "msg": "CPU-B : Reserved fault Code_460",
+   "rec_code": 49612,
+   "rec_msg": "CPU-B : Reserved fault Code_460 Recovered"
+  },
+  "33229": {
+   "msg": "CPU-B : Reserved fault Code_461",
+   "rec_code": 49613,
+   "rec_msg": "CPU-B : Reserved fault Code_461 Recovered"
+  },
+  "33230": {
+   "msg": "CPU-B : Reserved fault Code_462",
+   "rec_code": 49614,
+   "rec_msg": "CPU-B : Reserved fault Code_462 Recovered"
+  },
+  "33231": {
+   "msg": "CPU-B : Reserved fault Code_463",
+   "rec_code": 49615,
+   "rec_msg": "CPU-B : Reserved fault Code_463 Recovered"
+  },
+  "33232": {
+   "msg": "CPU-B : Reserved fault Code_464",
+   "rec_code": 49616,
+   "rec_msg": "CPU-B : Reserved fault Code_464 Recovered"
+  },
+  "33233": {
+   "msg": "CPU-B : Reserved fault Code_465",
+   "rec_code": 49617,
+   "rec_msg": "CPU-B : Reserved fault Code_465 Recovered"
+  },
+  "33234": {
+   "msg": "CPU-B : Reserved fault Code_466",
+   "rec_code": 49618,
+   "rec_msg": "CPU-B : Reserved fault Code_466 Recovered"
+  },
+  "33235": {
+   "msg": "CPU-B : Reserved fault Code_467",
+   "rec_code": 49619,
+   "rec_msg": "CPU-B : Reserved fault Code_467 Recovered"
+  },
+  "33236": {
+   "msg": "CPU-B : Reserved fault Code_468",
+   "rec_code": 49620,
+   "rec_msg": "CPU-B : Reserved fault Code_468 Recovered"
+  },
+  "33237": {
+   "msg": "CPU-B : Reserved fault Code_469",
+   "rec_code": 49621,
+   "rec_msg": "CPU-B : Reserved fault Code_469 Recovered"
+  },
+  "33238": {
+   "msg": "CPU-B : Reserved fault Code_470",
+   "rec_code": 49622,
+   "rec_msg": "CPU-B : Reserved fault Code_470 Recovered"
+  },
+  "33239": {
+   "msg": "CPU-B : Reserved fault Code_471",
+   "rec_code": 49623,
+   "rec_msg": "CPU-B : Reserved fault Code_471 Recovered"
+  },
+  "33240": {
+   "msg": "CPU-B : Reserved fault Code_472",
+   "rec_code": 49624,
+   "rec_msg": "CPU-B : Reserved fault Code_472 Recovered"
+  },
+  "33241": {
+   "msg": "CPU-B : Reserved fault Code_473",
+   "rec_code": 49625,
+   "rec_msg": "CPU-B : Reserved fault Code_473 Recovered"
+  },
+  "33242": {
+   "msg": "CPU-B : Reserved fault Code_474",
+   "rec_code": 49626,
+   "rec_msg": "CPU-B : Reserved fault Code_474 Recovered"
+  },
+  "33243": {
+   "msg": "CPU-B : Reserved fault Code_475",
+   "rec_code": 49627,
+   "rec_msg": "CPU-B : Reserved fault Code_475 Recovered"
+  },
+  "33244": {
+   "msg": "CPU-B : Reserved fault Code_476",
+   "rec_code": 49628,
+   "rec_msg": "CPU-B : Reserved fault Code_476 Recovered"
+  },
+  "33245": {
+   "msg": "CPU-B : Reserved fault Code_477",
+   "rec_code": 49629,
+   "rec_msg": "CPU-B : Reserved fault Code_477 Recovered"
+  },
+  "33246": {
+   "msg": "CPU-B : Reserved fault Code_478",
+   "rec_code": 49630,
+   "rec_msg": "CPU-B : Reserved fault Code_478 Recovered"
+  },
+  "33247": {
+   "msg": "CPU-B : Reserved fault Code_479",
+   "rec_code": 49631,
+   "rec_msg": "CPU-B : Reserved fault Code_479 Recovered"
+  },
+  "33248": {
+   "msg": "CPU-B : Reserved fault Code_480",
+   "rec_code": 49632,
+   "rec_msg": "CPU-B : Reserved fault Code_480 Recovered"
+  },
+  "33249": {
+   "msg": "CPU-B : Reserved fault Code_481",
+   "rec_code": 49633,
+   "rec_msg": "CPU-B : Reserved fault Code_481 Recovered"
+  },
+  "33250": {
+   "msg": "CPU-B : Reserved fault Code_482",
+   "rec_code": 49634,
+   "rec_msg": "CPU-B : Reserved fault Code_482 Recovered"
+  },
+  "33251": {
+   "msg": "CPU-B : Reserved fault Code_483",
+   "rec_code": 49635,
+   "rec_msg": "CPU-B : Reserved fault Code_483 Recovered"
+  },
+  "33252": {
+   "msg": "CPU-B : Reserved fault Code_484",
+   "rec_code": 49636,
+   "rec_msg": "CPU-B : Reserved fault Code_484 Recovered"
+  },
+  "33253": {
+   "msg": "CPU-B : Reserved fault Code_485",
+   "rec_code": 49637,
+   "rec_msg": "CPU-B : Reserved fault Code_485 Recovered"
+  },
+  "33254": {
+   "msg": "CPU-B : Reserved fault Code_486",
+   "rec_code": 49638,
+   "rec_msg": "CPU-B : Reserved fault Code_486 Recovered"
+  },
+  "33255": {
+   "msg": "CPU-B : Reserved fault Code_487",
+   "rec_code": 49639,
+   "rec_msg": "CPU-B : Reserved fault Code_487 Recovered"
+  },
+  "33256": {
+   "msg": "CPU-B : Reserved fault Code_488",
+   "rec_code": 49640,
+   "rec_msg": "CPU-B : Reserved fault Code_488 Recovered"
+  },
+  "33257": {
+   "msg": "CPU-B : Reserved fault Code_489",
+   "rec_code": 49641,
+   "rec_msg": "CPU-B : Reserved fault Code_489 Recovered"
+  },
+  "33258": {
+   "msg": "CPU-B : Reserved fault Code_490",
+   "rec_code": 49642,
+   "rec_msg": "CPU-B : Reserved fault Code_490 Recovered"
+  },
+  "33259": {
+   "msg": "CPU-B : Reserved fault Code_491",
+   "rec_code": 49643,
+   "rec_msg": "CPU-B : Reserved fault Code_491 Recovered"
+  },
+  "33260": {
+   "msg": "CPU-B : Reserved fault Code_492",
+   "rec_code": 49644,
+   "rec_msg": "CPU-B : Reserved fault Code_492 Recovered"
+  },
+  "33261": {
+   "msg": "CPU-B : Reserved fault Code_493",
+   "rec_code": 49645,
+   "rec_msg": "CPU-B : Reserved fault Code_493 Recovered"
+  },
+  "33262": {
+   "msg": "CPU-B : Reserved fault Code_494",
+   "rec_code": 49646,
+   "rec_msg": "CPU-B : Reserved fault Code_494 Recovered"
+  },
+  "33263": {
+   "msg": "CPU-B : Reserved fault Code_495",
+   "rec_code": 49647,
+   "rec_msg": "CPU-B : Reserved fault Code_495 Recovered"
+  },
+  "33264": {
+   "msg": "CPU-B : Reserved fault Code_496",
+   "rec_code": 49648,
+   "rec_msg": "CPU-B : Reserved fault Code_496 Recovered"
+  },
+  "33265": {
+   "msg": "CPU-B : Reserved fault Code_497",
+   "rec_code": 49649,
+   "rec_msg": "CPU-B : Reserved fault Code_497 Recovered"
+  },
+  "33266": {
+   "msg": "CPU-B : Reserved fault Code_498",
+   "rec_code": 49650,
+   "rec_msg": "CPU-B : Reserved fault Code_498 Recovered"
+  },
+  "33267": {
+   "msg": "CPU-B : Reserved fault Code_499",
+   "rec_code": 49651,
+   "rec_msg": "CPU-B : Reserved fault Code_499 Recovered"
+  },
+  "33268": {
+   "msg": "CPU-B : Reserved fault Code_500",
+   "rec_code": 49652,
+   "rec_msg": "CPU-B : Reserved fault Code_500 Recovered"
+  },
+  "33269": {
+   "msg": "CPU-B : Reserved fault Code_501",
+   "rec_code": 49653,
+   "rec_msg": "CPU-B : Reserved fault Code_501 Recovered"
+  },
+  "33270": {
+   "msg": "CPU-B : Reserved fault Code_502",
+   "rec_code": 49654,
+   "rec_msg": "CPU-B : Reserved fault Code_502 Recovered"
+  },
+  "33271": {
+   "msg": "CPU-B : Reserved fault Code_503",
+   "rec_code": 49655,
+   "rec_msg": "CPU-B : Reserved fault Code_503 Recovered"
+  },
+  "33272": {
+   "msg": "CPU-B : Reserved fault Code_504",
+   "rec_code": 49656,
+   "rec_msg": "CPU-B : Reserved fault Code_504 Recovered"
+  },
+  "33273": {
+   "msg": "CPU-B : Reserved fault Code_505",
+   "rec_code": 49657,
+   "rec_msg": "CPU-B : Reserved fault Code_505 Recovered"
+  },
+  "33274": {
+   "msg": "CPU-B : Reserved fault Code_506",
+   "rec_code": 49658,
+   "rec_msg": "CPU-B : Reserved fault Code_506 Recovered"
+  },
+  "33275": {
+   "msg": "CPU-B : Reserved fault Code_507",
+   "rec_code": 49659,
+   "rec_msg": "CPU-B : Reserved fault Code_507 Recovered"
+  },
+  "33276": {
+   "msg": "CPU-B : Reserved fault Code_508",
+   "rec_code": 49660,
+   "rec_msg": "CPU-B : Reserved fault Code_508 Recovered"
+  },
+  "33277": {
+   "msg": "CPU-B : Reserved fault Code_509",
+   "rec_code": 49661,
+   "rec_msg": "CPU-B : Reserved fault Code_509 Recovered"
+  },
+  "33278": {
+   "msg": "CPU-B : Reserved fault Code_510",
+   "rec_code": 49662,
+   "rec_msg": "CPU-B : Reserved fault Code_510 Recovered"
+  },
+  "33279": {
+   "msg": "CPU-B : Reserved fault Code_511",
+   "rec_code": 49663,
+   "rec_msg": "CPU-B : Reserved fault Code_511 Recovered"
+  },
+  "33280": {
+   "msg": "CPU-B: DIP1 Stuck at Low",
+   "rec_code": 49664,
+   "rec_msg": "CPU-B: DIP1 Stuck at Low Recovered"
+  },
+  "33281": {
+   "msg": "CPU-B: DIP2 Stuck at Low",
+   "rec_code": 49665,
+   "rec_msg": "CPU-B: DIP2 Stuck at Low Recovered"
+  },
+  "33282": {
+   "msg": "CPU-B: DIP3 Stuck at Low",
+   "rec_code": 49666,
+   "rec_msg": "CPU-B: DIP3 Stuck at Low Recovered"
+  },
+  "33283": {
+   "msg": "CPU-B: DIP4 Stuck at Low",
+   "rec_code": 49667,
+   "rec_msg": "CPU-B: DIP4 Stuck at Low Recovered"
+  },
+  "33284": {
+   "msg": "CPU-B: DIP5 Stuck at Low",
+   "rec_code": 49668,
+   "rec_msg": "CPU-B: DIP5 Stuck at Low Recovered"
+  },
+  "33285": {
+   "msg": "CPU-B: DIP6 Stuck at Low",
+   "rec_code": 49669,
+   "rec_msg": "CPU-B: DIP6 Stuck at Low Recovered"
+  },
+  "33286": {
+   "msg": "CPU-B: DIP7 Stuck at Low",
+   "rec_code": 49670,
+   "rec_msg": "CPU-B: DIP7 Stuck at Low Recovered"
+  },
+  "33287": {
+   "msg": "CPU-B: DIP8 Stuck at Low",
+   "rec_code": 49671,
+   "rec_msg": "CPU-B: DIP8 Stuck at Low Recovered"
+  },
+  "33288": {
+   "msg": "CPU-B: DIP9 Stuck at Low",
+   "rec_code": 49672,
+   "rec_msg": "CPU-B: DIP9 Stuck at Low Recovered"
+  },
+  "33289": {
+   "msg": "CPU-B: DIP10 Stuck at Low",
+   "rec_code": 49673,
+   "rec_msg": "CPU-B: DIP10 Stuck at Low Recovered"
+  },
+  "33290": {
+   "msg": "CPU-B: DIP11 Stuck at Low",
+   "rec_code": 49674,
+   "rec_msg": "CPU-B: DIP11 Stuck at Low Recovered"
+  },
+  "33291": {
+   "msg": "CPU-B: DIP12 Stuck at Low",
+   "rec_code": 49675,
+   "rec_msg": "CPU-B: DIP12 Stuck at Low Recovered"
+  },
+  "33292": {
+   "msg": "CPU-B: DIP13 Stuck at Low",
+   "rec_code": 49676,
+   "rec_msg": "CPU-B: DIP13 Stuck at Low Recovered"
+  },
+  "33293": {
+   "msg": "CPU-B: DIP14 Stuck at Low",
+   "rec_code": 49677,
+   "rec_msg": "CPU-B: DIP14 Stuck at Low Recovered"
+  },
+  "33294": {
+   "msg": "CPU-B: DIP15 Stuck at Low",
+   "rec_code": 49678,
+   "rec_msg": "CPU-B: DIP15 Stuck at Low Recovered"
+  },
+  "33295": {
+   "msg": "CPU-B: DIP16 Stuck at Low",
+   "rec_code": 49679,
+   "rec_msg": "CPU-B: DIP16 Stuck at Low Recovered"
+  },
+  "33296": {
+   "msg": "CPU-B: DIP17 Stuck at Low",
+   "rec_code": 49680,
+   "rec_msg": "CPU-B: DIP17 Stuck at Low Recovered"
+  },
+  "33297": {
+   "msg": "CPU-B: DIP18 Stuck at Low",
+   "rec_code": 49681,
+   "rec_msg": "CPU-B: DIP18 Stuck at Low Recovered"
+  },
+  "33298": {
+   "msg": "CPU-B: DIP19 Stuck at Low",
+   "rec_code": 49682,
+   "rec_msg": "CPU-B: DIP19 Stuck at Low Recovered"
+  },
+  "33299": {
+   "msg": "CPU-B: DIP20 Stuck at Low",
+   "rec_code": 49683,
+   "rec_msg": "CPU-B: DIP20 Stuck at Low Recovered"
+  },
+  "33300": {
+   "msg": "CPU-B: DIP21 Stuck at Low",
+   "rec_code": 49684,
+   "rec_msg": "CPU-B: DIP21 Stuck at Low Recovered"
+  },
+  "33301": {
+   "msg": "CPU-B: DIP22 Stuck at Low",
+   "rec_code": 49685,
+   "rec_msg": "CPU-B: DIP22 Stuck at Low Recovered"
+  },
+  "33302": {
+   "msg": "CPU-B: DIP23 Stuck at Low",
+   "rec_code": 49686,
+   "rec_msg": "CPU-B: DIP23 Stuck at Low Recovered"
+  },
+  "33303": {
+   "msg": "CPU-B: DIP24 Stuck at Low",
+   "rec_code": 49687,
+   "rec_msg": "CPU-B: DIP24 Stuck at Low Recovered"
+  },
+  "33304": {
+   "msg": "CPU-B: DIP25 Stuck at Low",
+   "rec_code": 49688,
+   "rec_msg": "CPU-B: DIP25 Stuck at Low Recovered"
+  },
+  "33305": {
+   "msg": "CPU-B: DIP26 Stuck at Low",
+   "rec_code": 49689,
+   "rec_msg": "CPU-B: DIP26 Stuck at Low Recovered"
+  },
+  "33306": {
+   "msg": "CPU-B: DIP27 Stuck at Low",
+   "rec_code": 49690,
+   "rec_msg": "CPU-B: DIP27 Stuck at Low Recovered"
+  },
+  "33307": {
+   "msg": "CPU-B: DIP28 Stuck at Low",
+   "rec_code": 49691,
+   "rec_msg": "CPU-B: DIP28 Stuck at Low Recovered"
+  },
+  "33308": {
+   "msg": "CPU-B: DIP1 Stuck at High",
+   "rec_code": 49692,
+   "rec_msg": "CPU-B: DIP1 Stuck at High Recovered"
+  },
+  "33309": {
+   "msg": "CPU-B: DIP2 Stuck at High",
+   "rec_code": 49693,
+   "rec_msg": "CPU-B: DIP2 Stuck at High Recovered"
+  },
+  "33310": {
+   "msg": "CPU-B: DIP3 Stuck at High",
+   "rec_code": 49694,
+   "rec_msg": "CPU-B: DIP3 Stuck at High Recovered"
+  },
+  "33311": {
+   "msg": "CPU-B: DIP4 Stuck at High",
+   "rec_code": 49695,
+   "rec_msg": "CPU-B: DIP4 Stuck at High Recovered"
+  },
+  "33312": {
+   "msg": "CPU-B: DIP5 Stuck at High",
+   "rec_code": 49696,
+   "rec_msg": "CPU-B: DIP5 Stuck at High Recovered"
+  },
+  "33313": {
+   "msg": "CPU-B: DIP6 Stuck at High",
+   "rec_code": 49697,
+   "rec_msg": "CPU-B: DIP6 Stuck at High Recovered"
+  },
+  "33314": {
+   "msg": "CPU-B: DIP7 Stuck at High",
+   "rec_code": 49698,
+   "rec_msg": "CPU-B: DIP7 Stuck at High Recovered"
+  },
+  "33315": {
+   "msg": "CPU-B: DIP8 Stuck at High",
+   "rec_code": 49699,
+   "rec_msg": "CPU-B: DIP8 Stuck at High Recovered"
+  },
+  "33316": {
+   "msg": "CPU-B: DIP9 Stuck at High",
+   "rec_code": 49700,
+   "rec_msg": "CPU-B: DIP9 Stuck at High Recovered"
+  },
+  "33317": {
+   "msg": "CPU-B: DIP10 Stuck at High",
+   "rec_code": 49701,
+   "rec_msg": "CPU-B: DIP10 Stuck at High Recovered"
+  },
+  "33318": {
+   "msg": "CPU-B: DIP11 Stuck at High",
+   "rec_code": 49702,
+   "rec_msg": "CPU-B: DIP11 Stuck at High Recovered"
+  },
+  "33319": {
+   "msg": "CPU-B: DIP12 Stuck at High",
+   "rec_code": 49703,
+   "rec_msg": "CPU-B: DIP12 Stuck at High Recovered"
+  },
+  "33320": {
+   "msg": "CPU-B: DIP13 Stuck at High",
+   "rec_code": 49704,
+   "rec_msg": "CPU-B: DIP13 Stuck at High Recovered"
+  },
+  "33321": {
+   "msg": "CPU-B: DIP14 Stuck at High",
+   "rec_code": 49705,
+   "rec_msg": "CPU-B: DIP14 Stuck at High Recovered"
+  },
+  "33322": {
+   "msg": "CPU-B: DIP15 Stuck at High",
+   "rec_code": 49706,
+   "rec_msg": "CPU-B: DIP15 Stuck at High Recovered"
+  },
+  "33323": {
+   "msg": "CPU-B: DIP16 Stuck at High",
+   "rec_code": 49707,
+   "rec_msg": "CPU-B: DIP16 Stuck at High Recovered"
+  },
+  "33324": {
+   "msg": "CPU-B: DIP17 Stuck at High",
+   "rec_code": 49708,
+   "rec_msg": "CPU-B: DIP17 Stuck at High Recovered"
+  },
+  "33325": {
+   "msg": "CPU-B: DIP18 Stuck at High",
+   "rec_code": 49709,
+   "rec_msg": "CPU-B: DIP18 Stuck at High Recovered"
+  },
+  "33326": {
+   "msg": "CPU-B: DIP19 Stuck at High",
+   "rec_code": 49710,
+   "rec_msg": "CPU-B: DIP19 Stuck at High Recovered"
+  },
+  "33327": {
+   "msg": "CPU-B: DIP20 Stuck at High",
+   "rec_code": 49711,
+   "rec_msg": "CPU-B: DIP20 Stuck at High Recovered"
+  },
+  "33328": {
+   "msg": "CPU-B: DIP21 Stuck at High",
+   "rec_code": 49712,
+   "rec_msg": "CPU-B: DIP21 Stuck at High Recovered"
+  },
+  "33329": {
+   "msg": "CPU-B: DIP22 Stuck at High",
+   "rec_code": 49713,
+   "rec_msg": "CPU-B: DIP22 Stuck at High Recovered"
+  },
+  "33330": {
+   "msg": "CPU-B: DIP23 Stuck at High",
+   "rec_code": 49714,
+   "rec_msg": "CPU-B: DIP23 Stuck at High Recovered"
+  },
+  "33331": {
+   "msg": "CPU-B: DIP24 Stuck at High",
+   "rec_code": 49715,
+   "rec_msg": "CPU-B: DIP24 Stuck at High Recovered"
+  },
+  "33332": {
+   "msg": "CPU-B: DIP25 Stuck at High",
+   "rec_code": 49716,
+   "rec_msg": "CPU-B: DIP25 Stuck at High Recovered"
+  },
+  "33333": {
+   "msg": "CPU-B: DIP26 Stuck at High",
+   "rec_code": 49717,
+   "rec_msg": "CPU-B: DIP26 Stuck at High Recovered"
+  },
+  "33334": {
+   "msg": "CPU-B: DIP27 Stuck at High",
+   "rec_code": 49718,
+   "rec_msg": "CPU-B: DIP27 Stuck at High Recovered"
+  },
+  "33335": {
+   "msg": "CPU-B: DIP28 Stuck at High",
+   "rec_code": 49719,
+   "rec_msg": "CPU-B: DIP28 Stuck at High Recovered"
+  },
+  "33336": {
+   "msg": "CPU-B: DOP1 Stuck at Low",
+   "rec_code": 49720,
+   "rec_msg": "CPU-B: DOP1 Stuck at Low Recovered"
+  },
+  "33337": {
+   "msg": "CPU-B: DOP2 Stuck at Low",
+   "rec_code": 49721,
+   "rec_msg": "CPU-B: DOP2 Stuck at Low Recovered"
+  },
+  "33338": {
+   "msg": "CPU-B: DOP3 Stuck at Low",
+   "rec_code": 49722,
+   "rec_msg": "CPU-B: DOP3 Stuck at Low Recovered"
+  },
+  "33339": {
+   "msg": "CPU-B: DOP4 Stuck at Low",
+   "rec_code": 49723,
+   "rec_msg": "CPU-B: DOP4 Stuck at Low Recovered"
+  },
+  "33340": {
+   "msg": "CPU-B: DOP5 Stuck at Low",
+   "rec_code": 49724,
+   "rec_msg": "CPU-B: DOP5 Stuck at Low Recovered"
+  },
+  "33341": {
+   "msg": "CPU-B: DOP6 Stuck at Low",
+   "rec_code": 49725,
+   "rec_msg": "CPU-B: DOP6 Stuck at Low Recovered"
+  },
+  "33342": {
+   "msg": "CPU-B: DOP7 Stuck at Low",
+   "rec_code": 49726,
+   "rec_msg": "CPU-B: DOP7 Stuck at Low Recovered"
+  },
+  "33343": {
+   "msg": "CPU-B: DOP8 Stuck at Low",
+   "rec_code": 49727,
+   "rec_msg": "CPU-B: DOP8 Stuck at Low Recovered"
+  },
+  "33344": {
+   "msg": "CPU-B: DOP9 Stuck at Low",
+   "rec_code": 49728,
+   "rec_msg": "CPU-B: DOP9 Stuck at Low Recovered"
+  },
+  "33345": {
+   "msg": "CPU-B: DOP10 Stuck at Low",
+   "rec_code": 49729,
+   "rec_msg": "CPU-B: DOP10 Stuck at Low Recovered"
+  },
+  "33346": {
+   "msg": "CPU-B: DOP11 Stuck at Low",
+   "rec_code": 49730,
+   "rec_msg": "CPU-B: DOP11 Stuck at Low Recovered"
+  },
+  "33347": {
+   "msg": "CPU-B: DOP12 Stuck at Low",
+   "rec_code": 49731,
+   "rec_msg": "CPU-B: DOP12 Stuck at Low Recovered"
+  },
+  "33348": {
+   "msg": "CPU-B: DOP13 Stuck at Low",
+   "rec_code": 49732,
+   "rec_msg": "CPU-B: DOP13 Stuck at Low Recovered"
+  },
+  "33349": {
+   "msg": "CPU-B: DOP14 Stuck at Low",
+   "rec_code": 49733,
+   "rec_msg": "CPU-B: DOP14 Stuck at Low Recovered"
+  },
+  "33350": {
+   "msg": "CPU-B: DOP15 Stuck at Low",
+   "rec_code": 49734,
+   "rec_msg": "CPU-B: DOP15 Stuck at Low Recovered"
+  },
+  "33351": {
+   "msg": "CPU-B: DOP16 Stuck at Low",
+   "rec_code": 49735,
+   "rec_msg": "CPU-B: DOP16 Stuck at Low Recovered"
+  },
+  "33352": {
+   "msg": "CPU-B: DOP1 Stuck at High",
+   "rec_code": 49736,
+   "rec_msg": "CPU-B: DOP1 Stuck at High Recovered"
+  },
+  "33353": {
+   "msg": "CPU-B: DOP2 Stuck at High",
+   "rec_code": 49737,
+   "rec_msg": "CPU-B: DOP2 Stuck at High Recovered"
+  },
+  "33354": {
+   "msg": "CPU-B: DOP3 Stuck at High",
+   "rec_code": 49738,
+   "rec_msg": "CPU-B: DOP3 Stuck at High Recovered"
+  },
+  "33355": {
+   "msg": "CPU-B: DOP4 Stuck at High",
+   "rec_code": 49739,
+   "rec_msg": "CPU-B: DOP4 Stuck at High Recovered"
+  },
+  "33356": {
+   "msg": "CPU-B: DOP5 Stuck at High",
+   "rec_code": 49740,
+   "rec_msg": "CPU-B: DOP5 Stuck at High Recovered"
+  },
+  "33357": {
+   "msg": "CPU-B: DOP6 Stuck at High",
+   "rec_code": 49741,
+   "rec_msg": "CPU-B: DOP6 Stuck at High Recovered"
+  },
+  "33358": {
+   "msg": "CPU-B: DOP7 Stuck at High",
+   "rec_code": 49742,
+   "rec_msg": "CPU-B: DOP7 Stuck at High Recovered"
+  },
+  "33359": {
+   "msg": "CPU-B: DOP8 Stuck at High",
+   "rec_code": 49743,
+   "rec_msg": "CPU-B: DOP8 Stuck at High Recovered"
+  },
+  "33360": {
+   "msg": "CPU-B: DOP9 Stuck at High",
+   "rec_code": 49744,
+   "rec_msg": "CPU-B: DOP9 Stuck at High Recovered"
+  },
+  "33361": {
+   "msg": "CPU-B: DOP10 Stuck at High",
+   "rec_code": 49745,
+   "rec_msg": "CPU-B: DOP10 Stuck at High Recovered"
+  },
+  "33362": {
+   "msg": "CPU-B: DOP11 Stuck at High",
+   "rec_code": 49746,
+   "rec_msg": "CPU-B: DOP11 Stuck at High Recovered"
+  },
+  "33363": {
+   "msg": "CPU-B: DOP12 Stuck at High",
+   "rec_code": 49747,
+   "rec_msg": "CPU-B: DOP12 Stuck at High Recovered"
+  },
+  "33364": {
+   "msg": "CPU-B: DOP13 Stuck at High",
+   "rec_code": 49748,
+   "rec_msg": "CPU-B: DOP13 Stuck at High Recovered"
+  },
+  "33365": {
+   "msg": "CPU-B: DOP14 Stuck at High",
+   "rec_code": 49749,
+   "rec_msg": "CPU-B: DOP14 Stuck at High Recovered"
+  },
+  "33366": {
+   "msg": "CPU-B: DOP15 Stuck at High",
+   "rec_code": 49750,
+   "rec_msg": "CPU-B: DOP15 Stuck at High Recovered"
+  },
+  "33367": {
+   "msg": "CPU-B: DOP16 Stuck at High",
+   "rec_code": 49751,
+   "rec_msg": "CPU-B: DOP16 Stuck at High Recovered"
+  },
+  "33368": {
+   "msg": "CPU-B: Radio 1 Tx Faulty",
+   "rec_code": 49752,
+   "rec_msg": "CPU-B: Radio 1 Tx Faulty Recovered"
+  },
+  "33369": {
+   "msg": "CPU-B: Radio 2 Tx Faulty",
+   "rec_code": 49753,
+   "rec_msg": "CPU-B: Radio 2 Tx Faulty Recovered"
+  },
+  "33370": {
+   "msg": "CPU-B: Radio 1 Rx Faulty",
+   "rec_code": 49754,
+   "rec_msg": "CPU-B: Radio 1 Rx Faulty Recovered"
+  },
+  "33371": {
+   "msg": "CPU-B: Radio 2 Rx Faulty",
+   "rec_code": 49755,
+   "rec_msg": "CPU-B: Radio 2 Rx Faulty Recovered"
+  },
+  "33372": {
+   "msg": "CPU-B: Radio 1 Tx May Faulty",
+   "rec_code": 49756,
+   "rec_msg": "CPU-B: Radio 1 Tx May Faulty Recovered"
+  },
+  "33373": {
+   "msg": "CPU-B: Radio 2 Tx May Faulty",
+   "rec_code": 49757,
+   "rec_msg": "CPU-B: Radio 2 Tx May Faulty Recovered"
+  },
+  "33374": {
+   "msg": "CPU-B: Radio 1 Rx May Faulty",
+   "rec_code": 49758,
+   "rec_msg": "CPU-B: Radio 1 Rx May Faulty Recovered"
+  },
+  "33375": {
+   "msg": "CPU-B: Radio 2 Rx May Faulty",
+   "rec_code": 49759,
+   "rec_msg": "CPU-B: Radio 2 Rx May Faulty Recovered"
+  },
+  "36864": {
+   "msg": "EVL ComFail CPU-A",
+   "rec_code": 53248,
+   "rec_msg": "EVL ComFail CPU-A Recovered"
+  },
+  "36865": {
+   "msg": "EVL ComFail CPU-B",
+   "rec_code": 53249,
+   "rec_msg": "EVL ComFail CPU-B Recovered"
+  },
+  "36866": {
+   "msg": "EVL No ODL Cfg",
+   "rec_code": 53250,
+   "rec_msg": "EVL No ODL Cfg Recovered"
+  },
+  "36867": {
+   "msg": "EVL CPUA CTC Mismatch",
+   "rec_code": 53251,
+   "rec_msg": "EVL CPUA CTC Mismatch Recovered"
+  },
+  "36868": {
+   "msg": "EVL CPUB CRC Mismatch",
+   "rec_code": 53252,
+   "rec_msg": "EVL CPUB CRC Mismatch Recovered"
+  },
+  "36869": {
+   "msg": "EVL_Reserved fault Code_20485",
+   "rec_code": 53253,
+   "rec_msg": "EVL_Reserved fault Code_20485 Recovered"
+  },
+  "36870": {
+   "msg": "EVL_Reserved fault Code_20486",
+   "rec_code": 53254,
+   "rec_msg": "EVL_Reserved fault Code_20486 Recovered"
+  },
+  "36871": {
+   "msg": "EVL POST Fail Watchdog",
+   "rec_code": 53255,
+   "rec_msg": "EVL POST Fail Watchdog Recovered"
+  },
+  "36872": {
+   "msg": "EVL POST Fail Data Memory",
+   "rec_code": 53256,
+   "rec_msg": "EVL POST Fail Data Memory Recovered"
+  },
+  "36873": {
+   "msg": "EVL_Reserved fault Code_20487",
+   "rec_code": 53257,
+   "rec_msg": "EVL_Reserved fault Code_20487 Recovered"
+  },
+  "36874": {
+   "msg": "EVL POST Fail ALU Valid",
+   "rec_code": 53258,
+   "rec_msg": "EVL POST Fail ALU Valid Recovered"
+  },
+  "36875": {
+   "msg": "EVL POST Fail CAN1",
+   "rec_code": 53259,
+   "rec_msg": "EVL POST Fail CAN1 Recovered"
+  },
+  "36876": {
+   "msg": "EVL POST Fail CAN2",
+   "rec_code": 53260,
+   "rec_msg": "EVL POST Fail CAN2 Recovered"
+  },
+  "36877": {
+   "msg": "EVL POST Fail Ext Bus",
+   "rec_code": 53261,
+   "rec_msg": "EVL POST Fail Ext Bus Recovered"
+  },
+  "36878": {
+   "msg": "EVL POST Fail FPGA UART1",
+   "rec_code": 53262,
+   "rec_msg": "EVL POST Fail FPGA UART1 Recovered"
+  },
+  "36879": {
+   "msg": "EVL POST Fail FPGA UART2",
+   "rec_code": 53263,
+   "rec_msg": "EVL POST Fail FPGA UART2 Recovered"
+  },
+  "36880": {
+   "msg": "EVL POST Fail Flash Block1",
+   "rec_code": 53264,
+   "rec_msg": "EVL POST Fail Flash Block1 Recovered"
+  },
+  "36881": {
+   "msg": "EVL POST Fail Flash Block2",
+   "rec_code": 53265,
+   "rec_msg": "EVL POST Fail Flash Block2 Recovered"
+  },
+  "36882": {
+   "msg": "EVL GSM Chipset1 Not Working",
+   "rec_code": 53266,
+   "rec_msg": "EVL GSM Chipset1 Not Working Recovered"
+  },
+  "36883": {
+   "msg": "EVL GSM Chipset2 Not Working",
+   "rec_code": 53267,
+   "rec_msg": "EVL GSM Chipset2 Not Working Recovered"
+  },
+  "36884": {
+   "msg": "EVL GSM No SIM1",
+   "rec_code": 53268,
+   "rec_msg": "EVL GSM No SIM1 Recovered"
+  },
+  "36885": {
+   "msg": "EVL GSM No SIM2",
+   "rec_code": 53269,
+   "rec_msg": "EVL GSM No SIM2 Recovered"
+  },
+  "36886": {
+   "msg": "EVL TCAS Not Registered",
+   "rec_code": 53270,
+   "rec_msg": "EVL TCAS Not Registered Recovered"
+  },
+  "36887": {
+   "msg": "EVL No Valid Config",
+   "rec_code": 53271,
+   "rec_msg": "EVL No Valid Config Recovered"
+  },
+  "36888": {
+   "msg": "EVL PowerOn",
+   "rec_code": 53272,
+   "rec_msg": "EVL PowerOn Recovered"
+  },
+  "36889": {
+   "msg": "EVL Query RQST",
+   "rec_code": 53273,
+   "rec_msg": "EVL Query RQST Recovered"
+  },
+  "36896": {
+   "msg": "EVL AUC RQST",
+   "rec_code": 53280,
+   "rec_msg": "EVL AUC RQST Recovered"
+  }
+ }
+}

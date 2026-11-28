@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Loco Log Studio – layout reference</title>
+<style>
+:root{--bg:#080F1C;--sb:#0D1728;--pn:#111E32;--el:#17263D;--ln:#263751;--tx:#F1F5F9;--mu:#94A3B8;--shm:#14B8A6;--flt:#F43F5E;--icf:#A78BFA;--mcf:#60A5FA;--ok:#22C55E;--wn:#F59E0B;--in:#38BDF8;color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+:root[data-theme="light"]{--bg:#EEF2F7;--sb:#fff;--pn:#fff;--el:#F3F6FA;--ln:#D5DDE8;--tx:#0F172A;--mu:#5B6B83;--shm:#0D9488;--flt:#E11D48;--icf:#7C3AED;--mcf:#2563EB;--ok:#16A34A;--wn:#D97706;--in:#0284C7;color-scheme:light}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--tx);font:13px/1.4 "Segoe UI",Inter,system-ui,sans-serif}
+.ov{overflow-x:auto}.app{min-width:1200px;height:100vh;min-height:700px;display:grid;grid-template-columns:184px 1fr;grid-template-rows:46px 1fr}
+.i{width:18px;height:18px;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;flex:none}.i14{width:14px;height:14px}.i26{width:26px;height:26px}
+button,input,select{font:inherit;color:inherit}
+.hd{grid-column:1/-1;display:flex;align-items:center;gap:10px;padding:0 14px;background:var(--sb);border-bottom:1px solid var(--ln)}
+.hd h1{font-size:21px;margin:0}.hd small{color:var(--mu)}.sp{flex:1}
+.pill{display:inline-flex;align-items:center;gap:6px;padding:4px 10px;border-radius:99px;background:var(--el);border:1px solid var(--ln);font-size:12px}
+.dot{width:10px;height:10px;border-radius:50%;background:var(--c,var(--ok))}
+.btn{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--ln);background:var(--el);padding:6px 12px;border-radius:8px;cursor:pointer;white-space:nowrap}
+.btn.pr{background:var(--shm);border-color:var(--shm);color:#04201C;font-weight:600}
+.ib{width:30px;height:30px;padding:0;justify-content:center}
+.fold{display:flex;align-items:center;gap:8px;background:var(--bg);border:1px solid var(--ln);border-radius:8px;padding:4px 4px 4px 10px;font-family:Consolas,monospace;font-size:12px}
+.sbar{background:var(--sb);border-right:1px solid var(--ln);padding:8px;display:flex;flex-direction:column;gap:2px}
+.sbar button{display:flex;align-items:center;gap:10px;padding:9px 10px;border:0;border-left:3px solid transparent;background:none;border-radius:8px;color:var(--mu);cursor:pointer;text-align:left}
+.sbar button.on{background:color-mix(in srgb,var(--shm) 16%,transparent);color:var(--tx);border-left-color:var(--shm)}
+.sbar button.on .i{color:var(--shm)}.sbar hr{border:0;border-top:1px solid var(--ln);width:100%;margin:6px 0}
+main{min-width:0;min-height:0;display:flex}
+.pg{display:none;flex:1;min-width:0;min-height:0}.pg.on{display:flex}
+.pad{padding:12px;display:flex;flex-direction:column;gap:12px;flex:1;overflow:auto}
+.pn{background:var(--pn);border:1px solid var(--ln);border-radius:10px;padding:12px}.pn h2{font-size:16px;margin:0 0 8px;display:flex;gap:8px;align-items:center}
+.mets{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.met{background:var(--pn);border:1px solid var(--ln);border-left:3px solid var(--c);border-radius:10px;padding:8px 12px;display:flex;gap:10px;align-items:center}.met b{font-size:22px;display:block;line-height:1}.met span{color:var(--mu);font-size:12px}
+.bar{display:flex;align-items:center;gap:10px}.pbar{flex:1;height:6px;background:var(--bg);border-radius:9px;overflow:hidden}.pbar i{display:block;height:100%;width:0;background:var(--shm);transition:width .3s}
+.r2{display:grid;grid-template-columns:1fr 330px;gap:12px}
+.lc{display:grid;grid-template-columns:200px repeat(4,1fr);gap:8px;margin-bottom:8px}
+.ln{background:var(--el);border:1px solid var(--ln);border-left:3px solid var(--c);border-radius:8px;padding:8px 10px}.ln b{font-size:24px;display:block;line-height:1.1}.ln small,.mc small{color:var(--mu);font-size:12px;display:block}
+.chip{display:inline-block;font-size:11.5px;padding:1px 8px;border-radius:99px;background:color-mix(in srgb,var(--c) 18%,transparent);color:var(--c);margin:3px 0}
+.mc{background:color-mix(in srgb,var(--c) 9%,var(--el));border:1px solid color-mix(in srgb,var(--c) 28%,var(--ln));border-radius:8px;padding:8px 10px}.mc i{font-style:normal;font-size:11px;font-weight:700;letter-spacing:.06em;color:var(--c)}.mc b{display:block;font-size:15px}
+.al p{margin:0 0 6px;padding:7px 10px;border-left:3px solid var(--c);background:color-mix(in srgb,var(--c) 12%,transparent);border-radius:6px}
+table{border-collapse:collapse;width:100%;white-space:nowrap}
+.tw{flex:1;min-height:0;overflow:scroll;border:1px solid var(--ln);background:var(--pn)}
+th{position:sticky;top:0;z-index:1;background:var(--el);text-align:left;padding:5px 8px;font-weight:600;border:1px solid var(--ln)}
+th input{display:block;width:100%;margin-top:3px;padding:2px 5px;background:var(--bg);border:1px solid var(--ln);border-radius:4px;font-size:12px}
+td{padding:4px 8px;border:1px solid color-mix(in srgb,var(--ln) 70%,transparent)}
+tbody tr:nth-child(even) td{background:color-mix(in srgb,var(--el) 45%,transparent)}tbody tr{cursor:pointer}
+tbody tr.sel td{background:var(--mcf);color:#fff}
+.sub{display:flex;gap:4px;padding:0 0 8px;border-bottom:1px solid var(--ln)}
+.sub button{display:flex;gap:8px;align-items:center;padding:5px 14px;border:1px solid transparent;background:none;border-radius:8px;color:var(--mu);cursor:pointer}
+.sub button.on{background:color-mix(in srgb,var(--c) 20%,var(--el));border-color:var(--c);color:var(--tx)}.sub button .i{color:var(--c)}
+.mw{flex:1;min-width:0;display:grid;grid-template-columns:auto 1fr auto;grid-template-rows:auto minmax(0,1fr);padding:8px 12px;gap:8px;align-items:center}.mw>.body{grid-column:1/-1;align-self:stretch;min-height:0}.mw .top{justify-content:flex-end;flex-wrap:nowrap}.mw .top .sp{display:none}.mw .ttl h3{display:none}.mw .sub{padding:0;border:0}
+.top{display:flex;align-items:center;gap:10px;flex-wrap:wrap}.lnk{color:var(--in);text-decoration:underline;cursor:pointer}
+.ttl{display:flex;align-items:center}.ttl h3{flex:1;text-align:center;margin:0;font-size:20px;color:var(--c)}
+.body{flex:1;min-height:0;display:flex;gap:8px}
+.days{width:84px;display:flex;flex-direction:column;align-items:center;gap:6px;text-align:center;font-size:12px;color:var(--mu)}
+.days input{flex:1;writing-mode:vertical-lr;accent-color:var(--shm)}
+.sg{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}.sg>div{background:var(--el);border:1px solid var(--ln);border-radius:10px;padding:12px;display:flex;flex-direction:column;gap:10px}.sg h4{margin:0;font-size:14px;color:var(--shm)}.sg label{display:flex;flex-direction:column;gap:3px;color:var(--mu);font-size:12px}.sg input,.sg select{background:var(--bg);border:1px solid var(--ln);border-radius:8px;padding:6px 8px;color:var(--tx)}
+.app{transition:grid-template-columns .2s}.app.col{grid-template-columns:0 1fr}.app.col .sbar{padding:0;border:0;overflow:hidden;min-width:0}
+.tw::-webkit-scrollbar{width:13px;height:13px}.tw::-webkit-scrollbar-thumb{background:var(--mu);border-radius:8px;border:3px solid var(--bg)}.tw::-webkit-scrollbar-track{background:var(--bg)}th,td{min-width:96px}.mw .top input{background:var(--bg);border:1px solid var(--ln);border-radius:8px;padding:4px 6px}
+.toast{position:fixed;left:50%;bottom:20px;transform:translate(-50%,30px);background:var(--tx);color:var(--bg);padding:8px 16px;border-radius:8px;opacity:0;transition:.25s;pointer-events:none}.toast.show{opacity:1;transform:translate(-50%,0)}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="train" viewBox="0 0 24 24"><rect width="16" height="16" x="4" y="3" rx="2"/><path d="M4 11h16M12 3v8M8 19l-2 3M18 22l-2-3M8 15h.01M16 15h.01"/></symbol>
+<symbol id="dash" viewBox="0 0 24 24"><rect width="7" height="9" x="3" y="3" rx="1"/><rect width="7" height="5" x="14" y="3" rx="1"/><rect width="7" height="9" x="14" y="12" rx="1"/><rect width="7" height="5" x="3" y="16" rx="1"/></symbol>
+<symbol id="zap" viewBox="0 0 24 24"><path d="M13 2 3 14h9l-1 8 10-12h-9z"/></symbol>
+<symbol id="sl" viewBox="0 0 24 24"><path d="M21 4h-7M10 4H3M21 12h-9M8 12H3M21 20h-5M12 20H3M14 2v4M8 10v4M16 18v4"/></symbol>
+<symbol id="act" viewBox="0 0 24 24"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></symbol>
+<symbol id="alt" viewBox="0 0 24 24"><path d="m21.7 18-8-14a2 2 0 0 0-3.4 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.7-3M12 9v4M12 17h.01"/></symbol>
+<symbol id="cpu" viewBox="0 0 24 24"><rect width="16" height="16" x="4" y="4" rx="2"/><rect width="6" height="6" x="9" y="9"/><path d="M15 2v2M15 20v2M2 15h2M2 9h2M20 15h2M20 9h2M9 2v2M9 20v2"/></symbol>
+<symbol id="cfg" viewBox="0 0 24 24"><path d="M20 7h-9M14 17H5"/><circle cx="17" cy="17" r="3"/><circle cx="7" cy="7" r="3"/></symbol>
+<symbol id="log" viewBox="0 0 24 24"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7zM14 2v4a2 2 0 0 0 2 2h4M8 13h8M8 17h8"/></symbol>
+<symbol id="set" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9 7 7M17 17l2.1 2.1M4.9 19.1 7 17M17 7l2.1-2.1"/></symbol>
+<symbol id="fo" viewBox="0 0 24 24"><path d="m6 14 1.5-2.9A2 2 0 0 1 9.3 10H20a2 2 0 0 1 1.9 2.6l-1.6 6A2 2 0 0 1 18.4 20H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h3.9a2 2 0 0 1 1.7.9l.8 1.2a2 2 0 0 0 1.7.9H18a2 2 0 0 1 2 2v2"/></symbol>
+<symbol id="ck" viewBox="0 0 24 24"><path d="m20 6-11 11-5-5"/></symbol>
+<symbol id="x" viewBox="0 0 24 24"><path d="M18 6 6 18M6 6l12 12"/></symbol>
+<symbol id="sv" viewBox="0 0 24 24"><path d="M19 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11l5 5v11a2 2 0 0 1-2 2zM17 21v-8H7v8M7 3v5h8"/></symbol>
+<symbol id="th" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor"/></symbol>
+<symbol id="pc" viewBox="0 0 24 24"><path d="m6 3 14 9-14 9z"/></symbol>
+<symbol id="pl" viewBox="0 0 24 24"><rect width="18" height="18" x="3" y="3" rx="2"/><path d="M9 3v18"/></symbol>
+</defs></svg>
+<div class="ov"><div class="app">
+<header class="hd"><button class="btn ib" id="cb" title="Close or open the sidebar"><svg class="i"><use href="#pl"/></svg></button>
+ <svg class="i i26" style="color:var(--shm)"><use href="#train"/></svg><h1>Loco Log Studio</h1><small>SHM · FAULTS · ICFG · MCFG Decoder</small>
+ <div class="sp"></div>
+ <span class="pill"><i class="dot" id="sd"></i><span id="st">Ready</span></span><span class="pill">v1.1.0</span>
+ <button class="btn ib" id="th" title="Light / dark theme"><svg class="i"><use href="#th"/></svg></button>
+ <div class="fold" title="Main folder"><svg class="i i14" style="color:var(--shm)"><use href="#fo"/></svg><span id="pth">Select the main folder…</span><button class="btn" id="br"><svg class="i i14"><use href="#fo"/></svg>Select folder</button></div>
+</header>
+<nav class="sbar" id="nav">
+ <button class="on" data-pg="ov"><svg class="i"><use href="#dash"/></svg>Overview</button>
+ <button data-pg="au"><svg class="i"><use href="#zap"/></svg>Auto Processing</button>
+ <button data-pg="ma"><svg class="i"><use href="#sl"/></svg>Manual Analysis</button>
+ <hr>
+ <button data-msg="Error log page"><svg class="i"><use href="#log"/></svg>Error Log</button>
+ <button data-pg="se"><svg class="i"><use href="#set"/></svg>Settings</button>
+</nav>
+<main>
+ <section class="pg on" id="ov"><div class="pad">
+  <div class="mets" id="mets"></div>
+  <div class="pn"><h2><svg class="i" style="color:var(--shm)"><use href="#dash"/></svg>Overview</h2><span style="color:var(--mu)">Pick <b>Auto Processing</b> to review and automate every loco, or <b>Manual Analysis</b> to browse the decoded data in a large table.</span></div>
+ </div></section>
+ <section class="pg" id="au"><div class="pad">
+  <div class="pn bar"><svg class="i" style="color:var(--shm)"><use href="#zap"/></svg><b>Auto review and automation</b><div class="sp"></div>
+   <div class="pbar" style="max-width:300px"><i id="pb"></i></div><span id="pt" style="color:var(--mu);width:90px">Ready</span>
+   <button class="btn pr" id="run"><svg class="i i14"><use href="#pc"/></svg>Start Processing</button></div>
+  <div class="r2">
+   <div class="pn"><h2><svg class="i" style="color:var(--shm)"><use href="#zap"/></svg>Locomotives · latest SHM date with at least 300 rows</h2><div id="locos"></div></div>
+   <div class="pn al"><h2><svg class="i" style="color:var(--wn)"><use href="#log"/></svg>Alerts and error log</h2><div id="al"></div>
+    <h2 style="margin-top:10px"><svg class="i" style="color:var(--mcf)"><use href="#sv"/></svg>Summary sheet (Excel)</h2>
+    <table id="sm"></table></div>
+  </div>
+ </div></section>
+ <section class="pg" id="ma">
+  
+  <div class="mw"><div class="sub" id="sub"></div>
+   <div class="top"><svg class="i" style="color:var(--in)"><use href="#sl"/></svg><input type="datetime-local" id="df"> To <input type="datetime-local" id="dt">
+    <div class="sp"></div><svg class="i" style="color:var(--wn)"><use href="#fo"/></svg><select id="lo" class="btn"></select></div>
+   <div class="ttl"><h3 id="tt">SHM</h3>
+    <button class="btn ib" id="ap" title="Apply (search)"><svg class="i" style="color:var(--ok)"><use href="#ck"/></svg></button>
+    <button class="btn ib" title="Clear filters" id="cl"><svg class="i" style="color:var(--flt)"><use href="#x"/></svg></button>
+    <button class="btn ib" id="ex" title="Export CSV"><svg class="i" style="color:var(--mcf)"><use href="#sv"/></svg></button></div>
+   <div class="body"><div class="tw"><table id="gr"></table></div>
+    <div class="days">DAYS<b id="dl" style="color:var(--tx)">2026‑10‑17</b><input type="range" id="sl" min="0" max="20" value="0"><span id="cnt"></span></div></div>
+  </div>
+ </section>
+<section class="pg" id="se"><div class="pad"><div class="pn"><h2><svg class="i" style="color:var(--shm)"><use href="#set"/></svg>Settings</h2><div class="sg">
+<div><h4>Processing</h4><label>Minimum SHM rows for a valid date<input id="s_min" type="number" value="300"></label><label>Same Loco ID in several data folders<select><option>Use the latest dated folder</option></select></label></div>
+<div><h4>Folders and files</h4><label>SHM output folder name<input id="s_shm" value="SHM_Decoded"></label><label>FAULTS output folder name<input id="s_flt" value="FAULTS_Decoded"></label><label>Summary sheet file name<input id="s_sum" value="ICFG_MCFG_Summary.xlsx"></label><label>Remember the last main folder<select id="s_rem"><option>Yes</option><option>No</option></select></label></div>
+<div><h4>Manual table</h4><label>Rows shown at once<input id="s_cap" type="number" value="3000"></label><label>SHM columns shown<input id="s_col" type="number" value="30"></label><label>Theme<select id="s_th" onchange="document.documentElement.dataset.theme=this.value"><option value="dark">Dark</option><option value="light">Light</option></select></label></div>
+<div><h4>Cache and error log</h4><label>Cache folder<input value="…\LocoLogStudio\cache"></label><div class="bar"><span style="color:var(--mu)">3 days cached</span><div class="sp"></div><button class="btn" id="cc">Clear cache</button></div><div class="bar"><span style="color:var(--mu)">Error log file</span><div class="sp"></div><button class="btn" id="ol">Open log</button></div></div>
+</div><div class="bar" style="margin-top:12px"><button class="btn pr" id="ss">Save settings</button><button class="btn" id="sr">Reset defaults</button></div></div></div></section>
+</main>
+</div></div>
+<div class="toast" id="to"></div>
+<script>
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const C={SHM:'var(--shm)',FAULTS:'var(--flt)',ICFG:'var(--icf)',MCFG:'var(--mcf)'},I={SHM:'act',FAULTS:'alt',ICFG:'cpu',MCFG:'cfg'};
+const ic=n=>`<svg class="i"><use href="#${n}"/></svg>`,T=t=>{$('#to').textContent=t;$('#to').classList.add('show');setTimeout(()=>$('#to').classList.remove('show'),1800)};
+let L=[],AL=[];
+function renderAuto(){$('#mets').innerHTML=[['Total Locomotives',L.length,'train','--in'],['Successfully Decoded',L.filter(l=>l.ok).length,'zap','--ok'],['Warnings',L.filter(l=>!l.ok).length,'alt','--wn'],['Total Records',L.reduce((a,l)=>a+l.n,0).toLocaleString('en-US'),'log','--shm']].map(m=>`<div class="met" style="--c:var(${m[3]})">${ic(m[2])}<div><b>${m[1]}</b><span>${m[0]}</span></div></div>`).join('');
+const mc=(k,b,s)=>`<div class="mc" style="--c:${C[k]}"><i>${k}</i><b>${b}</b><small>${s}</small></div>`;
+$('#locos').innerHTML=L.map(l=>{const c=l.ok?'var(--ok)':'var(--wn)';return `<div class="lc"><div class="ln" style="--c:${c}"><b>${l.id}</b><span class="chip" style="--c:${c}">${l.ok?'Decoded':(l.err?'Error':'No faults')}</span><small>${l.fo} data folder${l.fo>1?'s compared':''}</small><small>Used: ${l.u}</small></div>`+mc('SHM',l.n.toLocaleString('en-US')+' rows',l.s)+mc('FAULTS',l.fn?l.fn+' faults':'No faults',l.s)+mc('ICFG','Last date',l.i)+mc('MCFG','Last date',l.m)+'</div>'}).join('');
+$('#al').innerHTML=AL.map(a=>`<p style="--c:var(--${a.c})">${a.t}</p>`).join('');
+$('#sm').innerHTML='<tr><th>Date (SHM)</th><th>Loco ID</th><th>ICFG</th><th>MCFG</th></tr>'+L.map(l=>`<tr><td>${l.s}</td><td>${l.id}</td><td>${l.i}</td><td>${l.m}</td></tr>`).join('');
+}
+let D={SHM:{h:[],r:[]},FAULTS:{h:[],r:[]},ICFG:{h:[],r:[]},MCFG:{h:[],r:[]}};let cur='SHM';
+function sub(){$('#sub').innerHTML=Object.keys(D).map(k=>`<button class="${k==cur?'on':''}" style="--c:${C[k]}" data-k="${k}">${ic(I[k])}${k}</button>`).join('')}
+function grid(){const d=D[cur];$('#tt').textContent=cur;$('#tt').style.setProperty('--c',C[cur]);$('#gr').innerHTML='<thead><tr>'+d.h.map((h,i)=>`<th>${h}<input data-i="${i}" placeholder="Filter"></th>`).join('')+'</tr></thead><tbody></tbody>';body()}
+function body(){const d=D[cur],f=$$('#gr input').map(i=>i.value.toLowerCase()),v=d.r.filter(r=>f.every((q,i)=>!q||String(r[i]).toLowerCase().includes(q)));$('#gr tbody').innerHTML=v.map(r=>'<tr>'+r.map(c=>`<td>${c}</td>`).join('')+'</tr>').join('');$('#cnt').textContent=v.length+' rows'}
+$('#sub').onclick=e=>{const b=e.target.closest('[data-k]');if(b){cur=b.dataset.k;sub();search()}};
+$('#gr').oninput=body;$('#gr').onclick=e=>{const t=e.target.closest('tbody tr');if(t){$$('#gr tr.sel').forEach(r=>r.classList.remove('sel'));t.classList.add('sel')}};
+$('#cl').onclick=()=>{$$('#gr input').forEach(i=>i.value='');body()};
+$('#sl').oninput=e=>{const d=new Date(2026,9,17+ +e.target.value);$('#dl').textContent=d.getFullYear()+'‑'+String(d.getMonth()+1).padStart(2,'0')+'‑'+String(d.getDate()).padStart(2,'0')};
+$('#nav').onclick=e=>{const b=e.target.closest('button');if(!b)return;if(b.dataset.msg)return T(b.dataset.msg);$$('#nav button').forEach(x=>x.classList.toggle('on',x==b));$$('.pg').forEach(p=>p.classList.toggle('on',p.id==b.dataset.pg))};
+$('#th').onclick=()=>{const r=document.documentElement;r.dataset.theme=r.dataset.theme=='light'?'dark':'light'};
+$('#cb').onclick=()=>$('.app').classList.toggle('col');sub();grid();renderAuto();
+
+let ROOT='',DY=[];const api=()=>window.pywebview.api,wait=()=>new Promise(r=>window.pywebview&&window.pywebview.api?r():addEventListener('pywebviewready',r));
+const stat=(t,c)=>{$('#st').textContent=t;$('#sd').style.setProperty('--c','var('+c+')')},fill=a=>{$('#lo').innerHTML=a.map(x=>`<option>${x}</option>`).join('')};
+window.onProg=(i,n)=>{$('#pb').style.width=(n?i/n*100:0)+'%';$('#pt').textContent=i+'/'+n};
+async function setRoot(p){ROOT=p;$('#pth').textContent=p;fill(await api().scan(p))}
+$('#br').onclick=async()=>{try{await wait();const p=await api().browse();if(p){await setRoot(p);T('Folder loaded')}}catch(e){T('Error: '+e)}};
+$('#run').onclick=async()=>{if(!ROOT)return T('Select the main folder first');try{await wait();stat('Processing','--wn');$('#pb').style.width='0';const r=await api().auto(ROOT);L=r.locos;AL=r.alerts;renderAuto();fill(L.map(l=>l.key));const d=(L.find(l=>l.iso)||{}).iso;if(d){$('#df').value=d+'T00:00';$('#dt').value=d+'T23:59'}stat('Ready','--ok');T(r.msg)}catch(e){stat('Error','--er');T('Error: '+e)}};
+async function search(){if(!ROOT||!$('#lo').value)return T('Select the main folder first');try{await wait();stat('Loading','--wn');const r=await api().rows($('#lo').value,cur,$('#df').value,$('#dt').value);D[cur]={h:r.h,r:r.r};DY=r.days;if(r.a){$('#df').value=r.a;$('#dt').value=r.b;const s=$('#sl');s.max=Math.max(DY.length-1,0);s.value=Math.max(DY.indexOf(r.a.slice(0,10)),0);$('#dl').textContent=r.a.slice(0,10)}sub();grid();$('#cnt').textContent=r.n+' rows';if(r.msg)T(r.msg);stat('Ready','--ok')}catch(e){stat('Error','--er');T('Error: '+e)}}
+$('#ap').onclick=search;$('#sl').oninput=e=>{const d=DY[+e.target.value];if(d){$('#dl').textContent=d;$('#df').value=d+'T00:00';$('#dt').value=d+'T23:59'}};$('#sl').onchange=search;
+$('#nav').addEventListener('click',e=>{const b=e.target.closest('button');if(b&&b.dataset.pg=='ma'&&ROOT&&!D[cur].r.length)search()});
+$('#ex').onclick=async()=>{try{await wait();T(await api().export($('#lo').value,cur,$('#df').value,$('#dt').value))}catch(e){T('Error: '+e)}};
+const SF={min_rows:'#s_min',shm_dir:'#s_shm',faults_dir:'#s_flt',summary:'#s_sum',cap:'#s_cap',cols:'#s_col',remember:'#s_rem',theme:'#s_th'};
+const applySet=s=>{for(const k in SF)$(SF[k]).value=s[k];document.documentElement.dataset.theme=s.theme};
+$('#ss').onclick=async()=>{try{await wait();const d={};for(const k in SF)d[k]=$(SF[k]).value;T(await api().save_settings(d))}catch(e){T('Error: '+e)}};
+$('#sr').onclick=async()=>{try{await wait();applySet(await api().reset_settings());T('Defaults restored')}catch(e){T('Error: '+e)}};
+$('#cc').onclick=async()=>{try{await wait();T(await api().clear_cache())}catch(e){T('Error: '+e)}};$('#ol').onclick=async()=>{await wait();api().open_log()};
+wait().then(async()=>{try{const s=await api().get_settings();applySet(s);if(s.remember=='Yes'&&s.last_root)await setRoot(s.last_root)}catch(e){}});
+
+</script>
+</body>
+</html>
